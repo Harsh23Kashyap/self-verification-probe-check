@@ -2,7 +2,7 @@
 
 An independent study of pooled and within-trace probe scores in Zhang et al., [Reasoning Models Know When They're Right](https://arxiv.org/abs/2504.05419). The interactive viewer lets you inspect saved trace cards and export a card.
 
-[Open the interactive study](https://harsh-self-verification-probe-check.dhruv249983.chatgpt.site/)
+[Open the interactive study](https://harsh-self-verification-probe-check.dhruv249983.chatgpt.site/) · [GitHub repository](https://github.com/Harsh23Kashyap/self-verification-probe-check)
 
 ## Run the viewer
 
