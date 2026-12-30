@@ -178,7 +178,8 @@ async function ready(data: StudyData): Promise<void> {
     rows.replaceChildren(...current.chunks.map((c, k) => {
       const tr = el("tr", k === upTo ? { class: "is-on" } : {});
       const lab = el("td");
-      lab.append(label(c.label), document.createTextNode(c.source === "judge" ? " (judge)" : ""));
+      if (k <= upTo) lab.append(label(c.label), document.createTextNode(c.source === "judge" ? " (judge)" : ""));
+      else lab.textContent = "—";
       tr.append(el("td", { class: "num" }, String(c.i)), el("td", { class: "num" }, c.end_token.toLocaleString("en-US")),
         el("td", { class: "ans" }, k <= upTo ? plainMath(c.answer) || "(no answer text)" : "Not reached yet"), lab,
         el("td", { class: "num" }, k <= upTo ? c.probe.toFixed(3) : ""));
@@ -282,7 +283,10 @@ async function ready(data: StudyData): Promise<void> {
     playback.pause();
     const on = rows.querySelector("tr.is-on");
     const k = on ? [...rows.children].indexOf(on) : -1;
-    playback.jump(Math.min(k + 1, current.chunks.length - 1));
+    // The initial view shows the complete trace. Start at the first chunk when stepping from the end.
+    const next = (k + 1) % current.chunks.length;
+    playback.jump(next);
+    playState.textContent = `Chunk ${next + 1} of ${current.chunks.length}`;
   });
   const syncMotion = () => { playBtn.hidden = reducedMotion.matches; pauseBtn.hidden = reducedMotion.matches; };
   syncMotion();
