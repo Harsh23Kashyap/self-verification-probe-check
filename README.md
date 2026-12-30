@@ -13,3 +13,7 @@ From `website/`, run `npm ci && npm run build && npm run check && npm run previe
 The original historical checkpoint byte hash could not be matched. The released PyTorch probe archive was checked against its recorded archive hash, and its four model tensors were compared element-for-element with a separately converted safetensors file. The conversion has a different byte hash. This does not establish byte identity with the historical pinned file. The original study seals and results are unchanged. No new model runs were performed.
 
 The results, limitations and source licenses are in [FINDINGS.md](FINDINGS.md), [DATA_AND_LICENSES.md](DATA_AND_LICENSES.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The public build checks saved data and claims and does not certify the original checkpoint pin.
+
+## Verify the published files
+
+From the repository root, run `shasum -a 256 -c RELEASE_FILES.sha256` on macOS or `sha256sum -c RELEASE_FILES.sha256` on Linux. This inventory covers the public release bytes and excludes itself. It does not verify the unavailable historical checkpoint or rerun the study.
