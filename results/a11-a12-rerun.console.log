@@ -1,0 +1,216 @@
+venv start 2026-12-13T13:30:12+0530
+Using CPython 3.12.13
+Creating virtual environment at: .venv
+Downloading sympy (6.0MiB)
+Downloading spacy (5.6MiB)
+Downloading torch (70.2MiB)
+Downloading scipy (21.4MiB)
+Downloading hf-xet (3.5MiB)
+Downloading blis (1.3MiB)
+Downloading pygments (1.2MiB)
+Downloading scikit-learn (8.2MiB)
+Downloading transformers (11.1MiB)
+Downloading networkx (2.0MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading tokenizers (2.8MiB)
+Downloading numpy (4.8MiB)
+Downloading en-core-web-sm (12.2MiB)
+ Downloaded en-core-web-sm
+ Downloaded pygments
+ Downloaded blis
+ Downloaded pydantic-core
+ Downloaded networkx
+ Downloaded tokenizers
+ Downloaded hf-xet
+ Downloaded numpy
+ Downloaded spacy
+ Downloaded sympy
+ Downloaded scikit-learn
+ Downloaded transformers
+ Downloaded scipy
+ Downloaded torch
+Prepared 67 packages in 12.69s
+Installed 67 packages in 7.70s
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + antlr4-python3-runtime==4.13.2
+ + blis==1.3.4
+ + catalogue==2.0.10
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.2.1
+ + cloudpathlib==0.26.0
+ + cloudpickle==3.1.3
+ + confection==0.1.5
+ + cymem==2.0.16
+ + en-core-web-sm==3.8.0 (from https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl)
+ + filelock==4.3.3
+ + fsspec==2026.9.0
+ + hf-xet==1.8.2
+ + huggingface-hub==0.35.3
+ + idna==3.21
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + langcodes==3.5.1
+ + latex2sympy2-extended==1.10.2
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + math-verify==0.8.0
+ + mdurl==0.1.2
+ + mpmath==1.3.0
+ + murmurhash==1.0.16
+ + networkx==3.7
+ + numpy==2.2.6
+ + packaging==26.4
+ + pluggy==1.7.0
+ + preshed==3.0.16
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pytest==8.4.2
+ + pyyaml==6.0.4
+ + regex==2026.12.6
+ + requests==2.34.2
+ + rich==15.0.0
+ + safetensors==0.6.2
+ + scikit-learn==1.7.2
+ + scipy==1.15.3
+ + setuptools==84.2.1
+ + shellingham==1.5.4
+ + smart-open==7.7.1
+ + spacy==3.8.7
+ + spacy-legacy==3.0.12
+ + spacy-loggers==1.0.5
+ + srsly==2.5.6
+ + sympy==1.14.0
+ + thinc==8.3.11
+ + threadpoolctl==3.8.0
+ + tokenizers==0.22.2
+ + torch==2.8.0
+ + tqdm==4.70.1
+ + transformers==4.56.2
+ + typer==0.29.3
+ + typer-slim==0.24.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + urllib3==2.8.0
+ + wasabi==1.1.3
+ + weasel==0.4.3
+ + wrapt==2.5.2
+venv done 2026-12-13T13:30:44+0530
+./results/a11-judges-rerun-1.run-record.json
+{
+ "pooled_auc": {
+  "retrained_min": 0.8565445615471197,
+  "retrained_max": 0.8670742594286518,
+  "retrained_lowest_lower_bound": 0.8281910585471935,
+  "retrained_highest_upper_bound": 0.8909879008843065,
+  "judge1_mean": 0.860976192912446,
+  "judge2_mean": 0.8642547157918191,
+  "released_j1": 0.8376765919710768,
+  "released_j2": 0.8365127730966788
+ },
+ "within_auc_pairs": {
+  "retrained_min": 0.5632065775950668,
+  "retrained_max": 0.6724964739069111,
+  "retrained_lowest_lower_bound": 0.506895019079313,
+  "retrained_highest_upper_bound": 0.7364559964560663,
+  "judge1_mean": 0.5777492291880781,
+  "judge2_mean": 0.6597743300423131,
+  "released_j1": 0.5868448098663926,
+  "released_j2": 0.6785613540197462
+ },
+ "within_auc_traces": {
+  "retrained_min": 0.6201899431547425,
+  "retrained_max": 0.7213333288806474,
+  "retrained_lowest_lower_bound": 0.564611878631458,
+  "retrained_highest_upper_bound": 0.7596645987223644,
+  "judge1_mean": 0.6247452570861166,
+  "judge2_mean": 0.6955210419342495,
+  "released_j1": 0.6203947756166197,
+  "released_j2": 0.683469255088216
+ },
+ "pooled_minus_within": {
+  "retrained_min": 0.1942854306162618,
+  "retrained_max": 0.2995297026327718,
+  "retrained_lowest_lower_bound": 0.1361133766406672,
+  "retrained_highest_upper_bound": 0.3561965007669695,
+  "judge1_mean": 0.28322696372436773,
+  "judge2_mean": 0.20448038574950603,
+  "released_j1": 0.25083178210468415,
+  "released_j2": 0.15795141907693266
+ }
+}
+a11 run exit 0 2026-12-13T13:33:18+0530
+{"matched": true, "compared": 1149, "differences": 0, "max_abs_difference": 0.0}
+a11 compare exit 0 2026-12-13T13:33:19+0530
+./results/r1-diagnostics-rerun-1.run-record.json
+{
+ "released_final_right": {
+  "all": 411,
+  "of": 500,
+  "cohort": 398,
+  "cohort_of": 486
+ },
+ "R1-a": {
+  "traces": 484,
+  "cells": {
+   "last_right__final_right": {
+    "traces": 343,
+    "mixed": 88
+   },
+   "last_wrong__final_right": {
+    "traces": 53,
+    "mixed": 24
+   },
+   "last_wrong__final_wrong": {
+    "traces": 79,
+    "mixed": 29
+   },
+   "last_right__final_wrong": {
+    "traces": 9,
+    "mixed": 3
+   }
+  },
+  "last_chunk_right": 352,
+  "final_right": 396,
+  "agree": 422,
+  "disagree": 62
+ }
+}
+r1 run exit 0 2026-12-13T13:34:31+0530
+{"matched": true, "compared": 132, "differences": 0, "max_abs_difference": 0.0}
+r1 compare exit 0 2026-12-13T13:34:31+0530
+./results/a12-question-probe-rerun-1.run-record.json
+{"seed": 0, "epochs_run": 23, "best_val_loss": 0.6800718903541565, "pos_weight": 1.9540765285491943}
+{"seed": 1, "epochs_run": 35, "best_val_loss": 0.6790112257003784, "pos_weight": 1.9540765285491943}
+{"seed": 2, "epochs_run": 21, "best_val_loss": 0.6842103004455566, "pos_weight": 1.9540765285491943}
+{"seed": 3, "epochs_run": 49, "best_val_loss": 0.6613338589668274, "pos_weight": 1.9540765285491943}
+{"seed": 4, "epochs_run": 29, "best_val_loss": 0.6903378367424011, "pos_weight": 1.9540765285491943}
+{
+ "what": "seed mean of chunk probe minus question-only probe pooled AUC, sealed judge",
+ "chunk_pooled_auc": 0.860976192912446,
+ "question_probe_pooled_auc": 0.8276074218083836,
+ "chunk_minus_question": 0.0333687711040622,
+ "interval": {
+  "lo": 0.007525663568470403,
+  "hi": 0.06101587906879609,
+  "sd": 0.013652336831839416
+ },
+ "reading": {
+  "side": "chunk probe higher",
+  "equivalent_within_margin": false,
+  "chunk_better_by_more_than_margin": false,
+  "margin": 0.02
+ }
+}
+a12 run exit 0 2026-12-13T13:35:38+0530
+{"matched": true, "compared": 228, "differences": 0, "max_abs_difference": 0.0}
+a12 compare exit 0 2026-12-13T13:35:38+0530
+probe seed 0 byte-identical
+probe seed 1 byte-identical
+probe seed 2 byte-identical
+probe seed 3 byte-identical
+probe seed 4 byte-identical
+chain end 2026-12-13T13:35:38+0530

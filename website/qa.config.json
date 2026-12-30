@@ -1,0 +1,20 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["self-verification-probe-prefs"],
+  "steps": [
+    {"name": "show all scored traces", "actions": [{"click": "input[name=filter][value=all]"}], "expect": [{"count": ["#trace-select option", 484]}]},
+    {"name": "back to traces with both classes", "actions": [{"click": "input[name=filter][value=mixed]"}], "expect": [{"count": ["#trace-select option", 144]}]},
+    {"name": "choose trace 3", "actions": [{"select": ["#trace-select", "3"]}], "expect": [{"text": ["#bench-question", "^Trace 3\\."]}, {"count": ["#chunk-rows tr", 3]}]},
+    {"name": "next trace", "actions": [{"click": "#next"}], "expect": [{"text": ["#bench-question", "^Trace [0-9]+\\."]}]},
+    {"name": "step one chunk", "actions": [{"click": "#step"}], "expect": [{"visible": "#chunk-rows tr.is-on"}]},
+    {"name": "open the evidence list", "actions": [{"click": "#methods details:nth-of-type(1) summary"}], "expect": [{"visible": "#methods details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "Paused"]}]},
+  "export": {"before": [{"select": ["#trace-select", "0"]}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["light", "dark"],
+  "expand": ["details"],
+  "minTabStops": 12
+}

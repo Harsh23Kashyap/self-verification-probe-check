@@ -1,0 +1,17 @@
+{
+ "source": "arXiv 2504.05419v1, Table 9, row R1-Distill-Qwen-1.5B, MATH columns",
+ "inputs": {
+  "accuracy": 0.84,
+  "precision": 0.84,
+  "recall": 0.88
+ },
+ "formula": "p = (1 - accuracy) / (1 + recall/precision - 2*recall)",
+ "implied_test_positive_rate": 0.5562913907284772,
+ "rounding_range": {
+  "lo": 0.5203015075376879,
+  "hi": 0.5949434606358008,
+  "grid_points_per_input": 101
+ },
+ "paper_training_positive_rate_table4": 0.6846,
+ "note": "derived from rounded table values; the probe's decision threshold is the paper's, not ours"
+}

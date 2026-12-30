@@ -1,0 +1,82 @@
+{
+ "superseded": [
+  {
+   "record": "extension-run.json",
+   "superseded_by": "cohort-run-4.run-record.json",
+   "amendment": "AMENDMENT-5.md",
+   "reason": "extension-run.json records the cohort-run-2 failure and stays unedited; the named record is the first run of the sealed extension that finished with exit 0"
+  }
+ ],
+ "current_record": "results/cohort-run-4.run-record.json",
+ "run": "cohort-run-4",
+ "exit_code": 0,
+ "receipts": 4,
+ "outputs": [
+  "results/cohort-run-4/analysis-all.json",
+  "results/cohort-run-4/analysis-cohort.json",
+  "results/cohort-run-4/labels.jsonl",
+  "results/cohort-run-4/progress.jsonl",
+  "results/cohort-run-4/resumed-from.json",
+  "results/cohort-run-4/resumed-in-place.json",
+  "results/cohort-run-4/scores.jsonl"
+ ],
+ "secondary_arms": [
+  {
+   "record": "results/pad-arm-1.run-record.json",
+   "amendment": "AMENDMENT-6.md",
+   "exit_code": 1,
+   "failure_kept": true,
+   "reason": "analyze-full stopped on a completeness check that required the 2 cohort traces with no labeled chunk (106, 437); every other step exited 0"
+  },
+  {
+   "record": "results/pad-arm-1-a7.run-record.json",
+   "amendment": "AMENDMENT-7.md",
+   "exit_code": 0,
+   "reason": "the AMENDMENT-6 whole-cohort analysis with the completeness check corrected, on the stored pad-arm-1 scores; no feature re-extracted",
+   "outputs": [
+    "results/pad-arm-1-a7/amendment-7-full.json",
+    "results/pad-arm-1-a7/progress.jsonl"
+   ]
+  },
+  {
+   "record": "results/a8-early-exit-1.run-record.json",
+   "amendment": "AMENDMENT-8.md",
+   "exit_code": 0,
+   "reason": "early-exit replay of the paper's threshold rule on the stored cohort-run-4 and pad-arm-1 scores against the question-only, static and trace-mean rules at matched token saving; no model call",
+   "outputs": [
+    "results/a8-early-exit-1/amendment-8.json",
+    "results/a8-early-exit-1/progress.jsonl"
+   ]
+  },
+  {
+   "record": "results/a11-judges-1.run-record.json",
+   "amendment": "AMENDMENT-11.md",
+   "exit_code": 0,
+   "reason": "the five stored AMENDMENT-10 probes and the released probe scored under both judges from stored labels and features; no judge call, no training",
+   "outputs": [
+    "results/a11-judges-1/amendment-11.json",
+    "results/a11-judges-1/progress.jsonl"
+   ]
+  },
+  {
+   "record": "results/r1-diagnostics-1.run-record.json",
+   "amendment": "AMENDMENT-11.md",
+   "exit_code": 0,
+   "reason": "post hoc ruling 1 diagnostics on stored files (last chunk against final answer, design effect, chunk against question-only pooled AUC per probe, early exit to end of generation); code hashed under the AMENDMENT-11 seal",
+   "outputs": [
+    "results/r1-diagnostics-1/ruling1-diagnostics.json",
+    "results/r1-diagnostics-1/progress.jsonl"
+   ]
+  },
+  {
+   "record": "results/a12-question-probe-1.run-record.json",
+   "amendment": "AMENDMENT-12.md",
+   "exit_code": 0,
+   "reason": "five question-only probes trained on the stored end-of-question states with the AMENDMENT-10 recipe, split and seeds, compared with the chunk probe of the same seed on pooled AUC",
+   "outputs": [
+    "results/a12-question-probe-1/amendment-12.json",
+    "results/a12-question-probe-1/progress.jsonl"
+   ]
+  }
+ ]
+}

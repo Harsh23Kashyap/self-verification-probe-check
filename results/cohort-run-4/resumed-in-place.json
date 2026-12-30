@@ -1,0 +1,22 @@
+{
+ "run": "cohort-run-4",
+ "labels": "results/cohort-run-4/labels.jsonl",
+ "parked_lines": 339,
+ "parked_ids": [
+  0,
+  338
+ ],
+ "parked_bytes": 6234254,
+ "parked_sha256": "2c5280fdfcf25db671692a0d483c5ff0d075fe333a8949df12934a27fbbb3206",
+ "copy": "results/cohort-run-4.parked-labels.jsonl",
+ "copy_sha256": "2c5280fdfcf25db671692a0d483c5ff0d075fe333a8949df12934a27fbbb3206",
+ "recorded_at": "2026-12-10T01:37:24+0530",
+ "judge_url": "http://127.0.0.1:11436/api/chat",
+ "judge_server": {
+  "version": "0.32.1",
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+ },
+ "amendment": "AMENDMENT-5.md",
+ "identical": true
+}

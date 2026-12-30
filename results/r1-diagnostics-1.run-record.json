@@ -1,0 +1,18 @@
+{
+ "ran": true,
+ "run": "r1-diagnostics-1",
+ "command": "cd $PKG && environment/.venv/bin/python scripts/run_amendment11_12.py --arm r1 --run r1-diagnostics-1",
+ "queued": "2026-12-13T13:21:31+0530",
+ "started": "2026-12-13T13:21:31+05:30",
+ "finished": "2026-12-13T13:22:52+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/r1-diagnostics-1/progress.jsonl",
+  "results/r1-diagnostics-1/ruling1-diagnostics.json"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "r1.json.gz"
+ ],
+ "amendment": "AMENDMENT-11.md"
+}

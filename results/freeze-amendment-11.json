@@ -1,0 +1,11 @@
+{
+ "label": "amendment-11",
+ "sealed_at": "2026-12-13T13:21:23+0530",
+ "files": {
+  "AMENDMENT-11.md": "2a7fb8213b6757a49d43a5e85eb0ba45b52873923d8c450ba28afd582823dc60",
+  "scripts/amend11_across_judges.py": "997bbb148aff0daabf4c2a2d65889f3d3e2d9a1b9fbe52be6eca996f0ce2a3c7",
+  "scripts/ruling1_diagnostics.py": "344f02c3a823f81212b2732cab85062e9cb31d2363aef95e25637b5f74304e6a",
+  "scripts/run_amendment11_12.py": "db54c91fc04cd5cc053a504ecf8c6b0144537368c3fb3f290905e3bce7c70fcd",
+  "tests/test_amendment11_12.py": "4c11e89f20483bc9e4fccd0ab7dd131783bd787f5ce5a372255ded77f4a2df43"
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "pairs": [
+  {
+   "name": "light: body text on page",
+   "fg": "#1b2224",
+   "bg": "#f0f4f6",
+   "kind": "text"
+  },
+  {
+   "name": "light: body text on surface",
+   "fg": "#1b2224",
+   "bg": "#e1e7ea",
+   "kind": "text"
+  },
+  {
+   "name": "light: muted text on page",
+   "fg": "#535d61",
+   "bg": "#f0f4f6",
+   "kind": "text"
+  },
+  {
+   "name": "light: muted text on surface",
+   "fg": "#535d61",
+   "bg": "#e1e7ea",
+   "kind": "text"
+  },
+  {
+   "name": "light: link text on page",
+   "fg": "#116d76",
+   "bg": "#f0f4f6",
+   "kind": "text"
+  },
+  {
+   "name": "light: primary button label",
+   "fg": "#0f1517",
+   "bg": "#2ba0ad",
+   "kind": "text"
+  },
+  {
+   "name": "light: accent mark on page",
+   "fg": "#178590",
+   "bg": "#f0f4f6",
+   "kind": "ui"
+  },
+  {
+   "name": "light: accent mark on surface",
+   "fg": "#178590",
+   "bg": "#e1e7ea",
+   "kind": "ui"
+  },
+  {
+   "name": "light: wrong-chunk ring on page",
+   "fg": "#9a6c21",
+   "bg": "#f0f4f6",
+   "kind": "ui"
+  },
+  {
+   "name": "light: wrong-chunk ring on surface",
+   "fg": "#9a6c21",
+   "bg": "#e1e7ea",
+   "kind": "ui"
+  },
+  {
+   "name": "light: focus ring on page",
+   "fg": "#178590",
+   "bg": "#f0f4f6",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: body text on page",
+   "fg": "#f0f4f6",
+   "bg": "#0f1517",
+   "kind": "text"
+  },
+  {
+   "name": "dark: body text on surface",
+   "fg": "#f0f4f6",
+   "bg": "#1b2224",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted text on page",
+   "fg": "#9da6aa",
+   "bg": "#0f1517",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted text on surface",
+   "fg": "#9da6aa",
+   "bg": "#1b2224",
+   "kind": "text"
+  },
+  {
+   "name": "dark: link text on page",
+   "fg": "#62bac5",
+   "bg": "#0f1517",
+   "kind": "text"
+  },
+  {
+   "name": "dark: primary button label",
+   "fg": "#0f1517",
+   "bg": "#62bac5",
+   "kind": "text"
+  },
+  {
+   "name": "dark: accent mark on page",
+   "fg": "#62bac5",
+   "bg": "#0f1517",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: accent mark on surface",
+   "fg": "#62bac5",
+   "bg": "#1b2224",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: wrong-chunk ring on page",
+   "fg": "#dfae67",
+   "bg": "#0f1517",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: wrong-chunk ring on surface",
+   "fg": "#dfae67",
+   "bg": "#1b2224",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: focus ring on page",
+   "fg": "#62bac5",
+   "bg": "#0f1517",
+   "kind": "ui"
+  },
+  {
+   "name": "footer: text on inverse",
+   "fg": "#f0f4f6",
+   "bg": "#1b2224",
+   "kind": "text"
+  },
+  {
+   "name": "footer: muted on inverse",
+   "fg": "#9da6aa",
+   "bg": "#1b2224",
+   "kind": "text"
+  },
+  {
+   "name": "footer: button label on accent",
+   "fg": "#0f1517",
+   "bg": "#62bac5",
+   "kind": "text"
+  },
+  {
+   "name": "footer: link on inverse",
+   "fg": "#62bac5",
+   "bg": "#1b2224",
+   "kind": "text"
+  },
+  {
+   "name": "light: primary button edge on page",
+   "fg": "#178590",
+   "bg": "#f0f4f6",
+   "kind": "ui"
+  },
+  {
+   "name": "light: accent statement word on surface",
+   "fg": "#178590",
+   "bg": "#e1e7ea",
+   "kind": "large-text"
+  },
+  {
+   "name": "light: wrong-chunk ring on window",
+   "fg": "#9a6c21",
+   "bg": "#f0f4f6",
+   "kind": "ui"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "ran": true,
+ "run": "cohort-run-4",
+ "command": "(AMENDMENT-4, parked at 339 of 500 labels) cd $PKG/../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- $PKG/environment/.venv/bin/python $PKG/scripts/run_amendment4.py --run cohort-run-4 --phase label --resume-from cohort-run-3 ; cd $PKG/../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- $PKG/environment/.venv/bin/python $PKG/scripts/run_amendment5.py --run cohort-run-4 --phase label --resume-in-place ; cd $PKG/../../toolkit && PRT_HEAVY_GB=8 python3 -m prt heavy -- $PKG/environment/.venv/bin/python $PKG/scripts/run_amendment5.py --run cohort-run-4 --phase score",
+ "queued": "2026-12-09T14:55:20+0530",
+ "started": "2026-12-09T15:19:54+05:30",
+ "finished": "2026-12-10T07:48:55+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/cohort-run-4/analysis-all.json",
+  "results/cohort-run-4/analysis-cohort.json",
+  "results/cohort-run-4/labels.jsonl",
+  "results/cohort-run-4/progress.jsonl",
+  "results/cohort-run-4/resumed-from.json",
+  "results/cohort-run-4/resumed-in-place.json",
+  "results/cohort-run-4/scores.jsonl"
+ ],
+ "receipts": 4,
+ "receipt_files": [
+  "analyze-all.json.gz",
+  "analyze-cohort.json.gz",
+  "label.json.gz",
+  "score.json.gz"
+ ],
+ "amendment": "AMENDMENT-5.md"
+}

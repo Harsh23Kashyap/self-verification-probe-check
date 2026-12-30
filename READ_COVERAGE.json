@@ -1,0 +1,69 @@
+{
+  "paper": {
+    "title": "Reasoning Models Know When They're Right: Probing Hidden States for Self-Verification",
+    "version": "arXiv 2504.05419v1",
+    "url": "https://arxiv.org/abs/2504.05419v1",
+    "pdf_sha256": "c32a216f1eb0d49db8a1c6873e465b0a52e3c67fb15dc3961361cc6edf700504"
+  },
+  "pages_total": 18,
+  "pages_read": 18,
+  "figures_total": 6,
+  "figures_inspected": [
+    "Figure 1 (page 2): viewed as a page image; illustration only, no numbers",
+    "Figure 2 (page 5, figs/roc_auc.pdf): viewed as an image and bar heights read from the vector paths; R1-Distill-Qwen-1.5B ROC-AUC GSM8K 0.824, MATH 0.908, AIME 0.830, KnowLogic 0.649 (calibrated to the 0.00 and 1.00 tick marks)",
+    "Figure 3 (page 6, figs/short-CoT-probing-auc.pdf): viewed as an image; printed values match the text extraction",
+    "Figure 4a and 4b (page 7, lookahead figures): viewed as images; ROC-AUC about 0.58 at 0% to about 0.86 at 100%, accuracy about 0.57 to 0.79",
+    "Figure 5 (page 8, figs/thresh-acc-total-lengths-exclFalse-compare.pdf): viewed as an image; no early-exit at about 1.57e6 tokens and 0.886 accuracy",
+    "Figure 6 (page 15, figs/tsne.pdf): viewed as an image; qualitative"
+  ],
+  "code": {
+    "repo": "https://github.com/AngelaZZZ-611/reasoning_models_probing",
+    "commit": "309d790fca62796c9149ec4a65fa295847d49954",
+    "license": "none (no LICENSE file at this commit); kept in private/ only",
+    "files_read": [
+      {"path": "README.md", "lines": 219},
+      {"path": "requirements.txt", "lines": 11},
+      {"path": "generate_reasoning.sh", "lines": 2},
+      {"path": "get_reasoning_chunks.sh", "lines": 35},
+      {"path": "label_answer.sh", "lines": 34},
+      {"path": "get_representation.sh", "lines": 15},
+      {"path": "train_probe.sh", "lines": 23},
+      {"path": "test_probe.sh", "lines": 17},
+      {"path": "src/generate_reasoning.py", "lines": 262},
+      {"path": "src/get_reasoning_chunks.py", "lines": 222},
+      {"path": "src/label_answer_correctness.py", "lines": 221},
+      {"path": "src/get_representation.py", "lines": 150},
+      {"path": "src/probe_model.py", "lines": 42},
+      {"path": "src/dataloader.py", "lines": 135},
+      {"path": "src/train_predictor_with_class_weights.py", "lines": 250},
+      {"path": "src/test_predictor_with_class_weights.py", "lines": 269},
+      {"path": "src/compute_metrics.py", "lines": 91},
+      {"path": "src/utils.py", "lines": 168},
+      {"path": "math_eval_tools/math_grader.py", "lines": 320},
+      {"path": "math_eval_tools/math_normalize.py", "lines": 175},
+      {"path": "math_eval_tools/main.py (lines 1 to 117 and 280 to 342)", "lines": 180},
+      {"path": "math_eval_tools/README.md", "lines": 21}
+    ]
+  },
+  "excluded": [
+    {"path": "initial_cot/*.jsonl (53 files, 641 MB)", "reason": "data, not code; the two R1-Distill-Qwen-1.5B MATH files were profiled (row counts, keys, final-answer correctness, presence of </think>), the rest were not opened"},
+    {"path": "math_eval_tools/main.py lines 118 to 279", "reason": "GSM8K few-shot generation entry point (seed, model loading, generation, main); not on the path that grades answers"},
+    {"path": "math_eval_tools/utils.py", "reason": "download and JSONL loading helpers for the GSM8K entry point; not used by the reproduced component"},
+    {"path": "math_eval_tools/__init__.py", "reason": "empty file"},
+    {"path": "figures/main.png, figures/hyperparam.png", "reason": "README images; the hyperparameters are also given in the paper's Table 8"},
+    {"path": "src/__pycache__/dataloader.cpython-311.pyc", "reason": "compiled bytecode, not loaded"},
+    {"path": ".gitignore", "reason": "not code"},
+    {"path": "released probe archive (24 .pt files)", "reason": "PyTorch pickles; listed only, to be converted with weights_only loading in a later stage"}
+  ],
+  "open_questions": [
+    "The COLM 2025 camera-ready (OpenReview O6I0Av7683) could not be fetched; whether its numbers differ from arXiv v1 is unknown.",
+    "Figure 2 shows R1-Distill-Qwen-1.5B MATH ROC-AUC 0.908, but the in-distribution diagonal of Table 11 (the same model) gives MATH 0.84. The diagonals of Tables 11 to 15 (GSM8K 0.82/0.04, MATH 0.84/0.03, KnowLogic 0.67/0.07) are identical across all five models and match the R1-Distill-Llama-8B diagonal in Table 2 on all three AUC values and two of three ECE values (Table 2 gives GSM8K ECE 0.05, not 0.04), which suggests they were copied rather than computed per model. Which value is the in-distribution target for Qwen-1.5B on MATH?",
+    "The text says Tables 11 to 15 cover R1-Distill-Qwen-1.5B, Qwen-7B, Qwen-32B and QwQ-32B (4 models), while Table 14 is captioned R1-Distill-Llama-70B and Table 15 QwQ-32B.",
+    "Table 4 reports 495 MATH-500 test examples and 988 training examples for R1-Distill-Qwen-1.5B; in the released CoTs, 489 of 500 test completions and 978 of 1,000 training completions contain </think>. The discard rule for truncated completions is not in the code.",
+    "get_representation.py tokenizes batches with padding=True, passes no attention mask, and takes the hidden state at position -1. The model's tokenizer_config.json sets no padding_side, so transformers pads on the right; for every prompt shorter than the longest in its batch, the stored representation is the hidden state at a trailing pad token, not at the chunk's last real token. The released probes were trained on such representations. Batch size is 64 in get_representation.sh and 16 in the README.",
+    "The representation prompt starts with two literal begin-of-sentence strings and the tokenizer adds a third (add_bos_token true); generation used the chat template. The effect on the probe is unknown.",
+    "Hidden states were extracted from a 4-bit NF4 quantized model (bitsandbytes), which needs CUDA; this laptop will use fp16 on MPS, so the released probe sees slightly different inputs.",
+    "The paper says chunks without an answer are merged with the closest chunk that has one; the code merges them into the next answered chunk and drops trailing chunks after the last answer.",
+    "Labels came from Gemini 2.0 Flash judging all chunks of a trace in one call; agreement between that judge and a local judge plus the released grader is unknown."
+  ]
+}

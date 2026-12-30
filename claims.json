@@ -1,0 +1,3731 @@
+{
+ "claims": [
+  {
+   "id": "C50",
+   "text": "Scored under both judges, the five retrained probes give a pooled AUC of 0.857 to 0.867, a pair-weighted within-trace AUC of 0.563 to 0.672 and a trace-weighted within-trace AUC of 0.620 to 0.721 (ten probe and judge cells; chance 0.5). Pooled minus pair-weighted within-trace AUC ranges from 0.194 to 0.300, with means of 0.283 under the sealed judge and 0.204 under the second judge.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_auc/retrained_min",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_auc/retrained_max",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_pairs/retrained_min",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_pairs/retrained_max",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_traces/retrained_min",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_traces/retrained_max",
+    "AMENDMENT-11.md",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/retrained_min",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/retrained_max",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/judge1_mean",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/judge2_mean"
+   ],
+   "display_values": [
+    "0.857",
+    "0.867",
+    "0.563",
+    "0.672",
+    "0.620",
+    "0.721",
+    "0.5",
+    "0.194",
+    "0.300",
+    "0.283",
+    "0.204"
+   ],
+   "checks": [
+    {
+     "display": "0.857",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_auc/retrained_min",
+     "op": "round:3"
+    },
+    {
+     "display": "0.867",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_auc/retrained_max",
+     "op": "round:3"
+    },
+    {
+     "display": "0.563",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_pairs/retrained_min",
+     "op": "round:3"
+    },
+    {
+     "display": "0.672",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_pairs/retrained_max",
+     "op": "round:3"
+    },
+    {
+     "display": "0.620",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_traces/retrained_min",
+     "op": "round:3"
+    },
+    {
+     "display": "0.721",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_traces/retrained_max",
+     "op": "round:3"
+    },
+    {
+     "display": "0.5",
+     "source": "AMENDMENT-11.md",
+     "op": "text"
+    },
+    {
+     "display": "0.194",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/retrained_min",
+     "op": "round:3"
+    },
+    {
+     "display": "0.300",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/retrained_max",
+     "op": "round:3"
+    },
+    {
+     "display": "0.283",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/judge1_mean",
+     "op": "round:3"
+    },
+    {
+     "display": "0.204",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/judge2_mean",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C51",
+   "text": "By AMENDMENT-11's sealed reading rule, both within-trace weightings are above 0.5 for every retrained probe under both judges: the lowest of the ten lower bounds is 0.507 pair-weighted and 0.565 trace-weighted. All ten intervals of pooled minus within-trace AUC exclude 0, the lowest lower bound being 0.136.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-11.md",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_pairs/retrained_lowest_lower_bound",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_traces/retrained_lowest_lower_bound",
+    "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/retrained_lowest_lower_bound"
+   ],
+   "display_values": [
+    "0.5",
+    "0.507",
+    "0.565",
+    "0",
+    "0.136"
+   ],
+   "checks": [
+    {
+     "display": "0.5",
+     "source": "AMENDMENT-11.md",
+     "op": "text"
+    },
+    {
+     "display": "0.507",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_pairs/retrained_lowest_lower_bound",
+     "op": "round:3"
+    },
+    {
+     "display": "0.565",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/within_auc_traces/retrained_lowest_lower_bound",
+     "op": "round:3"
+    },
+    {
+     "display": "0",
+     "source": "AMENDMENT-11.md",
+     "op": "text"
+    },
+    {
+     "display": "0.136",
+     "source": "results/a11-judges-1/amendment-11.json#/across_judges_range/pooled_minus_within/retrained_lowest_lower_bound",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C52",
+   "text": "The judge changes the within-trace number and not the pooled one. Second judge minus sealed judge, paired for each retrained probe: no seed's pooled interval excludes 0; the pair-weighted within-trace interval excludes 0 for 4 of 5 seeds (seed 0 gives 0.062, -0.005 to 0.137), the trace-weighted one for 3 of 5, and pooled minus within for 4 of 5.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-11.md",
+    "results/a11-judges-1/amendment-11.json#/reading/judge_effect/seed0/within_auc_pairs/point",
+    "results/a11-judges-1/amendment-11.json#/reading/judge_effect/seed0/within_auc_pairs/lo",
+    "results/a11-judges-1/amendment-11.json#/reading/judge_effect/seed0/within_auc_pairs/hi"
+   ],
+   "display_values": [
+    "0",
+    "4",
+    "5",
+    "0.062",
+    "-0.005",
+    "0.137",
+    "3"
+   ],
+   "checks": [
+    {
+     "display": "0",
+     "source": "AMENDMENT-11.md",
+     "op": "text"
+    },
+    {
+     "display": "4",
+     "source": "AMENDMENT-11.md",
+     "op": "text"
+    },
+    {
+     "display": "5",
+     "source": "AMENDMENT-11.md",
+     "op": "text"
+    },
+    {
+     "display": "0.062",
+     "source": "results/a11-judges-1/amendment-11.json#/reading/judge_effect/seed0/within_auc_pairs/point",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.005",
+     "source": "results/a11-judges-1/amendment-11.json#/reading/judge_effect/seed0/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.137",
+     "source": "results/a11-judges-1/amendment-11.json#/reading/judge_effect/seed0/within_auc_pairs/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "3",
+     "source": "AMENDMENT-11.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C53",
+   "text": "A question-only probe trained with the same recipe, split (798 training and 200 validation traces) and five seeds, on the hidden state at the end of the question alone, reaches a pooled AUC of 0.828 on the 3,425 cohort chunks, against 0.861 for the chunk probe. The chunk probe is higher by 0.033 (95% paired interval 0.008 to 0.061), and every seed gives the same side (0.032 to 0.035).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/a12-question-probe-1/amendment-12.json#/train/traces",
+    "results/a12-question-probe-1/amendment-12.json#/val/traces",
+    "results/a12-question-probe-1/amendment-12.json#/primary/question_probe_pooled_auc",
+    "results/a12-question-probe-1/amendment-12.json#/judges/j1/chunks",
+    "results/a12-question-probe-1/amendment-12.json#/primary/chunk_pooled_auc",
+    "results/a12-question-probe-1/amendment-12.json#/primary/chunk_minus_question",
+    "PROTOCOL.md",
+    "results/a12-question-probe-1/amendment-12.json#/primary/interval/lo",
+    "results/a12-question-probe-1/amendment-12.json#/primary/interval/hi",
+    "results/a12-question-probe-1/amendment-12.json#/judges/j1/per_seed/3/chunk_minus_question",
+    "results/a12-question-probe-1/amendment-12.json#/judges/j1/per_seed/1/chunk_minus_question"
+   ],
+   "display_values": [
+    "798",
+    "200",
+    "0.828",
+    "3,425",
+    "0.861",
+    "0.033",
+    "95%",
+    "0.008",
+    "0.061",
+    "0.032",
+    "0.035"
+   ],
+   "checks": [
+    {
+     "display": "798",
+     "source": "results/a12-question-probe-1/amendment-12.json#/train/traces",
+     "op": "int"
+    },
+    {
+     "display": "200",
+     "source": "results/a12-question-probe-1/amendment-12.json#/val/traces",
+     "op": "int"
+    },
+    {
+     "display": "0.828",
+     "source": "results/a12-question-probe-1/amendment-12.json#/primary/question_probe_pooled_auc",
+     "op": "round:3"
+    },
+    {
+     "display": "3,425",
+     "source": "results/a12-question-probe-1/amendment-12.json#/judges/j1/chunks",
+     "op": "int"
+    },
+    {
+     "display": "0.861",
+     "source": "results/a12-question-probe-1/amendment-12.json#/primary/chunk_pooled_auc",
+     "op": "round:3"
+    },
+    {
+     "display": "0.033",
+     "source": "results/a12-question-probe-1/amendment-12.json#/primary/chunk_minus_question",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.008",
+     "source": "results/a12-question-probe-1/amendment-12.json#/primary/interval/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.061",
+     "source": "results/a12-question-probe-1/amendment-12.json#/primary/interval/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.032",
+     "source": "results/a12-question-probe-1/amendment-12.json#/judges/j1/per_seed/3/chunk_minus_question",
+     "op": "round:3"
+    },
+    {
+     "display": "0.035",
+     "source": "results/a12-question-probe-1/amendment-12.json#/judges/j1/per_seed/1/chunk_minus_question",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C54",
+   "text": "By AMENDMENT-12's sealed rule the chunk probe is higher, but it is neither equivalent to the question-only probe within the 0.02 margin nor better by more than 0.02, because the lower bound of 0.008 sits between 0 and 0.02. Under the second judge the difference is 0.064 (0.039 to 0.092); it is reported beside the primary and does not change its reading.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-12.md",
+    "results/a12-question-probe-1/amendment-12.json#/primary/interval/lo",
+    "results/a12-question-probe-1/amendment-12.json#/judges/j2/seed_mean/chunk_minus_question",
+    "results/a12-question-probe-1/amendment-12.json#/judges/j2/seed_mean/interval/lo",
+    "results/a12-question-probe-1/amendment-12.json#/judges/j2/seed_mean/interval/hi"
+   ],
+   "display_values": [
+    "0.02",
+    "0.008",
+    "0",
+    "0.064",
+    "0.039",
+    "0.092"
+   ],
+   "checks": [
+    {
+     "display": "0.02",
+     "source": "AMENDMENT-12.md",
+     "op": "text"
+    },
+    {
+     "display": "0.008",
+     "source": "results/a12-question-probe-1/amendment-12.json#/primary/interval/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0",
+     "source": "AMENDMENT-12.md",
+     "op": "text"
+    },
+    {
+     "display": "0.064",
+     "source": "results/a12-question-probe-1/amendment-12.json#/judges/j2/seed_mean/chunk_minus_question",
+     "op": "round:3"
+    },
+    {
+     "display": "0.039",
+     "source": "results/a12-question-probe-1/amendment-12.json#/judges/j2/seed_mean/interval/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.092",
+     "source": "results/a12-question-probe-1/amendment-12.json#/judges/j2/seed_mean/interval/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C55",
+   "text": "The replay's no-exit accuracy of 0.727 scores each trace by its last labeled chunk, which is right in 352 of 484 traces; the released final answer is right in 396 of 484 (0.818), and in 411 of all 500. The two disagree on 62 traces: 53 end on a wrong chunk with a right final answer (24 of them mixed) and 9 the other way (3 mixed). Post hoc, no reading rule.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/point/no_exit_accuracy",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/last_chunk_right",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/traces",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/final_right",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/no_exit_accuracy_final_answer",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/released_final_right/all",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/released_final_right/of",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/disagree",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/cells/last_wrong__final_right/traces",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/cells/last_wrong__final_right/mixed",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/cells/last_right__final_wrong/traces",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/cells/last_right__final_wrong/mixed"
+   ],
+   "display_values": [
+    "0.727",
+    "352",
+    "484",
+    "396",
+    "0.818",
+    "411",
+    "500",
+    "62",
+    "53",
+    "24",
+    "9",
+    "3"
+   ],
+   "checks": [
+    {
+     "display": "0.727",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/point/no_exit_accuracy",
+     "op": "round:3"
+    },
+    {
+     "display": "352",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/last_chunk_right",
+     "op": "int"
+    },
+    {
+     "display": "484",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/traces",
+     "op": "int"
+    },
+    {
+     "display": "396",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/final_right",
+     "op": "int"
+    },
+    {
+     "display": "0.818",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/no_exit_accuracy_final_answer",
+     "op": "round:3"
+    },
+    {
+     "display": "411",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/released_final_right/all",
+     "op": "int"
+    },
+    {
+     "display": "500",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/released_final_right/of",
+     "op": "int"
+    },
+    {
+     "display": "62",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/disagree",
+     "op": "int"
+    },
+    {
+     "display": "53",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/cells/last_wrong__final_right/traces",
+     "op": "int"
+    },
+    {
+     "display": "24",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/cells/last_wrong__final_right/mixed",
+     "op": "int"
+    },
+    {
+     "display": "9",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/cells/last_right__final_wrong/traces",
+     "op": "int"
+    },
+    {
+     "display": "3",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-a/cells/last_right__final_wrong/mixed",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C56",
+   "text": "Within-trace pairs are concentrated in a few traces: the 144 mixed traces hold 3,892 pairs, a median of 8 and at most 609 per trace, with 59% of all pairs in the busiest tenth of the traces. The pair weights amount to 22.3 effective traces (design effect 6.46), against 139.9 in the pre-seal simulation's generator, which is why the observed half-width is 0.086 against the simulated 0.036. Post hoc, no reading rule.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/mixed_traces",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/pairs/total",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/pairs/median",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/pairs/max",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/pairs/share_of_pairs_in_top_10pct_traces",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/kish_effective_traces",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/design_effect",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/simulation_generator/kish_effective_traces",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/linearised_halfwidth",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/simulation_generator/linearised_halfwidth"
+   ],
+   "display_values": [
+    "144",
+    "3,892",
+    "8",
+    "609",
+    "59",
+    "22.3",
+    "6.46",
+    "139.9",
+    "0.086",
+    "0.036"
+   ],
+   "checks": [
+    {
+     "display": "144",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/mixed_traces",
+     "op": "int"
+    },
+    {
+     "display": "3,892",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/pairs/total",
+     "op": "int"
+    },
+    {
+     "display": "8",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/pairs/median",
+     "op": "int"
+    },
+    {
+     "display": "609",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/pairs/max",
+     "op": "int"
+    },
+    {
+     "display": "59",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/pairs/share_of_pairs_in_top_10pct_traces",
+     "op": "pct:0"
+    },
+    {
+     "display": "22.3",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/kish_effective_traces",
+     "op": "round:1"
+    },
+    {
+     "display": "6.46",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/design_effect",
+     "op": "round:2"
+    },
+    {
+     "display": "139.9",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/simulation_generator/kish_effective_traces",
+     "op": "round:1"
+    },
+    {
+     "display": "0.086",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/observed/linearised_halfwidth",
+     "op": "round:3"
+    },
+    {
+     "display": "0.036",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-b/simulation_generator/linearised_halfwidth",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C57",
+   "text": "Against the same probe read at the end of the question, the chunk scores are higher in pooled AUC by 0.029 (-0.003 to 0.064) for the released probe and by 0.083 to 0.206 for the five retrained probes, each of whose paired intervals lies above 0 (lowest lower bound 0.044). Post hoc, no reading rule.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/released/chunk_minus_question",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/released/interval/lo",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/released/interval/hi",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/seed4/chunk_minus_question",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/seed2/chunk_minus_question",
+    "AMENDMENT-11.md",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/seed4/interval/lo"
+   ],
+   "display_values": [
+    "0.029",
+    "-0.003",
+    "0.064",
+    "0.083",
+    "0.206",
+    "0",
+    "0.044"
+   ],
+   "checks": [
+    {
+     "display": "0.029",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/released/chunk_minus_question",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.003",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/released/interval/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.064",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/released/interval/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.083",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/seed4/chunk_minus_question",
+     "op": "round:3"
+    },
+    {
+     "display": "0.206",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/seed2/chunk_minus_question",
+     "op": "round:3"
+    },
+    {
+     "display": "0",
+     "source": "AMENDMENT-11.md",
+     "op": "text"
+    },
+    {
+     "display": "0.044",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-c/seed4/interval/lo",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C58",
+   "text": "Taken to the end of generation (12% of generated tokens come after the last labeled chunk), the probe rule at threshold 0.85 saves 0.201 (0.166 to 0.241) of the tokens at accuracy 0.733, against 0.818 with no exit, a difference of -0.085 (-0.114 to -0.058). Stopped traces are scored by their chunk label and the rest by the released final answer, so part of that drop comes from mixing the two label sources. The paper reports about 24% fewer tokens at no loss of accuracy at this threshold on R1-Distill-Llama-8B. Post hoc, no reading rule.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/share_of_generation_after_last_labeled_chunk",
+    "AMENDMENT-8.md",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/point/saving",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/intervals/saving/lo",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/intervals/saving/hi",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/point/accuracy",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/no_exit_accuracy_final_answer",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/point/accuracy_minus_no_exit",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/intervals/accuracy_minus_no_exit/lo",
+    "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/intervals/accuracy_minus_no_exit/hi",
+    "GAP.md"
+   ],
+   "display_values": [
+    "12",
+    "0.85",
+    "0.201",
+    "0.166",
+    "0.241",
+    "0.733",
+    "0.818",
+    "-0.085",
+    "-0.114",
+    "-0.058",
+    "24"
+   ],
+   "checks": [
+    {
+     "display": "12",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/share_of_generation_after_last_labeled_chunk",
+     "op": "pct:0"
+    },
+    {
+     "display": "0.85",
+     "source": "AMENDMENT-8.md",
+     "op": "text"
+    },
+    {
+     "display": "0.201",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/point/saving",
+     "op": "round:3"
+    },
+    {
+     "display": "0.166",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/intervals/saving/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.241",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/intervals/saving/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.733",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/point/accuracy",
+     "op": "round:3"
+    },
+    {
+     "display": "0.818",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/no_exit_accuracy_final_answer",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.085",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/point/accuracy_minus_no_exit",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.114",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/intervals/accuracy_minus_no_exit/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.058",
+     "source": "results/r1-diagnostics-1/ruling1-diagnostics.json#/R1-d/thresholds/0.85/intervals/accuracy_minus_no_exit/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "24",
+     "source": "GAP.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C59",
+   "text": "Second implementations recomputed AMENDMENT-11 (402 of 402 checks, 7 of 7 planted corruptions rejected), AMENDMENT-12 (105 of 105, 8 of 8) and the ruling 1 diagnostics (110 of 110, 7 of 7). Downstream reruns in a fresh environment, starting from the stored labels, features and probes, matched on 1,149, 228 and 132 fields with a largest difference of 0.0, and the five question-only probes retrained byte-identical.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/amendment-11-validation.json#/checks",
+    "results/amendment-11-validation.json#/corruption_tests",
+    "results/amendment-12-validation.json#/checks",
+    "results/amendment-12-validation.json#/corruption_tests",
+    "results/ruling1-validation.json#/checks",
+    "results/amendment-11-rerun.json#/n_compared",
+    "results/amendment-12-rerun.json#/n_compared",
+    "results/ruling1-rerun.json#/n_compared",
+    "results/amendment-12-rerun.json#/max_abs_difference"
+   ],
+   "display_values": [
+    "402",
+    "7",
+    "105",
+    "8",
+    "110",
+    "1,149",
+    "228",
+    "132",
+    "0.0"
+   ],
+   "checks": [
+    {
+     "display": "402",
+     "source": "results/amendment-11-validation.json#/checks",
+     "op": "len"
+    },
+    {
+     "display": "7",
+     "source": "results/amendment-11-validation.json#/corruption_tests",
+     "op": "len"
+    },
+    {
+     "display": "105",
+     "source": "results/amendment-12-validation.json#/checks",
+     "op": "len"
+    },
+    {
+     "display": "8",
+     "source": "results/amendment-12-validation.json#/corruption_tests",
+     "op": "len"
+    },
+    {
+     "display": "110",
+     "source": "results/ruling1-validation.json#/checks",
+     "op": "len"
+    },
+    {
+     "display": "1,149",
+     "source": "results/amendment-11-rerun.json#/n_compared",
+     "op": "int"
+    },
+    {
+     "display": "228",
+     "source": "results/amendment-12-rerun.json#/n_compared",
+     "op": "int"
+    },
+    {
+     "display": "132",
+     "source": "results/ruling1-rerun.json#/n_compared",
+     "op": "int"
+    },
+    {
+     "display": "0.0",
+     "source": "results/amendment-12-rerun.json#/max_abs_difference",
+     "op": "round:1"
+    }
+   ]
+  },
+  {
+   "id": "C41",
+   "text": "Five probes retrained with the authors' training recipe, on local labels and last-real-token features (seeds 0 to 4, 1,000 locally labeled MATH-train traces), reach a pooled AUC of 0.861 on average (standard deviation 0.003 across seeds) on the same 3,425 cohort chunks, but a within-trace AUC of 0.578 pair-weighted (seed range 0.563 to 0.590) and 0.625 trace-weighted (0.620 to 0.634); pooled minus within is 0.283 (0.271 to 0.300), so the gap between pooled and within-trace AUC is there for every retrained probe.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-10.md",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_auc/mean",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_auc/sd",
+    "results/a10-retrain-1/amendment-10.json#/released_probe/point/n_chunks",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_pairs/mean",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_pairs/min",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_pairs/max",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_traces/mean",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_traces/min",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_traces/max",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_minus_within/mean",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_minus_within/min",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_minus_within/max"
+   ],
+   "display_values": [
+    "Five",
+    "0",
+    "4",
+    "1,000",
+    "0.861",
+    "0.003",
+    "3,425",
+    "0.578",
+    "0.563",
+    "0.590",
+    "0.625",
+    "0.620",
+    "0.634",
+    "0.283",
+    "0.271",
+    "0.300"
+   ],
+   "checks": [
+    {
+     "display": "Five",
+     "source": "AMENDMENT-10.md",
+     "op": "text"
+    },
+    {
+     "display": "0",
+     "source": "AMENDMENT-10.md",
+     "op": "text"
+    },
+    {
+     "display": "4",
+     "source": "AMENDMENT-10.md",
+     "op": "text"
+    },
+    {
+     "display": "1,000",
+     "source": "AMENDMENT-10.md",
+     "op": "text"
+    },
+    {
+     "display": "0.861",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_auc/mean",
+     "op": "round:3"
+    },
+    {
+     "display": "0.003",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_auc/sd",
+     "op": "round:3"
+    },
+    {
+     "display": "3,425",
+     "source": "results/a10-retrain-1/amendment-10.json#/released_probe/point/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "0.578",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_pairs/mean",
+     "op": "round:3"
+    },
+    {
+     "display": "0.563",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_pairs/min",
+     "op": "round:3"
+    },
+    {
+     "display": "0.590",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_pairs/max",
+     "op": "round:3"
+    },
+    {
+     "display": "0.625",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_traces/mean",
+     "op": "round:3"
+    },
+    {
+     "display": "0.620",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_traces/min",
+     "op": "round:3"
+    },
+    {
+     "display": "0.634",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/within_auc_traces/max",
+     "op": "round:3"
+    },
+    {
+     "display": "0.283",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_minus_within/mean",
+     "op": "round:3"
+    },
+    {
+     "display": "0.271",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_minus_within/min",
+     "op": "round:3"
+    },
+    {
+     "display": "0.300",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/pooled_minus_within/max",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C42",
+   "text": "For every retrained probe the 95% interval of pooled minus within-trace AUC excludes 0 (lower bounds 0.202 to 0.240). The pair-weighted within-trace lower bounds are 0.507 to 0.520 for the retrained probes and 0.491 for the released probe; the trace-weighted ones are 0.564 to 0.576 against 0.562. AMENDMENT-10's sealed rule calls the trace-weighted result stable to retraining and the pair-weighted one not, a change in which side of 0.5 the lower bound falls on, not a detected change in performance.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-10.md",
+    "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed3/pooled_minus_within/lo",
+    "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed2/pooled_minus_within/lo",
+    "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed1/within_auc_pairs/lo",
+    "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed0/within_auc_pairs/lo",
+    "results/a10-retrain-1/amendment-10.json#/bootstrap_0/released/within_auc_pairs/lo",
+    "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed0/within_auc_traces/lo",
+    "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed4/within_auc_traces/lo",
+    "results/a10-retrain-1/amendment-10.json#/bootstrap_0/released/within_auc_traces/lo",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "95%",
+    "0",
+    "0.202",
+    "0.240",
+    "0.5",
+    "0.507",
+    "0.520",
+    "0.491",
+    "0.564",
+    "0.576",
+    "0.562"
+   ],
+   "checks": [
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0",
+     "source": "AMENDMENT-10.md",
+     "op": "text"
+    },
+    {
+     "display": "0.202",
+     "source": "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed3/pooled_minus_within/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.240",
+     "source": "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed2/pooled_minus_within/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.5",
+     "source": "AMENDMENT-10.md",
+     "op": "text"
+    },
+    {
+     "display": "0.507",
+     "source": "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed1/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.520",
+     "source": "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed0/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.491",
+     "source": "results/a10-retrain-1/amendment-10.json#/bootstrap_0/released/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.564",
+     "source": "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed0/within_auc_traces/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.576",
+     "source": "results/a10-retrain-1/amendment-10.json#/bootstrap_0/seed4/within_auc_traces/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.562",
+     "source": "results/a10-retrain-1/amendment-10.json#/bootstrap_0/released/within_auc_traces/lo",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C43",
+   "text": "Read at the end of the question, before any reasoning, the retrained probes give a pooled AUC of 0.725 on average but 0.657 to 0.779 across the five seeds, against 0.809 for the released probe; these are point values with no interval (descriptive).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/question_only_pooled_auc/mean",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/question_only_pooled_auc/min",
+    "results/a10-retrain-1/amendment-10.json#/across_seeds/question_only_pooled_auc/max",
+    "results/a10-retrain-1/amendment-10.json#/released_probe/point/question_only_pooled_auc"
+   ],
+   "display_values": [
+    "0.725",
+    "0.657",
+    "0.779",
+    "0.809"
+   ],
+   "checks": [
+    {
+     "display": "0.725",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/question_only_pooled_auc/mean",
+     "op": "round:3"
+    },
+    {
+     "display": "0.657",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/question_only_pooled_auc/min",
+     "op": "round:3"
+    },
+    {
+     "display": "0.779",
+     "source": "results/a10-retrain-1/amendment-10.json#/across_seeds/question_only_pooled_auc/max",
+     "op": "round:3"
+    },
+    {
+     "display": "0.809",
+     "source": "results/a10-retrain-1/amendment-10.json#/released_probe/point/question_only_pooled_auc",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C44",
+   "text": "The first second implementation of AMENDMENT-10 failed 1 of 200 checks: training trace 411 has one chunk with neither a math-verify decision nor a judge verdict, which the sealed code leaves unlabeled. Corrected, it passed 201 of 201 checks with 6 of 6 planted corruptions rejected, and a downstream rerun of training and analysis from the stored labels and features matched on 298 of 298 fields with byte-identical probes.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/amendment-10-validation.json",
+    "results/amendment-10-validation.json#/checks",
+    "results/amendment-10-r2-validation.json",
+    "results/amendment-10-r2-validation.json#/checks",
+    "results/amendment-10-r2-validation.json#/corruption_tests",
+    "results/amendment-10-rerun.json#/n_compared"
+   ],
+   "display_values": [
+    "1",
+    "200",
+    "411",
+    "201",
+    "6",
+    "298"
+   ],
+   "checks": [
+    {
+     "display": "1",
+     "source": "results/amendment-10-validation.json",
+     "op": "text"
+    },
+    {
+     "display": "200",
+     "source": "results/amendment-10-validation.json#/checks",
+     "op": "len"
+    },
+    {
+     "display": "411",
+     "source": "results/amendment-10-r2-validation.json",
+     "op": "text"
+    },
+    {
+     "display": "201",
+     "source": "results/amendment-10-r2-validation.json#/checks",
+     "op": "len"
+    },
+    {
+     "display": "6",
+     "source": "results/amendment-10-r2-validation.json#/corruption_tests",
+     "op": "len"
+    },
+    {
+     "display": "298",
+     "source": "results/amendment-10-rerun.json#/n_compared",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C45",
+   "text": "Under a second judge from another model family (gemma2 9B instruct, 4-bit), only 101 of the 144 traces that were mixed under the first judge stay mixed. The second judge finds 217 mixed traces, 116 of them new, and splits the cohort into 4,754 merged chunks against 3,425; where both judges mark a chunk as reaching a result (2,129 chunks), they agree on its label for 0.866.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-9.md",
+    "results/a9-judge2-1/amendment-9.json#/mixed/judge1_mixed_still_mixed",
+    "results/a9-judge2-1/amendment-9.json#/mixed/judge1",
+    "results/a9-judge2-1/amendment-9.json#/mixed/judge2",
+    "results/a9-judge2-1/amendment-9.json#/mixed/judge2_only",
+    "results/a9-judge2-1/amendment-9.json#/point/judge2/n_chunks",
+    "results/a9-judge2-1/amendment-9.json#/point/judge1/n_chunks",
+    "results/a9-judge2-1/amendment-9.json#/merge_points/answered_by_both",
+    "results/a9-judge2-1/amendment-9.json#/merge_points/label_agreement_where_both"
+   ],
+   "display_values": [
+    "9",
+    "4",
+    "101",
+    "144",
+    "217",
+    "116",
+    "4,754",
+    "3,425",
+    "2,129",
+    "0.866"
+   ],
+   "checks": [
+    {
+     "display": "9",
+     "source": "AMENDMENT-9.md",
+     "op": "text"
+    },
+    {
+     "display": "4",
+     "source": "AMENDMENT-9.md",
+     "op": "text"
+    },
+    {
+     "display": "101",
+     "source": "results/a9-judge2-1/amendment-9.json#/mixed/judge1_mixed_still_mixed",
+     "op": "int"
+    },
+    {
+     "display": "144",
+     "source": "results/a9-judge2-1/amendment-9.json#/mixed/judge1",
+     "op": "int"
+    },
+    {
+     "display": "217",
+     "source": "results/a9-judge2-1/amendment-9.json#/mixed/judge2",
+     "op": "int"
+    },
+    {
+     "display": "116",
+     "source": "results/a9-judge2-1/amendment-9.json#/mixed/judge2_only",
+     "op": "int"
+    },
+    {
+     "display": "4,754",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge2/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "3,425",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge1/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "2,129",
+     "source": "results/a9-judge2-1/amendment-9.json#/merge_points/answered_by_both",
+     "op": "int"
+    },
+    {
+     "display": "0.866",
+     "source": "results/a9-judge2-1/amendment-9.json#/merge_points/label_agreement_where_both",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C46",
+   "text": "With the released probe on the second judge's labels, within-trace AUC is 0.679 pair-weighted (95% interval 0.626 to 0.729) and 0.683 trace-weighted (0.644 to 0.722), against 0.587 and 0.620 under the first judge, while pooled AUC is 0.837 against 0.838. Both lower bounds are above 0.5 under the second judge too. The two judges share the window prompt, the merge rule and math-verify, so this is not a test against an independent labeling; the size depends on the judge: paired second minus first judge intervals are 0.015 to 0.186 pair-weighted and 0.004 to 0.123 trace-weighted.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/a9-judge2-1/amendment-9.json#/point/judge2/within_auc_pairs",
+    "PROTOCOL.md",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/within_auc_pairs/lo",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/within_auc_pairs/hi",
+    "results/a9-judge2-1/amendment-9.json#/point/judge2/within_auc_traces",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/within_auc_traces/lo",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/within_auc_traces/hi",
+    "results/a9-judge2-1/amendment-9.json#/point/judge1/within_auc_pairs",
+    "results/a9-judge2-1/amendment-9.json#/point/judge1/within_auc_traces",
+    "results/a9-judge2-1/amendment-9.json#/point/judge2/pooled_auc",
+    "results/a9-judge2-1/amendment-9.json#/point/judge1/pooled_auc",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2_minus_judge1/within_auc_pairs/lo",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2_minus_judge1/within_auc_pairs/hi",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2_minus_judge1/within_auc_traces/lo",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2_minus_judge1/within_auc_traces/hi",
+    "AMENDMENT-9.md"
+   ],
+   "display_values": [
+    "0.679",
+    "95%",
+    "0.626",
+    "0.729",
+    "0.683",
+    "0.644",
+    "0.722",
+    "0.587",
+    "0.620",
+    "0.837",
+    "0.838",
+    "0.5",
+    "0.015",
+    "0.186",
+    "0.004",
+    "0.123"
+   ],
+   "checks": [
+    {
+     "display": "0.679",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge2/within_auc_pairs",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.626",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.729",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/within_auc_pairs/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.683",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge2/within_auc_traces",
+     "op": "round:3"
+    },
+    {
+     "display": "0.644",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/within_auc_traces/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.722",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/within_auc_traces/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.587",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge1/within_auc_pairs",
+     "op": "round:3"
+    },
+    {
+     "display": "0.620",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge1/within_auc_traces",
+     "op": "round:3"
+    },
+    {
+     "display": "0.837",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge2/pooled_auc",
+     "op": "round:3"
+    },
+    {
+     "display": "0.838",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge1/pooled_auc",
+     "op": "round:3"
+    },
+    {
+     "display": "0.5",
+     "source": "AMENDMENT-9.md",
+     "op": "text"
+    },
+    {
+     "display": "0.015",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2_minus_judge1/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.186",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2_minus_judge1/within_auc_pairs/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.004",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2_minus_judge1/within_auc_traces/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.123",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2_minus_judge1/within_auc_traces/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C47",
+   "text": "Under the second judge, pooled minus pair-weighted within-trace AUC is 0.158 (0.103 to 0.216), against 0.251 under the first judge: smaller, and still above 0.10.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/a9-judge2-1/amendment-9.json#/point/judge2/pooled_minus_within",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/pooled_minus_within/lo",
+    "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/pooled_minus_within/hi",
+    "results/a9-judge2-1/amendment-9.json#/point/judge1/pooled_minus_within",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "0.158",
+    "0.103",
+    "0.216",
+    "0.251",
+    "0.10"
+   ],
+   "checks": [
+    {
+     "display": "0.158",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge2/pooled_minus_within",
+     "op": "round:3"
+    },
+    {
+     "display": "0.103",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/pooled_minus_within/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.216",
+     "source": "results/a9-judge2-1/amendment-9.json#/bootstrap/0/judge2/pooled_minus_within/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.251",
+     "source": "results/a9-judge2-1/amendment-9.json#/point/judge1/pooled_minus_within",
+     "op": "round:3"
+    },
+    {
+     "display": "0.10",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C48",
+   "text": "Replaying the paper's early-exit rule at threshold 0.85 on the stored scores of 484 traces saves 0.152 (0.124 to 0.185) of the tokens up to the last labeled chunk at accuracy 0.715 (0.674 to 0.754). Against a rule fed only the score read at the end of the question, taken at the same saving, there is no detected difference: probe minus question-only accuracy is -0.002 (-0.025 to 0.020), and that interval does not meet the sealed plus or minus 0.02 equivalence. The blind rule may pick its setting at the probe's saving, which favours it slightly.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-8.md",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/n_traces",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/point/probe_saving",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/intervals/0/probe_saving/lo",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/intervals/0/probe_saving/hi",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/point/probe_accuracy",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/intervals/0/probe_accuracy/lo",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/intervals/0/probe_accuracy/hi",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-1/point",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-1/interval/lo",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-1/interval/hi"
+   ],
+   "display_values": [
+    "0.85",
+    "484",
+    "0.152",
+    "0.124",
+    "0.185",
+    "0.715",
+    "0.674",
+    "0.754",
+    "-0.002",
+    "-0.025",
+    "0.020"
+   ],
+   "checks": [
+    {
+     "display": "0.85",
+     "source": "AMENDMENT-8.md",
+     "op": "text"
+    },
+    {
+     "display": "484",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/n_traces",
+     "op": "int"
+    },
+    {
+     "display": "0.152",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/point/probe_saving",
+     "op": "round:3"
+    },
+    {
+     "display": "0.124",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/intervals/0/probe_saving/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.185",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/intervals/0/probe_saving/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.715",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/point/probe_accuracy",
+     "op": "round:3"
+    },
+    {
+     "display": "0.674",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/intervals/0/probe_accuracy/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.754",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/thresholds/0.85/intervals/0/probe_accuracy/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.002",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-1/point",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.025",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-1/interval/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.020",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-1/interval/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C49",
+   "text": "Against the paper's own comparator, stopping after a fixed number of chunks, the probe rule's accuracy difference at the same saving is -0.001 (-0.029 to 0.025). The early-exit replay passed a second implementation (621 of 621 checks, 9 of 9 planted corruptions rejected) and a downstream rerun from the stored scores that matched on 806 of 806 fields.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-2/point",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-2/interval/lo",
+    "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-2/interval/hi",
+    "results/amendment-8-validation.json#/n_checks",
+    "results/amendment-8-validation.json#/corruption_tests",
+    "results/amendment-8-rerun.json#/n_compared"
+   ],
+   "display_values": [
+    "-0.001",
+    "-0.029",
+    "0.025",
+    "621",
+    "9",
+    "806"
+   ],
+   "checks": [
+    {
+     "display": "-0.001",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-2/point",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.029",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-2/interval/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.025",
+     "source": "results/a8-early-exit-1/amendment-8.json#/last_real_token/endpoints/E8-2/interval/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "621",
+     "source": "results/amendment-8-validation.json#/n_checks",
+     "op": "int"
+    },
+    {
+     "display": "9",
+     "source": "results/amendment-8-validation.json#/corruption_tests",
+     "op": "len"
+    },
+    {
+     "display": "806",
+     "source": "results/amendment-8-rerun.json#/n_compared",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C36",
+   "text": "Inside a trace the released probe ranks a right chunk above a wrong one at 0.587 when each pair counts equally (95% interval 0.491 to 0.662) and at 0.620 when each of the 144 mixed traces counts equally (0.562 to 0.678), against a pooled AUC of 0.838 (0.810 to 0.862) over the same 3,425 chunks; chance is 0.5.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/cohort-run-4/analysis-cohort.json#/point/within_auc_pairs",
+    "PROTOCOL.md",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/hi",
+    "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/point",
+    "results/amendment-6-extras.json#/current_arm_cohort/traces_with_both_classes",
+    "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/lo",
+    "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/hi",
+    "results/cohort-run-4/analysis-cohort.json#/point/pooled_auc",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_auc/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_auc/hi",
+    "results/cohort-run-4/analysis-cohort.json#/point/n_chunks"
+   ],
+   "display_values": [
+    "0.587",
+    "95%",
+    "0.491",
+    "0.662",
+    "0.620",
+    "144",
+    "0.562",
+    "0.678",
+    "0.838",
+    "0.810",
+    "0.862",
+    "3,425",
+    "0.5"
+   ],
+   "checks": [
+    {
+     "display": "0.587",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/within_auc_pairs",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.491",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.662",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.620",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/point",
+     "op": "round:3"
+    },
+    {
+     "display": "144",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/traces_with_both_classes",
+     "op": "int"
+    },
+    {
+     "display": "0.562",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.678",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.838",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/pooled_auc",
+     "op": "round:3"
+    },
+    {
+     "display": "0.810",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_auc/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.862",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_auc/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "3,425",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "0.5",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C21",
+   "text": "Giving every chunk its trace's mean probe score, which uses the trace's later chunks and cannot rank chunks inside a trace, gives a pooled AUC of 0.860 (95% interval 0.828 to 0.887), 0.022 above the probe's own chunk scores (paired interval 0.011 to 0.033): a score with no within-trace ranking beats the chunk scores on the pooled metric.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_pooled_auc/point",
+    "PROTOCOL.md",
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_pooled_auc/ci/0/lo",
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_pooled_auc/ci/0/hi",
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_minus_probe_pooled_auc/point",
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_minus_probe_pooled_auc/ci/0/lo",
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_minus_probe_pooled_auc/ci/0/hi",
+    "AMENDMENT-6.md"
+   ],
+   "display_values": [
+    "0.860",
+    "95%",
+    "0.828",
+    "0.887",
+    "0.022",
+    "0.011",
+    "0.033"
+   ],
+   "checks": [
+    {
+     "display": "0.860",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_pooled_auc/point",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.828",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_pooled_auc/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.887",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_pooled_auc/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.022",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_minus_probe_pooled_auc/point",
+     "op": "round:3"
+    },
+    {
+     "display": "0.011",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_minus_probe_pooled_auc/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.033",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/trace_mean_minus_probe_pooled_auc/ci/0/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C37",
+   "text": "Question-only minus the released probe's pooled AUC is -0.029 (95% paired interval -0.064 to 0.003), so the released probe's chunk scores are not shown to beat the same probe read at the end of the question, before any reasoning token. This interval was computed in fix round 2 after the point values were known; no sealed rule covers it.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/paired-intervals-r2.json#/point_differences/question_only_minus_probe_pooled",
+    "PROTOCOL.md",
+    "results/paired-intervals-r2.json#/streams/0/question_only_minus_probe_pooled/lo",
+    "results/paired-intervals-r2.json#/streams/0/question_only_minus_probe_pooled/hi"
+   ],
+   "display_values": [
+    "-0.029",
+    "95%",
+    "-0.064",
+    "0.003"
+   ],
+   "checks": [
+    {
+     "display": "-0.029",
+     "source": "results/paired-intervals-r2.json#/point_differences/question_only_minus_probe_pooled",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "-0.064",
+     "source": "results/paired-intervals-r2.json#/streams/0/question_only_minus_probe_pooled/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.003",
+     "source": "results/paired-intervals-r2.json#/streams/0/question_only_minus_probe_pooled/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "text": "On 484 scored MATH-500 traces of the evaluation cohort (3,425 labeled chunks), the released probe's within-trace ROC-AUC is 0.587 (95% problem-cluster interval 0.491 to 0.662), against a pooled ROC-AUC of 0.838 (0.810 to 0.862); chance is 0.5 for both.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/cohort-run-4/analysis-cohort.json#/point/n_traces",
+    "results/cohort-run-4/analysis-cohort.json#/point/n_chunks",
+    "results/cohort-run-4/analysis-cohort.json#/point/within_auc_pairs",
+    "PROTOCOL.md",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/hi",
+    "results/cohort-run-4/analysis-cohort.json#/point/pooled_auc",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_auc/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_auc/hi"
+   ],
+   "display_values": [
+    "484",
+    "3,425",
+    "0.587",
+    "95%",
+    "0.491",
+    "0.662",
+    "0.838",
+    "0.810",
+    "0.862",
+    "0.5"
+   ],
+   "checks": [
+    {
+     "display": "484",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/n_traces",
+     "op": "int"
+    },
+    {
+     "display": "3,425",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "0.587",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/within_auc_pairs",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.491",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.662",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.838",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/pooled_auc",
+     "op": "round:3"
+    },
+    {
+     "display": "0.810",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_auc/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.862",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_auc/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.5",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C20",
+   "text": "The within-trace interval runs from 0.491 to 0.662, so this design cannot tell a within-trace AUC at chance, 0.5, from one of about 0.66.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/hi",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "0.491",
+    "0.662",
+    "0.5",
+    "0.66"
+   ],
+   "checks": [
+    {
+     "display": "0.491",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.662",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.5",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.66",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/hi",
+     "op": "round:2"
+    }
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Weighting each of the 144 mixed traces equally instead of each right-wrong pair, the within-trace AUC is 0.620 (95% interval 0.562 to 0.678), which excludes chance; the pair-weighted 0.587 gives more weight to traces with more right-wrong pairs.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-6-extras.json#/current_arm_cohort/traces_with_both_classes",
+    "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/point",
+    "PROTOCOL.md",
+    "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/lo",
+    "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/hi",
+    "results/cohort-run-4/analysis-cohort.json#/point/within_auc_pairs",
+    "AMENDMENT-6.md",
+    "results/amendment-6-validation.json#/passed"
+   ],
+   "display_values": [
+    "144",
+    "0.620",
+    "95%",
+    "0.562",
+    "0.678",
+    "0.587"
+   ],
+   "checks": [
+    {
+     "display": "144",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/traces_with_both_classes",
+     "op": "int"
+    },
+    {
+     "display": "0.620",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/point",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.562",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.678",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.587",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/within_auc_pairs",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The primary endpoint D, pooled minus within-trace AUC, is 0.251 (95% interval 0.168 to 0.352) and meets outcome rule b of the locally hash-sealed protocol (within-trace interval includes 0.5, D lower bound above 0.10). Because within-trace pairs are 0.13% of all right-versus-wrong pairs, the pooled AUC is almost entirely a comparison across traces, and D restates the two AUCs rather than adding a third result.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/cohort-run-4-validation.json#/recomputed/analysis-cohort.json/D",
+    "PROTOCOL.md",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_minus_within/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_minus_within/hi",
+    "results/cohort-run-4/analysis-cohort.json#/point/within_pair_fraction",
+    "results/cohort-run-4-validation.json#/recomputed/analysis-cohort.json/outcome_rule"
+   ],
+   "display_values": [
+    "0.251",
+    "95%",
+    "0.168",
+    "0.352",
+    "0.5",
+    "0.10",
+    "0.13"
+   ],
+   "checks": [
+    {
+     "display": "0.251",
+     "source": "results/cohort-run-4-validation.json#/recomputed/analysis-cohort.json/D",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.168",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_minus_within/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.352",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/pooled_minus_within/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.5",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.10",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.13",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/within_pair_fraction",
+     "op": "pct:2"
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Resampling streams 1 and 2 give the same outcome: D lower bounds 0.171 and 0.170, within-trace intervals 0.493 to 0.658 and 0.493 to 0.660.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/1/pooled_minus_within/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/2/pooled_minus_within/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/1/within_auc_pairs/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/1/within_auc_pairs/hi",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/2/within_auc_pairs/hi"
+   ],
+   "display_values": [
+    "1",
+    "2",
+    "0.171",
+    "0.170",
+    "0.493",
+    "0.658",
+    "0.660"
+   ],
+   "checks": [
+    {
+     "display": "1",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap",
+     "op": "text"
+    },
+    {
+     "display": "2",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap",
+     "op": "text"
+    },
+    {
+     "display": "0.171",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/1/pooled_minus_within/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.170",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/2/pooled_minus_within/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.493",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/1/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.658",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/1/within_auc_pairs/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.660",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/2/within_auc_pairs/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "H1 is not supported: it needed the lower bound of the pair-weighted within-trace interval above 0.5, and that bound is 0.491. The trace-weighted lower bound, 0.562, is above 0.5, so this is not evidence that the within-trace signal is zero.",
+   "label": "actual local execution",
+   "evidence": [
+    "PROTOCOL.md",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/lo",
+    "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/lo"
+   ],
+   "display_values": [
+    "0.5",
+    "0.491",
+    "0.562"
+   ],
+   "checks": [
+    {
+     "display": "0.5",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.491",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_auc_pairs/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.562",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/within_auc_traces/ci/0/lo",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C27",
+   "text": "The bar item of more seeds than the paper is met by AMENDMENT-10: five fresh probe trainings with seeds 0 to 4. The three resampling streams are bootstrap streams, not model seeds, and the judge runs at temperature 0.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-10.md"
+   ],
+   "display_values": [
+    "five",
+    "0",
+    "4"
+   ],
+   "checks": [
+    {
+     "display": "five",
+     "source": "AMENDMENT-10.md",
+     "op": "text"
+    },
+    {
+     "display": "0",
+     "source": "AMENDMENT-10.md",
+     "op": "text"
+    },
+    {
+     "display": "4",
+     "source": "AMENDMENT-10.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C40",
+   "text": "AMENDMENT-9 ran to exit 0. Its run record was written outside the launcher, after the launcher's chain shell had been stopped while the score phase kept running; a relaunch of the chain was refused with exit 2 because its label phase had already finished, and that exit-2 record is kept aside as results/a9-judge2-1.run-record.relaunch-rc2-orchestrator.json. One of 1,044 second-judge windows failed.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/a9-judge2-1.run-record.json#/exit_code",
+    "results/a9-judge2-1.run-record.relaunch-rc2-orchestrator.json#/exit_code",
+    "results/a9-judge2-1/amendment-9.json#/judge2_windows"
+   ],
+   "display_values": [
+    "0",
+    "2",
+    "1,044"
+   ],
+   "checks": [
+    {
+     "display": "0",
+     "source": "results/a9-judge2-1.run-record.json#/exit_code",
+     "op": "int"
+    },
+    {
+     "display": "2",
+     "source": "results/a9-judge2-1.run-record.relaunch-rc2-orchestrator.json#/exit_code",
+     "op": "int"
+    },
+    {
+     "display": "1,044",
+     "source": "results/a9-judge2-1/amendment-9.json#/judge2_windows",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Within-trace pairs are 3,892 of 2,931,900 right-versus-wrong chunk pairs (0.13%), from 144 traces that contain both a right and a wrong chunk.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/cohort-run-4/analysis-cohort.json#/point/within_pairs",
+    "results/cohort-run-4/analysis-cohort.json#/point/all_pairs",
+    "results/cohort-run-4/analysis-cohort.json#/point/within_pair_fraction",
+    "results/cohort-run-4/analysis-cohort.json#/point/traces_with_both_classes"
+   ],
+   "display_values": [
+    "3,892",
+    "2,931,900",
+    "0.13",
+    "144"
+   ],
+   "checks": [
+    {
+     "display": "3,892",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/within_pairs",
+     "op": "int"
+    },
+    {
+     "display": "2,931,900",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/all_pairs",
+     "op": "int"
+    },
+    {
+     "display": "0.13",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/within_pair_fraction",
+     "op": "pct:2"
+    },
+    {
+     "display": "144",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/traces_with_both_classes",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The released probe applied to the hidden state at the end of the question, before any reasoning token, reaches a pooled AUC of 0.809 (95% interval 0.770 to 0.842).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/question_only_pooled_auc/point",
+    "PROTOCOL.md",
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/question_only_pooled_auc/ci/0/lo",
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/question_only_pooled_auc/ci/0/hi",
+    "AMENDMENT-6.md"
+   ],
+   "display_values": [
+    "0.809",
+    "95%",
+    "0.770",
+    "0.842"
+   ],
+   "checks": [
+    {
+     "display": "0.809",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/question_only_pooled_auc/point",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.770",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/question_only_pooled_auc/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.842",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/question_only_pooled_auc/ci/0/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C22",
+   "text": "On the 144 mixed traces alone (1,493 chunks), the pooled AUC is 0.741 (95% interval 0.699 to 0.781) and D is 0.154 (0.072 to 0.253).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-6-extras.json#/current_arm_mixed_traces/n_traces",
+    "results/amendment-6-extras.json#/current_arm_mixed_traces/n_chunks",
+    "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_auc/point",
+    "PROTOCOL.md",
+    "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_auc/ci/0/lo",
+    "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_auc/ci/0/hi",
+    "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_minus_within/point",
+    "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_minus_within/ci/0/lo",
+    "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_minus_within/ci/0/hi",
+    "AMENDMENT-6.md"
+   ],
+   "display_values": [
+    "144",
+    "1,493",
+    "0.741",
+    "95%",
+    "0.699",
+    "0.781",
+    "0.154",
+    "0.072",
+    "0.253"
+   ],
+   "checks": [
+    {
+     "display": "144",
+     "source": "results/amendment-6-extras.json#/current_arm_mixed_traces/n_traces",
+     "op": "int"
+    },
+    {
+     "display": "1,493",
+     "source": "results/amendment-6-extras.json#/current_arm_mixed_traces/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "0.741",
+     "source": "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_auc/point",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.699",
+     "source": "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_auc/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.781",
+     "source": "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_auc/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.154",
+     "source": "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_minus_within/point",
+     "op": "round:3"
+    },
+    {
+     "display": "0.072",
+     "source": "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_minus_within/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.253",
+     "source": "results/amendment-6-extras.json#/current_arm_mixed_traces/pooled_minus_within/ci/0/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Chunk position alone ranks the right chunk above the wrong one within a trace at 0.557 (descriptive); the probe's within-trace AUC minus that of chunk position has a 95% interval of -0.066 to 0.147.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/cohort-run-4/analysis-cohort.json#/point/position_within_auc_pairs",
+    "PROTOCOL.md",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_minus_position/lo",
+    "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_minus_position/hi"
+   ],
+   "display_values": [
+    "0.557",
+    "95%",
+    "-0.066",
+    "0.147"
+   ],
+   "checks": [
+    {
+     "display": "0.557",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/position_within_auc_pairs",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "-0.066",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_minus_position/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.147",
+     "source": "results/cohort-run-4/analysis-cohort.json#/bootstrap/0/within_minus_position/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C29",
+   "text": "At a rebuilt version of the batch layout in the released get_representation.sh (batches of 64 prompts, left padding, no attention mask, state read at the last position; the README's MATH-train example uses batches of 16), the released probe's within-trace AUC on the 484 scored cohort traces (144 mixed, 3,892 pairs) is 0.573 (95% interval 0.5004 to 0.645), beside 0.587 (0.491 to 0.662) at the last real token.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-6.md",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/n_traces",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/traces_with_both_classes",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_pairs",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/point",
+    "PROTOCOL.md",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/ci/0/hi",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_pairs/point",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_pairs/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_pairs/ci/0/hi",
+    "AMENDMENT-7.md",
+    "results/pad-arm-1-a7.run-record.json",
+    "FINDINGS.md"
+   ],
+   "display_values": [
+    "64",
+    "484",
+    "144",
+    "3,892",
+    "0.573",
+    "95%",
+    "0.5004",
+    "0.645",
+    "0.587",
+    "0.491",
+    "0.662",
+    "16"
+   ],
+   "checks": [
+    {
+     "display": "64",
+     "source": "AMENDMENT-6.md",
+     "op": "text"
+    },
+    {
+     "display": "484",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/n_traces",
+     "op": "int"
+    },
+    {
+     "display": "144",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/traces_with_both_classes",
+     "op": "int"
+    },
+    {
+     "display": "3,892",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_pairs",
+     "op": "int"
+    },
+    {
+     "display": "0.573",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/point",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.5004",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/ci/0/lo",
+     "op": "round:4"
+    },
+    {
+     "display": "0.645",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.587",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_pairs/point",
+     "op": "round:3"
+    },
+    {
+     "display": "0.491",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_pairs/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.662",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_pairs/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "16",
+     "source": "FINDINGS.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C30",
+   "text": "The padded pair-weighted lower bound is 0.5004 and the second implementation's own resampling stream gives 0.5012, so the bound touches chance, 0.5; at either layout the pair-weighted interval holds values near 0.5 and near 0.65.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-6.md",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/ci/0/lo",
+    "results/amendment-7-pad-validation.json#/recomputed/bootstrap_second_stream/cohort:pad:within_auc_pairs/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/ci/0/hi"
+   ],
+   "display_values": [
+    "0.5",
+    "0.5004",
+    "0.5012",
+    "0.65"
+   ],
+   "checks": [
+    {
+     "display": "0.5",
+     "source": "AMENDMENT-6.md",
+     "op": "text"
+    },
+    {
+     "display": "0.5004",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/ci/0/lo",
+     "op": "round:4"
+    },
+    {
+     "display": "0.5012",
+     "source": "results/amendment-7-pad-validation.json#/recomputed/bootstrap_second_stream/cohort:pad:within_auc_pairs/lo",
+     "op": "round:4"
+    },
+    {
+     "display": "0.65",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_pairs/ci/0/hi",
+     "op": "round:2"
+    }
+   ]
+  },
+  {
+   "id": "C31",
+   "text": "Padded layout minus last real token, paired on the same resamples of the cohort: within-trace AUC -0.014 (95% interval -0.069 to 0.054), so no difference is detected and one larger than 0.05 is not ruled out; pooled AUC -0.042 (-0.061 to -0.024), an interval that excludes 0; D -0.028 (-0.094 to 0.025).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/within_auc_pairs/point",
+    "PROTOCOL.md",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/within_auc_pairs/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/within_auc_pairs/ci/0/hi",
+    "AMENDMENT-6.md",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_auc/point",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_auc/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_auc/ci/0/hi",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_minus_within/point",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_minus_within/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_minus_within/ci/0/hi"
+   ],
+   "display_values": [
+    "-0.014",
+    "95%",
+    "-0.069",
+    "0.054",
+    "0.05",
+    "-0.042",
+    "-0.061",
+    "-0.024",
+    "-0.028",
+    "-0.094",
+    "0.025"
+   ],
+   "checks": [
+    {
+     "display": "-0.014",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/within_auc_pairs/point",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "-0.069",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/within_auc_pairs/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.054",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/within_auc_pairs/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.05",
+     "source": "AMENDMENT-6.md",
+     "op": "text"
+    },
+    {
+     "display": "-0.042",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_auc/point",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.061",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_auc/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.024",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_auc/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.028",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_minus_within/point",
+     "op": "round:3"
+    },
+    {
+     "display": "-0.094",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_minus_within/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.025",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_minus_current/pooled_minus_within/ci/0/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C34",
+   "text": "At that padded layout the pooled AUC on the cohort is 0.796 (95% interval 0.763 to 0.825) against 0.838 (0.810 to 0.862) at the last real token, and D, pooled minus within-trace AUC, is 0.223 (0.148 to 0.299) against 0.251 (0.168 to 0.352).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_auc/point",
+    "PROTOCOL.md",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_auc/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_auc/ci/0/hi",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_auc/point",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_auc/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_auc/ci/0/hi",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_minus_within/point",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_minus_within/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_minus_within/ci/0/hi",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_minus_within/point",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_minus_within/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_minus_within/ci/0/hi",
+    "AMENDMENT-7.md"
+   ],
+   "display_values": [
+    "0.796",
+    "95%",
+    "0.763",
+    "0.825",
+    "0.838",
+    "0.810",
+    "0.862",
+    "0.223",
+    "0.148",
+    "0.299",
+    "0.251",
+    "0.168",
+    "0.352"
+   ],
+   "checks": [
+    {
+     "display": "0.796",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_auc/point",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.763",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_auc/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.825",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_auc/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.838",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_auc/point",
+     "op": "round:3"
+    },
+    {
+     "display": "0.810",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_auc/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.862",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_auc/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.223",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_minus_within/point",
+     "op": "round:3"
+    },
+    {
+     "display": "0.148",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_minus_within/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.299",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/pooled_minus_within/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.251",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_minus_within/point",
+     "op": "round:3"
+    },
+    {
+     "display": "0.168",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_minus_within/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.352",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/pooled_minus_within/ci/0/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C33",
+   "text": "At the padded layout the trace-weighted within-trace AUC is 0.624 (95% interval 0.568 to 0.680) against 0.620 (0.562 to 0.678) at the last real token.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_traces/point",
+    "PROTOCOL.md",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_traces/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_traces/ci/0/hi",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_traces/point",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_traces/ci/0/lo",
+    "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_traces/ci/0/hi",
+    "AMENDMENT-6.md"
+   ],
+   "display_values": [
+    "0.624",
+    "95%",
+    "0.568",
+    "0.680",
+    "0.620",
+    "0.562",
+    "0.678"
+   ],
+   "checks": [
+    {
+     "display": "0.624",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_traces/point",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.568",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_traces/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.680",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/pad_arm/within_auc_traces/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.620",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_traces/point",
+     "op": "round:3"
+    },
+    {
+     "display": "0.562",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_traces/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.678",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/current_arm/within_auc_traces/ci/0/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C38",
+   "text": "Padded layout minus last real token, trace-weighted within-trace AUC: 0.004 (95% paired interval -0.053 to 0.062) on the same resamples, so no difference is detected. This interval was computed in fix round 2 after the point values were known.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/paired-intervals-r2.json#/point_differences/padded_minus_last_real_within_traces",
+    "PROTOCOL.md",
+    "results/paired-intervals-r2.json#/streams/0/padded_minus_last_real_within_traces/lo",
+    "results/paired-intervals-r2.json#/streams/0/padded_minus_last_real_within_traces/hi"
+   ],
+   "display_values": [
+    "0.004",
+    "95%",
+    "-0.053",
+    "0.062"
+   ],
+   "checks": [
+    {
+     "display": "0.004",
+     "source": "results/paired-intervals-r2.json#/point_differences/padded_minus_last_real_within_traces",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "-0.053",
+     "source": "results/paired-intervals-r2.json#/streams/0/padded_minus_last_real_within_traces/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.062",
+     "source": "results/paired-intervals-r2.json#/streams/0/padded_minus_last_real_within_traces/hi",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C35",
+   "text": "On all 500 traces (498 scored, 3,562 chunks) the padded layout gives a pooled AUC of 0.795 (95% interval 0.762 to 0.823), below the 0.836 at the last real token; both Table 11's 0.84 and Figure 2's 0.908 lie outside that interval. The second implementation did not recompute this number.",
+   "label": "actual local execution",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/pad-arm-1/analysis-all.json#/point/n_traces",
+    "results/pad-arm-1/analysis-all.json#/point/n_chunks",
+    "results/pad-arm-1/analysis-all.json#/point/pooled_auc",
+    "PROTOCOL.md",
+    "results/pad-arm-1/analysis-all.json#/bootstrap/0/pooled_auc/lo",
+    "results/pad-arm-1/analysis-all.json#/bootstrap/0/pooled_auc/hi",
+    "results/cohort-run-4/analysis-all.json#/point/pooled_auc",
+    "results/pad-arm-1/receipts/analyze-all.json.gz"
+   ],
+   "display_values": [
+    "500",
+    "498",
+    "3,562",
+    "0.795",
+    "95%",
+    "0.762",
+    "0.823",
+    "0.836",
+    "0.84",
+    "0.908"
+   ],
+   "checks": [
+    {
+     "display": "500",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "498",
+     "source": "results/pad-arm-1/analysis-all.json#/point/n_traces",
+     "op": "int"
+    },
+    {
+     "display": "3,562",
+     "source": "results/pad-arm-1/analysis-all.json#/point/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "0.795",
+     "source": "results/pad-arm-1/analysis-all.json#/point/pooled_auc",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.762",
+     "source": "results/pad-arm-1/analysis-all.json#/bootstrap/0/pooled_auc/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.823",
+     "source": "results/pad-arm-1/analysis-all.json#/bootstrap/0/pooled_auc/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.836",
+     "source": "results/cohort-run-4/analysis-all.json#/point/pooled_auc",
+     "op": "round:3"
+    },
+    {
+     "display": "0.84",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "0.908",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C32",
+   "text": "A second implementation recomputed every padded-layout number in the cohort report from the raw scores of all 498 padded traces and a rebuilt batch layout (129 of 129 checks passed, 9 of 9 planted corruptions rejected). In a clean rerun from a fresh environment, the corrected analysis matched on 125 of 125 fields, and a sealed random 20 of the 144 mixed traces were extracted again: 1 of 20 traces gave bit-equal scores, the largest chunk score difference was 0.015, and both AUCs on those traces agree within 0.0025, inside the 0.005 tolerance, so the result is within tolerance, not exact. The differences come from the extractor's cache of pad tokens, whose block split depends on which traces ran earlier in the same process; replaying that split predicts which of the 154 chunks are bit-equal with no error. The full 12.2-hour re-extraction was not repeated.",
+   "label": "separately implemented local validation; clean rerun (within tolerance, not exact)",
+   "evidence": [
+    "results/pad-arm-1-a7/amendment-7-full.json#/completeness/pad_arm_traces",
+    "results/amendment-7-pad-validation.json#/checks",
+    "results/amendment-7-pad-validation.json#/corruption_tests",
+    "AMENDMENT-7.md",
+    "validate/validate_amendment6_pad.py",
+    "results/rerun.json",
+    "results/amendment-7-rerun.json#/n_compared",
+    "results/pad-subset-rerun-1/compare.json",
+    "results/pad-subset-rerun-1-validation.json",
+    "results/pad-subset-rerun-1-diagnosis.json#/prediction_table",
+    "validate/diagnose_pad_subset_rerun.py"
+   ],
+   "display_values": [
+    "498",
+    "129",
+    "9",
+    "125",
+    "20",
+    "144",
+    "1",
+    "0.015",
+    "0.0025",
+    "0.005",
+    "154",
+    "12.2"
+   ],
+   "checks": [
+    {
+     "display": "498",
+     "source": "results/pad-arm-1-a7/amendment-7-full.json#/completeness/pad_arm_traces",
+     "op": "int"
+    },
+    {
+     "display": "129",
+     "source": "results/amendment-7-pad-validation.json#/checks",
+     "op": "len"
+    },
+    {
+     "display": "9",
+     "source": "results/amendment-7-pad-validation.json#/corruption_tests",
+     "op": "len"
+    },
+    {
+     "display": "12.2",
+     "source": "AMENDMENT-7.md",
+     "op": "text"
+    },
+    {
+     "display": "125",
+     "source": "results/amendment-7-rerun.json#/n_compared",
+     "op": "int"
+    },
+    {
+     "display": "20",
+     "source": "results/pad-subset-rerun-1/compare.json#/traces",
+     "op": "int"
+    },
+    {
+     "display": "144",
+     "source": "results/pad-subset-rerun-1-validation.json",
+     "op": "text"
+    },
+    {
+     "display": "1",
+     "source": "results/pad-subset-rerun-1/compare.json#/traces_probe_exact",
+     "op": "int"
+    },
+    {
+     "display": "0.015",
+     "source": "results/pad-subset-rerun-1/compare.json#/probe_max_abs_diff",
+     "op": "round:3"
+    },
+    {
+     "display": "0.0025",
+     "source": "results/pad-subset-rerun-1/compare.json#/auc_max_abs_diff",
+     "op": "round:4"
+    },
+    {
+     "display": "0.005",
+     "source": "AMENDMENT-7.md",
+     "op": "text"
+    },
+    {
+     "display": "154",
+     "source": "results/pad-subset-rerun-1-diagnosis.json#/chunks",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "On all 500 released MATH-500 traces (498 scored, 3,562 chunks), the pooled AUC is 0.836 (95% interval 0.809 to 0.861), ECE 0.050 and Brier 0.164; the paper reports about 0.908 in Figure 2, 0.84 in Table 11, and ECE 0.04 and Brier 0.12 in Table 1.",
+   "label": "released-output replay",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/cohort-run-4/analysis-all.json#/point/n_traces",
+    "results/cohort-run-4/analysis-all.json#/point/n_chunks",
+    "results/cohort-run-4/analysis-all.json#/point/pooled_auc",
+    "PROTOCOL.md",
+    "results/cohort-run-4/analysis-all.json#/bootstrap/0/pooled_auc/lo",
+    "results/cohort-run-4/analysis-all.json#/bootstrap/0/pooled_auc/hi",
+    "results/cohort-run-4/analysis-all.json#/point/ece",
+    "results/cohort-run-4/analysis-all.json#/point/brier"
+   ],
+   "display_values": [
+    "500",
+    "498",
+    "3,562",
+    "0.836",
+    "95%",
+    "0.809",
+    "0.861",
+    "0.050",
+    "0.164",
+    "0.908",
+    "Figure 2",
+    "0.84",
+    "Table 11",
+    "0.04",
+    "0.12",
+    "Table 1"
+   ],
+   "checks": [
+    {
+     "display": "500",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "498",
+     "source": "results/cohort-run-4/analysis-all.json#/point/n_traces",
+     "op": "int"
+    },
+    {
+     "display": "3,562",
+     "source": "results/cohort-run-4/analysis-all.json#/point/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "0.836",
+     "source": "results/cohort-run-4/analysis-all.json#/point/pooled_auc",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.809",
+     "source": "results/cohort-run-4/analysis-all.json#/bootstrap/0/pooled_auc/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.861",
+     "source": "results/cohort-run-4/analysis-all.json#/bootstrap/0/pooled_auc/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.050",
+     "source": "results/cohort-run-4/analysis-all.json#/point/ece",
+     "op": "round:3"
+    },
+    {
+     "display": "0.164",
+     "source": "results/cohort-run-4/analysis-all.json#/point/brier",
+     "op": "round:3"
+    },
+    {
+     "display": "0.908",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "Figure 2",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "0.84",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "Table 11",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "0.04",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "0.12",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "Table 1",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "This is a partial replay of the released probe, and it does not reproduce Figure 2's 0.908, which lies outside its interval; Table 11's 0.84 lies inside it, and the padded script layout gives 0.795. The tolerance written before the run (at least 0.828) cannot tell 0.84 from 0.908.",
+   "label": "released-output replay",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/pad-arm-1/analysis-all.json#/point/pooled_auc"
+   ],
+   "display_values": [
+    "0.84",
+    "0.908",
+    "0.828",
+    "0.795"
+   ],
+   "checks": [
+    {
+     "display": "0.84",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "0.908",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "0.828",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "0.795",
+     "source": "results/pad-arm-1/analysis-all.json#/point/pooled_auc",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C24",
+   "text": "In the paper, the in-distribution diagonal of Tables 11 to 15 is the same for all five models (GSM8K 0.82 and 0.04, MATH 0.84 and 0.03, KnowLogic 0.67 and 0.07), while Table 1 gives MATH ECE values from 0.03 to 0.13 across these models, so the 0.84 may not be specific to R1-Distill-Qwen-1.5B.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/GSM8K/0",
+    "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/GSM8K/1",
+    "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/MATH/0",
+    "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/MATH/1",
+    "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/KnowLogic/0",
+    "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/KnowLogic/1",
+    "results/count-ledger.json#/paper_table1_math_ece/R1-Distill-Llama-8B",
+    "results/count-ledger.json#/paper_table1_math_ece/QwQ-32B",
+    "results/count-ledger.json#/paper_diagonals_identical_across_five_tables"
+   ],
+   "display_values": [
+    "0.82",
+    "0.04",
+    "0.84",
+    "0.03",
+    "0.67",
+    "0.07",
+    "0.03",
+    "0.13"
+   ],
+   "checks": [
+    {
+     "display": "0.82",
+     "source": "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/GSM8K/0",
+     "op": "round:2"
+    },
+    {
+     "display": "0.04",
+     "source": "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/GSM8K/1",
+     "op": "round:2"
+    },
+    {
+     "display": "0.84",
+     "source": "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/MATH/0",
+     "op": "round:2"
+    },
+    {
+     "display": "0.03",
+     "source": "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/MATH/1",
+     "op": "round:2"
+    },
+    {
+     "display": "0.67",
+     "source": "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/KnowLogic/0",
+     "op": "round:2"
+    },
+    {
+     "display": "0.07",
+     "source": "results/count-ledger.json#/paper_tables_11_to_15_diagonals/Table 11 (R1-Distill-Qwen-1.5B)/KnowLogic/1",
+     "op": "round:2"
+    },
+    {
+     "display": "0.03",
+     "source": "results/count-ledger.json#/paper_table1_math_ece/R1-Distill-Llama-8B",
+     "op": "round:2"
+    },
+    {
+     "display": "0.13",
+     "source": "results/count-ledger.json#/paper_table1_math_ece/QwQ-32B",
+     "op": "round:2"
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "The paper's test set has 495 problems and 4,089 chunks (Table 4); ours has 500 traces, 2 of which end with no labeled chunk.",
+   "label": "released-output replay",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/cohort-run-4-validation.json#/recomputed/n_label_rows",
+    "results/cohort-run-4/analysis-all.json#/label_audit/traces_without_labeled_chunk"
+   ],
+   "display_values": [
+    "495",
+    "4,089",
+    "Table 4",
+    "500",
+    "2"
+   ],
+   "checks": [
+    {
+     "display": "495",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "4,089",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "Table 4",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "500",
+     "source": "results/cohort-run-4-validation.json#/recomputed/n_label_rows",
+     "op": "int"
+    },
+    {
+     "display": "2",
+     "source": "results/cohort-run-4/analysis-all.json#/label_audit/traces_without_labeled_chunk",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C39",
+   "text": "The local segmentation gives 7.15 chunks per trace on all 500 traces (3,562 chunks on 498 scored traces) and 7.08 in the cohort, against 8.26 in the paper's test set (4,089 chunks on 495 problems, Table 4), about 13% fewer per trace. This is the most concrete sign that the local segmentation differs from the authors'.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/paired-intervals-r2.json#/chunk_gap/ours_chunks_per_trace",
+    "results/paired-intervals-r2.json#/chunk_gap/ours_chunks",
+    "results/paired-intervals-r2.json#/chunk_gap/ours_traces_scored",
+    "results/paired-intervals-r2.json#/chunk_gap/cohort_chunks_per_trace",
+    "results/paired-intervals-r2.json#/chunk_gap/paper_chunks_per_trace",
+    "results/paired-intervals-r2.json#/chunk_gap/paper_chunks",
+    "results/paired-intervals-r2.json#/chunk_gap/paper_problems",
+    "results/paired-intervals-r2.json#/chunk_gap/fewer_per_trace_fraction"
+   ],
+   "display_values": [
+    "7.15",
+    "3,562",
+    "498",
+    "7.08",
+    "8.26",
+    "4,089",
+    "495",
+    "13"
+   ],
+   "checks": [
+    {
+     "display": "7.15",
+     "source": "results/paired-intervals-r2.json#/chunk_gap/ours_chunks_per_trace",
+     "op": "round:2"
+    },
+    {
+     "display": "3,562",
+     "source": "results/paired-intervals-r2.json#/chunk_gap/ours_chunks",
+     "op": "int"
+    },
+    {
+     "display": "498",
+     "source": "results/paired-intervals-r2.json#/chunk_gap/ours_traces_scored",
+     "op": "int"
+    },
+    {
+     "display": "7.08",
+     "source": "results/paired-intervals-r2.json#/chunk_gap/cohort_chunks_per_trace",
+     "op": "round:2"
+    },
+    {
+     "display": "8.26",
+     "source": "results/paired-intervals-r2.json#/chunk_gap/paper_chunks_per_trace",
+     "op": "round:2"
+    },
+    {
+     "display": "4,089",
+     "source": "results/paired-intervals-r2.json#/chunk_gap/paper_chunks",
+     "op": "int"
+    },
+    {
+     "display": "495",
+     "source": "results/paired-intervals-r2.json#/chunk_gap/paper_problems",
+     "op": "int"
+    },
+    {
+     "display": "13",
+     "source": "results/paired-intervals-r2.json#/chunk_gap/fewer_per_trace_fraction",
+     "op": "pct:0"
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The positive chunk rate is 0.508 in the cohort (95% interval 0.455 to 0.567). The precision, recall and accuracy in the paper's Table 9 for this model on MATH imply a test-set rate of about 0.556 (0.520 to 0.595 across the rounding of the printed values); the 68.46% in Table 4 is the training rate.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/positive_rate/point",
+    "PROTOCOL.md",
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/positive_rate/ci/0/lo",
+    "results/amendment-6-extras.json#/current_arm_cohort_controls/positive_rate/ci/0/hi",
+    "results/table9-backout.json#/implied_test_positive_rate",
+    "results/table9-backout.json#/rounding_range/lo",
+    "results/table9-backout.json#/rounding_range/hi",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "0.508",
+    "95%",
+    "0.455",
+    "0.567",
+    "0.556",
+    "0.520",
+    "0.595",
+    "68.46%",
+    "Table 4"
+   ],
+   "checks": [
+    {
+     "display": "0.508",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/positive_rate/point",
+     "op": "round:3"
+    },
+    {
+     "display": "95%",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.455",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/positive_rate/ci/0/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.567",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort_controls/positive_rate/ci/0/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "0.556",
+     "source": "results/table9-backout.json#/implied_test_positive_rate",
+     "op": "round:3"
+    },
+    {
+     "display": "0.520",
+     "source": "results/table9-backout.json#/rounding_range/lo",
+     "op": "round:3"
+    },
+    {
+     "display": "0.595",
+     "source": "results/table9-backout.json#/rounding_range/hi",
+     "op": "round:3"
+    },
+    {
+     "display": "68.46%",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    },
+    {
+     "display": "Table 4",
+     "source": "BASELINE_FIDELITY.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The local judge's own verdict agrees with math-verify on 2,639 of 3,403 cohort chunks where both decide (0.775, above the sealed floor of 0.67); 3,422 of 3,425 labels come from math-verify and 3 from the judge; 0 of 1,044 judge windows failed.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/cohort-run-4-validation.json#/recomputed/analysis-cohort.json/label_audit/agreement_count",
+    "results/cohort-run-4/analysis-cohort.json#/label_audit/chunks_both_decide",
+    "results/cohort-run-4/analysis-cohort.json#/label_audit/judge_vs_math_verify_agreement",
+    "PROTOCOL.md",
+    "results/cohort-run-4/analysis-cohort.json#/label_audit/label_sources/math_verify",
+    "results/cohort-run-4/analysis-cohort.json#/point/n_chunks",
+    "results/cohort-run-4/analysis-cohort.json#/label_audit/label_sources/judge",
+    "results/cohort-run-4/analysis-cohort.json#/label_audit/failed_windows",
+    "results/cohort-run-4/analysis-cohort.json#/label_audit/windows"
+   ],
+   "display_values": [
+    "2,639",
+    "3,403",
+    "0.775",
+    "0.67",
+    "3,422",
+    "3,425",
+    "3",
+    "0",
+    "1,044"
+   ],
+   "checks": [
+    {
+     "display": "2,639",
+     "source": "results/cohort-run-4-validation.json#/recomputed/analysis-cohort.json/label_audit/agreement_count",
+     "op": "int"
+    },
+    {
+     "display": "3,403",
+     "source": "results/cohort-run-4/analysis-cohort.json#/label_audit/chunks_both_decide",
+     "op": "int"
+    },
+    {
+     "display": "0.775",
+     "source": "results/cohort-run-4/analysis-cohort.json#/label_audit/judge_vs_math_verify_agreement",
+     "op": "round:3"
+    },
+    {
+     "display": "0.67",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "3,422",
+     "source": "results/cohort-run-4/analysis-cohort.json#/label_audit/label_sources/math_verify",
+     "op": "int"
+    },
+    {
+     "display": "3,425",
+     "source": "results/cohort-run-4/analysis-cohort.json#/point/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "3",
+     "source": "results/cohort-run-4/analysis-cohort.json#/label_audit/label_sources/judge",
+     "op": "int"
+    },
+    {
+     "display": "0",
+     "source": "results/cohort-run-4/analysis-cohort.json#/label_audit/failed_windows",
+     "op": "int"
+    },
+    {
+     "display": "1,044",
+     "source": "results/cohort-run-4/analysis-cohort.json#/label_audit/windows",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C23",
+   "text": "A rule relabel (the last boxed or 'answer is' statement in each chunk, graded by math-verify) labels 650 of 3,425 cohort chunks and agrees with the stored label on 0.886 of them; only 20 traces and 48 pairs then hold both classes, below the sealed floor of 60 traces and 500 pairs, so its within-trace AUC of 0.417 is descriptive.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-6-extras.json#/rule_relabel/chunks_with_rule_label",
+    "results/amendment-6-extras.json#/current_arm_cohort/n_chunks",
+    "results/amendment-6-extras.json#/rule_relabel/agreement_with_stored_labels",
+    "results/amendment-6-extras.json#/rule_relabel/current/traces_with_both_classes",
+    "results/amendment-6-extras.json#/rule_relabel/current/within_pairs",
+    "PROTOCOL.md",
+    "results/amendment-6-extras.json#/rule_relabel/current/within_auc_pairs/point",
+    "AMENDMENT-6.md"
+   ],
+   "display_values": [
+    "650",
+    "3,425",
+    "0.886",
+    "20",
+    "48",
+    "60",
+    "500",
+    "0.417"
+   ],
+   "checks": [
+    {
+     "display": "650",
+     "source": "results/amendment-6-extras.json#/rule_relabel/chunks_with_rule_label",
+     "op": "int"
+    },
+    {
+     "display": "3,425",
+     "source": "results/amendment-6-extras.json#/current_arm_cohort/n_chunks",
+     "op": "int"
+    },
+    {
+     "display": "0.886",
+     "source": "results/amendment-6-extras.json#/rule_relabel/agreement_with_stored_labels",
+     "op": "round:3"
+    },
+    {
+     "display": "20",
+     "source": "results/amendment-6-extras.json#/rule_relabel/current/traces_with_both_classes",
+     "op": "int"
+    },
+    {
+     "display": "48",
+     "source": "results/amendment-6-extras.json#/rule_relabel/current/within_pairs",
+     "op": "int"
+    },
+    {
+     "display": "60",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "500",
+     "source": "PROTOCOL.md",
+     "op": "text"
+    },
+    {
+     "display": "0.417",
+     "source": "results/amendment-6-extras.json#/rule_relabel/current/within_auc_pairs/point",
+     "op": "round:3"
+    }
+   ]
+  },
+  {
+   "id": "C25",
+   "text": "Raw verdicts are the judge's replies for paragraph chunks before merging: 21,754 for all 500 traces (14,605 for ids 0 to 338 and 7,149 for ids 339 to 499), merged into 3,562 labeled chunks; ids 0 to 11 hold 2,162 of them.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/count-ledger.json#/raw_verdicts_all",
+    "results/count-ledger.json#/traces",
+    "results/count-ledger.json#/raw_verdicts_ids_0_to_338",
+    "results/count-ledger.json#/raw_verdicts_ids_339_to_499",
+    "results/count-ledger.json#/merged_labeled_chunks_all",
+    "results/count-ledger.json#/raw_verdicts_ids_0_to_11"
+   ],
+   "display_values": [
+    "21,754",
+    "500",
+    "14,605",
+    "7,149",
+    "3,562",
+    "2,162"
+   ],
+   "checks": [
+    {
+     "display": "21,754",
+     "source": "results/count-ledger.json#/raw_verdicts_all",
+     "op": "int"
+    },
+    {
+     "display": "500",
+     "source": "results/count-ledger.json#/traces",
+     "op": "int"
+    },
+    {
+     "display": "14,605",
+     "source": "results/count-ledger.json#/raw_verdicts_ids_0_to_338",
+     "op": "int"
+    },
+    {
+     "display": "7,149",
+     "source": "results/count-ledger.json#/raw_verdicts_ids_339_to_499",
+     "op": "int"
+    },
+    {
+     "display": "3,562",
+     "source": "results/count-ledger.json#/merged_labeled_chunks_all",
+     "op": "int"
+    },
+    {
+     "display": "2,162",
+     "source": "results/count-ledger.json#/raw_verdicts_ids_0_to_11",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C18",
+   "text": "Ids 0 to 11, labeled in two separate runs on the shared judge server, have identical labels on 12 of 12 traces, 108 of 108 chunks and 2,162 of 2,162 raw verdicts (descriptive).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/determinism-ids-0-11.json#/check",
+    "results/determinism-ids-0-11.json#/result/traces_identical_labels",
+    "results/determinism-ids-0-11.json#/result/chunks_agree",
+    "results/determinism-ids-0-11.json#/result/raw_verdicts_agree"
+   ],
+   "display_values": [
+    "0",
+    "11",
+    "12",
+    "108",
+    "2,162"
+   ],
+   "checks": [
+    {
+     "display": "0",
+     "source": "results/determinism-ids-0-11.json#/check",
+     "op": "text"
+    },
+    {
+     "display": "11",
+     "source": "results/determinism-ids-0-11.json#/check",
+     "op": "text"
+    },
+    {
+     "display": "12",
+     "source": "results/determinism-ids-0-11.json#/result/traces_identical_labels",
+     "op": "int"
+    },
+    {
+     "display": "108",
+     "source": "results/determinism-ids-0-11.json#/result/chunks_agree",
+     "op": "int"
+    },
+    {
+     "display": "2,162",
+     "source": "results/determinism-ids-0-11.json#/result/raw_verdicts_agree",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "The clean rerun matched: a fresh environment relabeled all 500 traces and rescored them, giving the same label on 3,562 of 3,562 chunks and a largest probe score difference of 0.0.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/cohort-rerun-2-validation.json#/recomputed/n_label_rows",
+    "results/rerun.json#/info/chunks_compared",
+    "results/rerun.json#/info/max_abs_probe_score_diff"
+   ],
+   "display_values": [
+    "500",
+    "3,562",
+    "0.0"
+   ],
+   "checks": [
+    {
+     "display": "500",
+     "source": "results/cohort-rerun-2-validation.json#/recomputed/n_label_rows",
+     "op": "int"
+    },
+    {
+     "display": "3,562",
+     "source": "results/rerun.json#/info/chunks_compared",
+     "op": "int"
+    },
+    {
+     "display": "0.0",
+     "source": "results/rerun.json#/info/max_abs_probe_score_diff",
+     "op": "round:1"
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Split by judge server (descriptive): ids 0 to 338 agree on 339 of 339 traces, 2,512 of 2,512 chunks and 14,605 of 14,605 raw verdicts; ids 339 to 499 agree on 161 of 161 traces, 1,050 of 1,050 chunks and 7,149 of 7,149 raw verdicts.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/info/amendment_5_label_split",
+    "results/rerun.json#/info/amendment_5_label_split/ids 0 to 338 (first run: shared server 11434; rerun: dedicated 11436)/traces_identical_labels",
+    "results/rerun.json#/info/amendment_5_label_split/ids 0 to 338 (first run: shared server 11434; rerun: dedicated 11436)/chunks_agree",
+    "results/rerun.json#/info/amendment_5_label_split/ids 0 to 338 (first run: shared server 11434; rerun: dedicated 11436)/raw_verdicts_agree",
+    "results/rerun.json#/info/amendment_5_label_split/ids 339 to 499 (both runs: dedicated server 11436)/traces_identical_labels",
+    "results/rerun.json#/info/amendment_5_label_split/ids 339 to 499 (both runs: dedicated server 11436)/chunks_agree",
+    "results/rerun.json#/info/amendment_5_label_split/ids 339 to 499 (both runs: dedicated server 11436)/raw_verdicts_agree"
+   ],
+   "display_values": [
+    "0",
+    "338",
+    "339",
+    "2,512",
+    "14,605",
+    "499",
+    "161",
+    "1,050",
+    "7,149"
+   ],
+   "checks": [
+    {
+     "display": "0",
+     "source": "results/rerun.json#/info/amendment_5_label_split",
+     "op": "text"
+    },
+    {
+     "display": "338",
+     "source": "results/rerun.json#/info/amendment_5_label_split",
+     "op": "text"
+    },
+    {
+     "display": "339",
+     "source": "results/rerun.json#/info/amendment_5_label_split/ids 0 to 338 (first run: shared server 11434; rerun: dedicated 11436)/traces_identical_labels",
+     "op": "int"
+    },
+    {
+     "display": "2,512",
+     "source": "results/rerun.json#/info/amendment_5_label_split/ids 0 to 338 (first run: shared server 11434; rerun: dedicated 11436)/chunks_agree",
+     "op": "int"
+    },
+    {
+     "display": "14,605",
+     "source": "results/rerun.json#/info/amendment_5_label_split/ids 0 to 338 (first run: shared server 11434; rerun: dedicated 11436)/raw_verdicts_agree",
+     "op": "int"
+    },
+    {
+     "display": "499",
+     "source": "results/rerun.json#/info/amendment_5_label_split",
+     "op": "text"
+    },
+    {
+     "display": "161",
+     "source": "results/rerun.json#/info/amendment_5_label_split/ids 339 to 499 (both runs: dedicated server 11436)/traces_identical_labels",
+     "op": "int"
+    },
+    {
+     "display": "1,050",
+     "source": "results/rerun.json#/info/amendment_5_label_split/ids 339 to 499 (both runs: dedicated server 11436)/chunks_agree",
+     "op": "int"
+    },
+    {
+     "display": "7,149",
+     "source": "results/rerun.json#/info/amendment_5_label_split/ids 339 to 499 (both runs: dedicated server 11436)/raw_verdicts_agree",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "A second implementation recomputed the cohort run from its stored labels and features: 79 of 79 checks passed and 21 of 21 planted corruptions were rejected; on the rerun directory, 73 of 73 checks passed and 19 of 19 corruptions were rejected, the difference being the resume and parked-prefix checks, which do not apply to a fresh relabel.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/cohort-run-4-validation.json#/checks",
+    "results/cohort-run-4-validation.json#/corruption_tests",
+    "results/cohort-rerun-2-validation.json#/checks",
+    "results/cohort-rerun-2-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "79",
+    "21",
+    "73",
+    "19"
+   ],
+   "checks": [
+    {
+     "display": "79",
+     "source": "results/cohort-run-4-validation.json#/checks",
+     "op": "len"
+    },
+    {
+     "display": "21",
+     "source": "results/cohort-run-4-validation.json#/corruption_tests",
+     "op": "len"
+    },
+    {
+     "display": "73",
+     "source": "results/cohort-rerun-2-validation.json#/checks",
+     "op": "len"
+    },
+    {
+     "display": "19",
+     "source": "results/cohort-rerun-2-validation.json#/corruption_tests",
+     "op": "len"
+    }
+   ]
+  },
+  {
+   "id": "C26",
+   "text": "A second implementation recomputed every AMENDMENT-6 control above from the stored scores and labels (89 of 89 checks passed, 12 of 12 planted corruptions rejected), and a downstream rerun of those controls from the stored scores in a fresh environment matched on 118 of 118 fields.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "AMENDMENT-6.md",
+    "results/amendment-6-validation.json#/checks",
+    "results/amendment-6-validation.json#/corruption_tests",
+    "results/amendment-6-rerun.json#/n_compared",
+    "results/amendment-6-rerun.json#/matched"
+   ],
+   "display_values": [
+    "6",
+    "89",
+    "12",
+    "118"
+   ],
+   "checks": [
+    {
+     "display": "6",
+     "source": "AMENDMENT-6.md",
+     "op": "text"
+    },
+    {
+     "display": "89",
+     "source": "results/amendment-6-validation.json#/checks",
+     "op": "len"
+    },
+    {
+     "display": "12",
+     "source": "results/amendment-6-validation.json#/corruption_tests",
+     "op": "len"
+    },
+    {
+     "display": "118",
+     "source": "results/amendment-6-rerun.json#/n_compared",
+     "op": "int"
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "The first validation failed: on the 12-trace development slice it did not reject a planted feature change that moved a probe score by 0.0014, under its tolerance of 0.002; after AMENDMENT-3 lowered the tolerance to 1e-5, the validator passed 39 of 39 checks and rejected 12 of 12 corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/amendment-3-validation.json#/corruption_tests",
+    "results/validation-disposition.json",
+    "AMENDMENT-3.md",
+    "results/amendment-3-validation.json#/checks",
+    "results/dev-validation.json#/passed"
+   ],
+   "display_values": [
+    "12",
+    "0.0014",
+    "0.002",
+    "1e-5",
+    "39"
+   ],
+   "checks": [
+    {
+     "display": "12",
+     "source": "results/amendment-3-validation.json#/corruption_tests",
+     "op": "len"
+    },
+    {
+     "display": "0.0014",
+     "source": "results/validation-disposition.json",
+     "op": "text"
+    },
+    {
+     "display": "0.002",
+     "source": "results/validation-disposition.json",
+     "op": "text"
+    },
+    {
+     "display": "1e-5",
+     "source": "AMENDMENT-3.md",
+     "op": "text"
+    },
+    {
+     "display": "39",
+     "source": "results/amendment-3-validation.json#/checks",
+     "op": "len"
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "text": "Three earlier cohort runs stopped and are kept: one was killed after 12 of 500 traces, one lost the judge server on its first call, and one hit the 600 s judge timeout after 330 traces.",
+   "label": "actual local execution",
+   "evidence": [
+    "AMENDMENT-1.md",
+    "AMENDMENT-4.md",
+    "AMENDMENT-2.md",
+    "results/extension-run.json"
+   ],
+   "display_values": [
+    "12",
+    "500",
+    "600",
+    "330"
+   ],
+   "checks": [
+    {
+     "display": "12",
+     "source": "AMENDMENT-1.md",
+     "op": "text"
+    },
+    {
+     "display": "500",
+     "source": "AMENDMENT-1.md",
+     "op": "text"
+    },
+    {
+     "display": "600",
+     "source": "AMENDMENT-4.md",
+     "op": "text"
+    },
+    {
+     "display": "330",
+     "source": "AMENDMENT-4.md",
+     "op": "text"
+    }
+   ]
+  },
+  {
+   "id": "C28",
+   "text": "Bulut (arXiv 2609.03436) states this test on this paper as a prediction, that adding a question-only baseline and a within-problem evaluation will substantially shrink the reported gaps, and does not run it.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "SOURCES.md"
+   ],
+   "display_values": [
+    "2609.03436"
+   ],
+   "checks": [
+    {
+     "display": "2609.03436",
+     "source": "SOURCES.md",
+     "op": "text"
+    }
+   ]
+  }
+ ]
+}

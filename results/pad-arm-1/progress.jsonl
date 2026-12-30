@@ -1,0 +1,6 @@
+{"step": "extract-mixed", "returncode": 0, "seconds": 27840.8, "at": "2026-12-11T13:02:30+0530"}
+{"step": "analyze-mixed", "returncode": 0, "seconds": 286.6, "at": "2026-12-11T13:07:17+0530"}
+{"step": "extract-rest", "returncode": 0, "seconds": 16250.5, "at": "2026-12-12T06:25:44+0530"}
+{"step": "analyze-all", "returncode": 0, "seconds": 271.7, "at": "2026-12-12T06:30:16+0530"}
+{"step": "analyze-cohort", "returncode": 0, "seconds": 301.0, "at": "2026-12-12T06:35:17+0530"}
+{"step": "analyze-full", "returncode": 1, "seconds": 0.2, "at": "2026-12-12T06:35:17+0530"}

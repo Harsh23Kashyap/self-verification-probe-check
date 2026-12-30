@@ -1,0 +1,23 @@
+./results/a12-question-probe-1.run-record.json
+{"seed": 0, "epochs_run": 23, "best_val_loss": 0.6800718903541565, "pos_weight": 1.9540765285491943}
+{"seed": 1, "epochs_run": 35, "best_val_loss": 0.6790112257003784, "pos_weight": 1.9540765285491943}
+{"seed": 2, "epochs_run": 21, "best_val_loss": 0.6842103004455566, "pos_weight": 1.9540765285491943}
+{"seed": 3, "epochs_run": 49, "best_val_loss": 0.6613338589668274, "pos_weight": 1.9540765285491943}
+{"seed": 4, "epochs_run": 29, "best_val_loss": 0.6903378367424011, "pos_weight": 1.9540765285491943}
+{
+ "what": "seed mean of chunk probe minus question-only probe pooled AUC, sealed judge",
+ "chunk_pooled_auc": 0.860976192912446,
+ "question_probe_pooled_auc": 0.8276074218083836,
+ "chunk_minus_question": 0.0333687711040622,
+ "interval": {
+  "lo": 0.007525663568470403,
+  "hi": 0.06101587906879609,
+  "sd": 0.013652336831839416
+ },
+ "reading": {
+  "side": "chunk probe higher",
+  "equivalent_within_margin": false,
+  "chunk_better_by_more_than_margin": false,
+  "margin": 0.02
+ }
+}

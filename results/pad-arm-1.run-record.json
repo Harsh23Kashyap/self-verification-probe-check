@@ -1,0 +1,27 @@
+{
+ "ran": true,
+ "run": "pad-arm-1",
+ "command": "cd $PKG/../../toolkit && PRT_HEAVY_GB=8 python3 -m prt heavy -- $PKG/environment/.venv/bin/python $PKG/scripts/run_amendment6.py --run pad-arm-1 --phase mixed ; cd $PKG/../../toolkit && PRT_HEAVY_GB=8 python3 -m prt heavy -- $PKG/environment/.venv/bin/python $PKG/scripts/run_amendment6.py --run pad-arm-1 --phase rest (started 11 Dec 13:07 IST, stopped by the reboot with no receipt, resumed by scripts/resume_pad_arm_rest.sh)",
+ "queued": "2026-12-11T05:18:29+0530",
+ "started": "2026-12-11T05:18:29+05:30",
+ "finished": "2026-12-12T06:35:17+0530",
+ "exit_code": 1,
+ "outputs": [
+  "results/pad-arm-1/amendment-6-mixed.json",
+  "results/pad-arm-1/analysis-all.json",
+  "results/pad-arm-1/analysis-cohort.json",
+  "results/pad-arm-1/progress.jsonl",
+  "results/pad-arm-1/scores.jsonl"
+ ],
+ "receipts": 6,
+ "receipt_files": [
+  "analyze-all.json.gz",
+  "analyze-cohort.json.gz",
+  "analyze-full.json.gz",
+  "analyze-mixed.json.gz",
+  "extract-mixed.json.gz",
+  "extract-rest.json.gz"
+ ],
+ "amendment": "AMENDMENT-6.md",
+ "failure_kept": true
+}

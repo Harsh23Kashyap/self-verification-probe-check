@@ -1,0 +1,27 @@
+{
+ "label": "diagnosis (stored scores only)",
+ "script": "validate/diagnose_pad_subset_rerun.py",
+ "block": 1024,
+ "chunks": 154,
+ "bit_equal_chunks": 51,
+ "differing_chunks": 103,
+ "largest_pad_count_bit_equal": 8066,
+ "smallest_pad_count_differing": 8279,
+ "first_differing_block": {
+  "first_run": [
+   8192,
+   8690
+  ],
+  "rerun": [
+   8192,
+   8384
+  ]
+ },
+ "prediction_table": {
+  "predicted_equal_and_equal": 51,
+  "predicted_equal_but_differs": 0,
+  "predicted_differ_and_differs": 103,
+  "predicted_differ_but_equal": 0
+ },
+ "prediction_holds": true
+}

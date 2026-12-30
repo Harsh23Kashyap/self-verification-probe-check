@@ -1,0 +1,11 @@
+{
+ "label": "amendment-12",
+ "sealed_at": "2026-12-13T13:21:23+0530",
+ "files": {
+  "AMENDMENT-12.md": "665802eba6187d431aeeff4f1ed96987e1682bcbb8652832c30e9ef4517f2a36",
+  "scripts/amend10_train_eval.py": "4b3be8ddb93f0a956f82f19a9aa1ce38039f65723e578ab44f7bc263614bb777",
+  "scripts/amend12_question_probe.py": "711b5c630c459559804ab5e2cc2a09d0101d619d8e757cf8e6c009c670a0c96a",
+  "scripts/run_amendment11_12.py": "db54c91fc04cd5cc053a504ecf8c6b0144537368c3fb3f290905e3bce7c70fcd",
+  "tests/test_amendment11_12.py": "4c11e89f20483bc9e4fccd0ab7dd131783bd787f5ce5a372255ded77f4a2df43"
+ }
+}

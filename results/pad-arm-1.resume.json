@@ -1,0 +1,35 @@
+{
+ "what": "state of results/pad-arm-1 before the rest-phase resume (no amendment; sealed code unchanged)",
+ "written_at": "2026-12-12T01:54:47+0530",
+ "interruption": "laptop reboot about 22:45 IST on 11 Dec stopped step extract-rest (started 11 Dec 13:07 IST) before it returned, so it left no receipt and no exit line",
+ "scores_lines": 158,
+ "mixed_traces_scored": 144,
+ "rest_traces_scored": 14,
+ "rest_traces_total": 354,
+ "rest_ids_already_scored": [
+  1,
+  2,
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  17
+ ],
+ "feature_files": 158,
+ "feature_files_without_score_line": 0,
+ "partial_last_line": false,
+ "sha256": {
+  "results/pad-arm-1/scores.jsonl": "cfe3775ec8a29a058f9fb406b99eb8dab682d21ef117aa4e53112e9edd78aa25",
+  "results/pad-arm-1/amendment-6-mixed.json": "b2276c7fd88078b7a97fcedfb2eff3bcd96b07e7210fb5ac992fbe0526be8087",
+  "scripts/resume_pad_arm_rest.sh": "4dd1b36de3d2c31b3250abf8b6c375e65a90fcfc4985855a5244c1572e191499"
+ },
+ "seals_checked": "all four seals pass (run_amendment6.py preflight checks them again before the step)",
+ "resume_command": "sh scripts/resume_pad_arm_rest.sh (detached), which runs run_amendment6.py --run pad-arm-1 --phase rest through prt heavy with PRT_HEAVY_GB=8, then write_run_record.py"
+}

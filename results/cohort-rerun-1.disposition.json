@@ -1,0 +1,26 @@
+{
+ "run": "cohort-rerun-1",
+ "attempt": 1,
+ "ran": false,
+ "exit_code": 6,
+ "stopped_at": "venv build (uv sync --frozen, UV_NO_CACHE=1) under validate/clean_rerun_a5.sh",
+ "cause": "uv could not download scikit-learn 1.7.2 from files.pythonhosted.org: 'client error (Connect)', 'operation timed out', after 3 retries in 43.4 s (results/cohort-rerun-1.console.log)",
+ "queued": "2026-12-10T07:48:57+0530",
+ "failed": "2026-12-10T07:49:45+0530",
+ "kept": [
+  "results/cohort-rerun-1.console.log",
+  "results/cohort-rerun-1.launcher.log",
+  "results/cohort-rerun-1.queued",
+  "private/rerun-env (partial venv)"
+ ],
+ "no_label_or_score_written": true,
+ "superseded_by": {
+  "script": "validate/clean_rerun_a5_retry.sh",
+  "run": "cohort-rerun-2",
+  "env": "private/rerun-env-2",
+  "launched": "2026-12-10T10:51:45+0530",
+  "log": "results/cohort-rerun-2.console.log",
+  "change": "new names; uv HTTP timeout 120 s and up to 3 build tries; methods, judge server and comparison unchanged"
+ },
+ "reason": "the sealed clean_rerun_a5.sh refuses to reuse an existing log or environment directory, so a second attempt needs new names; nothing of attempt 1 is edited"
+}

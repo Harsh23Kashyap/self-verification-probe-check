@@ -1,0 +1,315 @@
+/* Page CSS on top of the kit's system.css: the window, the charts, the bench. Spacing from the kit scale only. */
+:root { --ochre: #9a6c21; --link-ink: #116d76; --focus: #178590; --action-edge: #178590; }
+@media (prefers-color-scheme: dark) { :root { --ochre: #dfae67; --link-ink: #62bac5; --focus: #62bac5; --action-edge: #62bac5; } }
+.ground-inverse { --link-ink: #62bac5; --focus: #62bac5; --action-edge: #178590; }
+@media (prefers-color-scheme: dark) { .ground-inverse { --action-edge: #62bac5; } }
+/* text people read stays in the ink (7:1); grey is for labels only */
+.hero p.hero__lead, .ladder-head p.muted, .statement p.statement__foot { color: var(--ink); }
+:focus-visible { outline-color: var(--focus); }
+.btn.btn--primary { border: 1px solid var(--action-edge); }
+
+::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+input, textarea { caret-color: var(--accent); }
+table, .t-stat, .rows--facts dd, .hw__score { font-variant-numeric: tabular-nums; }
+a.link, .disclosures a, .footer__legal a { color: var(--link-ink); }
+
+/* SVG presentation colours follow the ground in both themes (CSS wins over the attributes). */
+svg [fill="#1b2224"] { fill: var(--ink); }
+svg [fill="#535d61"] { fill: var(--muted); }
+svg [stroke="#1b2224"] { stroke: var(--ink); }
+svg [fill="#2ba0ad"] { fill: var(--accent); }
+svg [stroke="#2ba0ad"] { stroke: var(--accent); }
+svg [fill="#9a6c21"] { fill: var(--ochre); }
+svg [stroke="#9a6c21"] { stroke: var(--ochre); }
+svg [fill="#e1e7ea"] { fill: var(--surface); }
+svg [fill="#f0f4f6"] { fill: var(--bg); }
+.ground-surface svg [fill="#e1e7ea"] { fill: var(--bg); }
+
+/* Hero window: the saved trace */
+/* the window stands on the trace ladder of the 144 mixed traces (build/ladder_ground.py), the study's own picture */
+.hero--centred .hero__window { background: var(--surface); }
+.hw-ground { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.hw-ground path { fill: none; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.hw-ground__col { stroke: var(--ink); stroke-opacity: .08; stroke-width: 1; }
+.hw-ground__right { stroke: var(--accent); stroke-opacity: .6; stroke-width: 6.5; }
+.hw-ground__wrong { stroke: var(--ochre); stroke-opacity: .75; stroke-width: 6.5; }
+.hw-ground__hole { stroke: var(--surface); stroke-width: 3.5; }
+.hero__window .d-win { background: var(--bg); color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--r-md); overflow: hidden; }
+.d-win__bar { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-5); border-bottom: 1px solid var(--line); font-size: 14px; color: var(--muted); text-align: left; }
+.d-win__bar b { color: var(--ink); font-weight: 500; }
+.d-win__bar .sp { flex: 1; }
+.d-win__dots { display: inline-flex; gap: var(--s-2); }
+.d-win__dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line-strong); }
+/* two equal columns with a 24px gap: in the centred 880px window the right one starts on the page's split line */
+.hw { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 24px; row-gap: var(--s-4); padding: var(--s-4) var(--s-6); text-align: left; }
+.hw__q { display: flex; flex-direction: column; gap: var(--s-2); }
+.hw__question { font-size: 15px; line-height: 1.45; margin: 0 0 var(--s-2); overflow-wrap: anywhere; }
+.hw__ref { font-size: 16px; margin: 0; overflow-wrap: anywhere; }
+.hw__rows { display: flex; flex-direction: column; gap: var(--s-2); min-height: 200px; }
+.hw__status { margin: 0; font-size: 14px; color: var(--muted); }
+.hw__status:empty { display: none; }
+.hw__error { display: flex; flex-direction: column; gap: var(--s-3); align-items: flex-start; }
+.hw__error[hidden] { display: none; }
+.hw__error p { margin: 0; }
+.hw__chunks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s-2); }
+.hw__chunk { display: grid; grid-template-columns: 24px minmax(0, 1fr) 72px 48px; align-items: center; gap: var(--s-3); padding: var(--s-1) 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.hw__answer { overflow-wrap: anywhere; }
+.hw__foot { margin: 0; font-size: 14px; color: var(--muted); }
+.mark-right, .mark-wrong { display: inline-flex; align-items: center; gap: var(--s-2); font-size: 14px; }
+.mark-right::before, .mark-wrong::before { content: ""; width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.mark-right::before { background: var(--accent); }
+.mark-wrong::before { border: 2px solid var(--ochre); }
+.hw__chunk .bar { display: none; }
+.bar { position: relative; height: 8px; border-radius: 4px; background: var(--surface); overflow: hidden; }
+.bar > i { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--ink); opacity: .7; }
+
+/* The paper's method */
+.steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s-5); }
+.steps li { counter-increment: step; }
+.steps__n { color: var(--link-ink); margin-right: var(--s-2); }
+.steps h3 { font-family: var(--font-text); font-size: 20px; font-weight: 500; margin: 0 0 var(--s-1); }
+.steps p { margin: 0; }
+.diagram, .rail { padding: var(--s-5); }
+.diagram svg, .rail svg { width: 100%; height: auto; display: block; }
+/* a chart frame that runs to the section's foot: the chart takes the whole frame, centred in it */
+.diagram > .chart-scroll, .rail > .chart-scroll { width: 100%; }
+.frame--fill > .chart-scroll { width: 100%; height: 100%; }
+@media (min-width: 640px) { .frame--fill > .chart-scroll > svg { height: 100%; } }
+
+/* Facts beside a chart */
+.rows--facts { margin: 0; display: flex; flex-direction: column; }
+.rows--facts > div { display: grid; grid-template-columns: minmax(9em, 1fr) auto; gap: var(--s-4); padding: var(--s-3) 0; border-bottom: 1px solid var(--line); }
+.rows--facts dt { color: var(--muted); font-size: 14px; }
+.rows--facts dd { margin: 0; text-align: right; }
+.rows--inline { flex-direction: row; flex-wrap: wrap; gap: 0 var(--s-5); margin-top: var(--s-3); }
+.rows--inline > div { flex: 1 1 200px; grid-template-columns: minmax(0, 1fr); gap: var(--s-1); }
+.rows--inline dd { text-align: left; }
+.controls-head { font-family: var(--font-text); font-size: 20px; font-weight: 500; margin: var(--s-5) 0 0; }
+
+/* The statement moment */
+.statement .wrap { justify-content: center; }
+.statement .mo-wh__text { font-family: var(--font-display); font-size: var(--t-h2); line-height: 1.2; max-width: 26ch; margin: 0; }
+.statement__foot { margin-top: var(--s-6); max-width: 60ch; }
+
+/* The trace ladder */
+.ladder-head { display: flex; flex-direction: column; gap: var(--s-2); margin-bottom: var(--s-5); }
+.ladder-head h3 { font-family: var(--font-text); font-size: 20px; font-weight: 500; margin: 0; }
+.ladder-head p { margin: 0; }
+.ladder { padding: var(--s-4); min-height: 320px; position: relative; }
+.ladder svg { position: absolute; inset: var(--s-4); width: calc(100% - 2 * var(--s-4)); height: calc(100% - 2 * var(--s-4)); }
+.ladder .lad-right { fill: var(--accent); }
+.ladder .lad-wrong { fill: none; stroke: var(--ochre); stroke-width: 1.6; }
+.ladder .lad-col { stroke: var(--ink); stroke-opacity: .12; }
+.ladder .lad-axis { stroke: var(--ink); stroke-opacity: .35; }
+.ladder text { fill: var(--muted); font-family: var(--font-text); font-size: 13px; }
+.ladder .lad-sel { stroke: var(--ink); stroke-opacity: .6; stroke-width: 2; }
+
+/* The bench */
+.bench { display: flex; flex-direction: column; gap: var(--s-5); min-height: 0; }
+.bench__controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--s-5); }
+.seg { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }
+.seg legend { padding: 0; margin-bottom: var(--s-2); width: 100%; }
+.seg label { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; padding: 0 var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-btn); cursor: pointer; font-size: 15px; }
+.seg label:has(input:checked) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.seg input { accent-color: var(--accent); margin: 0; }
+.bench__pick { display: flex; flex-direction: column; gap: var(--s-2); min-width: min(100%, 320px); }
+.bench__pick select { min-height: 44px; padding: 0 var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: var(--bg); color: var(--ink); font: inherit; font-size: 16px; max-width: 100%; }
+.bench__step { display: flex; gap: var(--s-3); flex-wrap: wrap; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.bench__question { margin: 0; max-width: 75ch; overflow-wrap: anywhere; }
+.bench__table { border: 1px solid var(--line); border-radius: var(--r-md); background: var(--bg); max-height: 340px; overflow: auto; }
+.bench__table table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.bench__table th, .bench__table td { text-align: left; padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line); vertical-align: top; }
+.bench__table th { position: sticky; top: 0; background: var(--bg); font-weight: 500; font-size: 14px; color: var(--muted); }
+.bench__table td.num, .bench__table th.num { text-align: right; white-space: nowrap; }
+.bench__table td.ans { overflow-wrap: anywhere; }
+.bench__table tr.is-on td { background: color-mix(in oklab, var(--accent) 14%, transparent); }
+.bench__lower { align-items: start; }
+.bench__lower h3 { font-family: var(--font-text); font-size: 20px; font-weight: 500; margin: 0; }
+.compare { display: flex; flex-direction: column; gap: var(--s-3); }
+.compare__row { display: grid; grid-template-columns: minmax(0, 1fr) 64px minmax(80px, 200px); gap: var(--s-4); align-items: center; padding: var(--s-2) 0; border-bottom: 1px solid var(--line); }
+.compare__row b { font-weight: 500; text-align: right; font-variant-numeric: tabular-nums; }
+.compare__note { margin: 0; color: var(--muted); font-size: 14px; }
+.strip { border: 1px solid var(--line); border-radius: var(--r-md); background: var(--bg); padding: var(--s-3); height: 200px; }
+.strip svg { width: 100%; height: 100%; display: block; }
+.strip .st-line { fill: none; stroke: var(--ink); stroke-opacity: .35; stroke-width: 1.5; }
+.strip .st-axis { stroke: var(--ink); stroke-opacity: .25; }
+.strip .st-half { stroke: var(--ink); stroke-opacity: .35; stroke-dasharray: 3 4; }
+.strip .lad-right { fill: var(--accent); }
+.strip .lad-wrong { fill: var(--bg); stroke: var(--ochre); stroke-width: 2; }
+.strip .st-on { stroke: var(--ink); stroke-width: 2; fill: none; }
+.strip text { fill: var(--muted); font-family: var(--font-text); font-size: 13px; }
+.card-preview { margin: 0; padding: var(--s-4); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--bg); font-size: 13px; line-height: 1.5; max-height: 220px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.play { display: flex; flex-wrap: wrap; gap: var(--s-3); align-items: center; }
+.play p { margin: 0; flex-basis: 100%; }
+code { font-size: 14px; overflow-wrap: anywhere; }
+
+/* Disclosures */
+.disclosures { display: flex; flex-direction: column; }
+.disclosures details { border-bottom: 1px solid var(--line); }
+.disclosures summary { min-height: 64px; display: flex; align-items: center; gap: var(--s-3); cursor: pointer; font-weight: 500; font-size: 18px; }
+.sum-icon { flex: none; width: 24px; height: 24px; color: var(--accent); }
+.disclosures details p, .disclosures details ul { margin: 0 0 var(--s-4); max-width: 62ch; }
+.disclosures ul { padding-left: var(--s-5); display: flex; flex-direction: column; gap: var(--s-2); }
+.claim-list { max-height: 260px; overflow: auto; font-size: 14px; }
+.footer__legal { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-2); }
+.footer__legal p { margin: 0; }
+.menu-ladder svg { width: 100%; height: auto; display: block; }
+
+@media (max-width: 1023px) {
+  .hw { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 639px) {
+  .hw__q { display: none; }
+  .d-win__bar > span:last-child, .d-win__dots { display: none; }
+  .hw__foot { order: -1; }
+  .bench__table th:nth-child(2), .bench__table td:nth-child(2) { display: none; }
+  .hw__chunk { grid-template-columns: 20px minmax(0, 1fr) 64px 44px; }
+  .hw__chunk .bar { display: none; }
+  .compare__row { grid-template-columns: minmax(0, 1fr) 56px; }
+  .compare__row .bar { display: none; }
+  .bench__table { max-height: 360px; }
+  .ladder { min-height: 600px; }
+}
+
+/* Direction B (UI-SPEC.md): split hero, words left, ladder right */
+@media (min-width: 1024px) {
+  html[data-direction="b"] .hero--centred > .wrap > .hero-text { display: grid; grid-template-columns: 5fr 7fr; gap: var(--s-7); align-items: stretch; }
+  html[data-direction="b"] .hero--centred .hero__c { justify-items: start; text-align: left; margin: 0; }
+  html[data-direction="b"] .hero--centred .btn-row { justify-content: flex-start; }
+  html[data-direction="b"] .hero--centred .hero__window { margin-top: 0; -webkit-mask-image: none; mask-image: none; }
+  html[data-direction="b"] .hero__window .ladder { position: absolute; inset: 0; }
+}
+
+/* the study's first screen: the rail stands as tall as the facts beside it */
+#study .rail { align-self: stretch; display: flex; align-items: center; }
+/* both feature layouts side by side: one row per measure, the interval in grey after its value */
+.arms-wrap { overflow-x: auto; }
+.arms { width: 100%; border-collapse: collapse; font-size: 15px; }
+.arms th, .arms td { padding: var(--s-2) 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-weight: 400; }
+.arms thead th { font-size: 14px; color: var(--muted); font-weight: 500; vertical-align: bottom; }
+.arms thead th + th { padding-left: var(--s-4); }
+.arms thead th:first-child { max-width: 12em; }
+.arms tbody th { font-size: 14px; color: var(--muted); padding-right: var(--s-4); white-space: nowrap; }
+.arms td { padding-left: var(--s-4); white-space: nowrap; }
+.arms td span { color: var(--muted); font-size: 14px; }
+@media (max-width: 1279px) { .arms td span { display: block; } }
+.arms__diff { color: var(--ink); max-width: 62ch; }
+@media (max-width: 639px) { #study .arms__diff { display: none; } }
+/* the merged test-set row repeats the methods ledger; below 1280 the reproduction keeps its screen without it */
+@media (max-width: 1279px) { #reproduction .wide-only { display: none; } }
+@media (max-width: 639px) {
+  main > section.g2 > .wrap { grid-template-rows: auto auto; }
+  .bench__table th:nth-child(4), .bench__table td:nth-child(4) { white-space: nowrap; }
+  .bench__table th, .bench__table td { padding: var(--s-2); }
+  .card-preview { max-height: 160px; }
+}
+
+/* small screens: the charts keep a readable size and scroll sideways inside their own region */
+.chart-scroll { overflow-x: auto; }
+@media (max-width: 639px) { .chart-scroll > svg { min-width: 560px; } }
+.skip-link { white-space: nowrap; width: auto; height: auto; clip-path: inset(50%); }
+.skip-link:focus { clip-path: none; }
+
+/* a phone: the section grows with what it holds, so its blocks keep their content height */
+@media (max-width: 639px) {
+  main > section.section > .wrap > .fill, main > section.section > .wrap > .group, main .group > .fill { flex: 0 0 auto; }
+  .frame--fill, main .grid.fill > .frame--fill { flex: 0 0 auto; height: auto; }
+}
+@media (max-width: 639px) {
+  .seg { flex-wrap: nowrap; }
+  .seg label { flex: 1 1 0; justify-content: center; padding: 0 var(--s-3); }
+  .strip { height: 112px; }
+  .seg legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .bench__table { max-height: 192px; }
+  .compare__row { padding: var(--s-1) 0; }
+  .bench { gap: var(--s-4); }
+  .card-preview, .export-check { display: none; }
+}
+.ledger > div { padding: var(--s-3) 0; }
+/* two more ledger rows where the desktop screen has room; under 1024 the stacked section keeps one screen */
+@media (min-width: 1024px) { .ledger > div { padding: var(--s-4) 0; } }
+@media (max-width: 1023px) { .ledger > .ledger__wide { display: none; } }
+.ledger-note { margin: var(--s-4) 0 0; max-width: 52ch; }
+@media (min-width: 1024px) { .ledger-note { margin-top: 0; } }
+/* 1024 and wider: the bench's first screen runs to its foot; the chunk table takes what the controls
+   leave and scrolls inside, so a short trace shows an open table pane, not an empty band */
+@media (min-width: 1024px) {
+  #bench > .wrap > .group:first-child .bench { flex: 1 1 auto; min-height: 0; }
+  #bench .bench__table { flex: 1 1 0; min-height: 200px; max-height: none; }
+}
+
+/* row labels keep a halo; the chance line is drawn only beside the marks */
+.rail g.lbl text { paint-order: stroke; stroke: var(--surface); stroke-width: 6px; stroke-linejoin: round; }
+
+/* phones: the notice pill keeps one line */
+@media (max-width: 639px) { .hero .pill > .muted { display: none; } }
+/* phones: the rail is redrawn on a 300-wide axis with each interval written beside its row, so the three rows
+   it repeats step aside and the controls read two to a line; the study section keeps its two screens */
+@media (max-width: 639px) {
+  #study .rail { padding: var(--s-2) var(--s-4); }
+  #study .rail > .chart-scroll, #study .arms-wrap { display: none; }
+  #study .rail > .chart-phone { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+  #study .rows--inline { gap: 0 var(--s-4); }
+  #study .rows--inline > div { flex-basis: 140px; }
+}
+
+/* phones: the reproduction chart is redrawn on a 300-wide axis, so its marks sit on the first screen at full type size;
+   above 639px only the wide chart shows (.rail > beats the .rail svg display rule) */
+.rail > .chart-phone { display: none; }
+@media (max-width: 639px) {
+  #reproduction .rail > .chart-scroll { display: none; }
+  #reproduction .rail > .chart-phone { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+  #reproduction .rail { padding: var(--s-2) var(--s-4); }
+}
+/* phones: the seven disclosures close to 48px rows (still above the 44px target), so methods stays under one and a half screens
+   and the footer never shares its second frame */
+@media (max-width: 639px) { .disclosures summary { min-height: 48px; } }
+
+/* desktop: methods grows with its open disclosures instead of keeping one fixed screen, so the closing
+   band and footer start below its last panel rather than over it (the kit lets sections grow only below 1280px) */
+@media (min-width: 1280px) {
+  main > #methods.section { height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh); display: flex; flex-direction: column; }
+  main > #methods.section > .wrap { flex: 1 0 auto; height: auto; min-height: 0; }
+}
+/* tablets: the study's stacked first screen takes the 300-wide rail, so the five-row chart ends above the ladder */
+@media (min-width: 640px) and (max-width: 1023px) {
+  #study .rail > .chart-scroll { display: none; }
+  #study .rail > .chart-phone { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+}
+/* tablets: the study's two groups take their content height, so the first never runs under the ladder heading */
+@media (min-width: 640px) and (max-width: 1023px) {
+  main > section.section.g2#study > .wrap { grid-template-rows: auto auto; }
+  #study > .wrap > .group, #study .group > .fill { flex: 0 0 auto; }
+}
+
+/* phones: a stacked chart frame keeps the section's gap from the text above it */
+@media (max-width: 639px) { #study .rail, #judge .rail, #question-probe .rail, #early-exit .rail { margin-top: var(--s-6); } }
+/* phones: the second-judge and early-exit charts take their 300-wide versions, each value written beside its row */
+@media (max-width: 639px) {
+  #judge .rail > .chart-scroll, #question-probe .rail > .chart-scroll, #early-exit .rail > .chart-scroll { display: none; }
+  #judge .rail > .chart-phone, #question-probe .rail > .chart-phone, #early-exit .rail > .chart-phone { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+  #judge .rail, #question-probe .rail, #early-exit .rail { padding: var(--s-4); }
+}
+/* tablets: the second-judge and early-exit sections stack to more than one 1024px screen, so each takes two there */
+@media (min-width: 640px) and (max-width: 1023px) { #judge, #question-probe, #early-exit { --h: 2; } }
+/* 1024 to 1279: the rail frames are about 430px wide, where the wide charts would set their labels near 9px; the
+   300-wide versions keep 14px labels and print every interval, so the study's table steps aside as it does on a phone */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #study .rail > .chart-scroll, #judge .rail > .chart-scroll, #question-probe .rail > .chart-scroll, #early-exit .rail > .chart-scroll, #study .arms-wrap { display: none; }
+  #study .rail > .chart-phone, #judge .rail > .chart-phone, #question-probe .rail > .chart-phone, #early-exit .rail > .chart-phone { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+  #judge, #question-probe, #early-exit { --h: 2; }
+}
+/* phones: the 300-wide charts print every value of the judge table and of the two early-exit differences, so those
+   rows step aside there and each section keeps under one and a half screens */
+@media (max-width: 639px) {
+  #judge .arms-wrap { display: none; }
+  #early-exit .arms__diff { display: none; }
+}
+
+/* phones: the two post hoc rows of the question-probe section step aside (they stay in the evidence list), so it keeps
+   under one and a half phone screens */
+@media (max-width: 639px) { #question-probe .rows--facts, #question-probe .arms__diff { display: none; } }
+/* the mixed-trace counts: drawn as bars in the wide judge chart, written as one line on phones */
+.judge-phone { display: none; }
+@media (max-width: 639px) { .judge-phone { display: block; } }

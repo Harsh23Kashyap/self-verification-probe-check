@@ -1,0 +1,75 @@
+/* palette.py: brand #2ba0ad oklch(0.649 0.1005 206.13), anchor 500, drift 0.0, neutral hue brand, generated 2026-12-12 */
+/* Tailwind v4. --color-neutral-* deliberately overrides the built-in neutral scale. */
+@theme {
+  --color-brand-50: oklch(0.9742 0.0076 207.14);
+  --color-brand-100: oklch(0.9461 0.0182 205.32);
+  --color-brand-200: oklch(0.8954 0.041 204.1);
+  --color-brand-300: oklch(0.8251 0.0631 206.23);
+  --color-brand-400: oklch(0.7384 0.086 206.11);
+  --color-brand-500: oklch(0.649 0.1005 206.13);
+  --color-brand-600: oklch(0.5651 0.0917 205.6);
+  --color-brand-700: oklch(0.4899 0.0794 205.37);
+  --color-brand-800: oklch(0.4187 0.0681 206.19);
+  --color-brand-900: oklch(0.361 0.0587 205.09);
+  --color-brand-950: oklch(0.2702 0.0401 205.75);
+
+  --color-neutral-50: oklch(0.9851 0.0042 197.09);
+  --color-neutral-100: oklch(0.9644 0.0045 214.33);
+  --color-neutral-200: oklch(0.9257 0.0075 197.03);
+  --color-neutral-300: oklch(0.8702 0.0088 205.89);
+  --color-neutral-400: oklch(0.7199 0.0126 203.43);
+  --color-neutral-500: oklch(0.5744 0.0135 209.8);
+  --color-neutral-600: oklch(0.4696 0.0141 209.8);
+  --color-neutral-700: oklch(0.3893 0.0131 203.97);
+  --color-neutral-800: oklch(0.3051 0.0125 204.74);
+  --color-neutral-900: oklch(0.2445 0.0117 205.74);
+  --color-neutral-950: oklch(0.1899 0.0094 208.77);
+
+  --color-success-50: oklch(0.9742 0.0075 151.89);
+  --color-success-100: oklch(0.9444 0.0167 151.1);
+  --color-success-200: oklch(0.8947 0.0388 149.99);
+  --color-success-300: oklch(0.8238 0.0607 150.17);
+  --color-success-400: oklch(0.7386 0.0855 150.1);
+  --color-success-500: oklch(0.6489 0.0997 149.91);
+  --color-success-600: oklch(0.5646 0.0989 149.97);
+  --color-success-700: oklch(0.4886 0.0891 149.74);
+  --color-success-800: oklch(0.4189 0.0737 150.29);
+  --color-success-900: oklch(0.3602 0.0601 150.09);
+  --color-success-950: oklch(0.2699 0.0403 150.58);
+
+  --color-warning-50: oklch(0.9748 0.0079 73.74);
+  --color-warning-100: oklch(0.9441 0.0176 73.07);
+  --color-warning-200: oklch(0.8942 0.0394 74.77);
+  --color-warning-300: oklch(0.8258 0.0626 75.6);
+  --color-warning-400: oklch(0.7395 0.0861 74.65);
+  --color-warning-500: oklch(0.6503 0.1008 75.22);
+  --color-warning-600: oklch(0.5659 0.1009 75.88);
+  --color-warning-700: oklch(0.4897 0.0908 75.21);
+  --color-warning-800: oklch(0.4192 0.0756 74.4);
+  --color-warning-900: oklch(0.3603 0.061 74.49);
+  --color-warning-950: oklch(0.269 0.0405 73.81);
+
+  --color-danger-50: oklch(0.9761 0.0087 26.02);
+  --color-danger-100: oklch(0.9448 0.0199 25.17);
+  --color-danger-200: oklch(0.8955 0.0446 26.6);
+  --color-danger-300: oklch(0.8242 0.0686 26.5);
+  --color-danger-400: oklch(0.7396 0.0961 26.82);
+  --color-danger-500: oklch(0.6497 0.1112 26.79);
+  --color-danger-600: oklch(0.5658 0.1111 26.78);
+  --color-danger-700: oklch(0.4911 0.1 26.96);
+  --color-danger-800: oklch(0.4196 0.0839 26.26);
+  --color-danger-900: oklch(0.3592 0.0666 26.21);
+  --color-danger-950: oklch(0.2685 0.0444 24.78);
+
+  --color-info-50: oklch(0.9738 0.0086 247.91);
+  --color-info-100: oklch(0.9438 0.0179 245.39);
+  --color-info-200: oklch(0.8952 0.0404 244.81);
+  --color-info-300: oklch(0.8252 0.0624 244.17);
+  --color-info-400: oklch(0.7403 0.0861 244.95);
+  --color-info-500: oklch(0.6492 0.1001 245.03);
+  --color-info-600: oklch(0.5642 0.1008 245.3);
+  --color-info-700: oklch(0.4898 0.0904 244.82);
+  --color-info-800: oklch(0.4202 0.0749 244.33);
+  --color-info-900: oklch(0.3592 0.0597 244.36);
+  --color-info-950: oklch(0.2693 0.0405 246.93);
+}

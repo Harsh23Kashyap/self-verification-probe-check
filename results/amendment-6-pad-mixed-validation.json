@@ -1,0 +1,373 @@
+{
+ "validator": "validate/validate_amendment6_pad.py",
+ "label": "separately implemented local validation (second implementation)",
+ "mode": "pad-arm-1, mixed phase (A6-1)",
+ "inputs": {
+  "results/cohort-run-4/scores.jsonl": "66e68e5efb638ab06be18c9077c2200aa15c731e2789fe4b92a9914e6db3622c",
+  "results/pad-arm-1/amendment-6-mixed.json": "b2276c7fd88078b7a97fcedfb2eff3bcd96b07e7210fb5ac992fbe0526be8087",
+  "results/pad-arm-1/scores.jsonl (first 144 lines)": "c4821b1b73030fa490d9407d3f202c4d48b4968bdce06844ec6bf84e1ec8ae5b"
+ },
+ "passed": true,
+ "n_boot": 10000,
+ "resampling_stream": "numpy default_rng(6001)",
+ "checks": [
+  {
+   "name": "pad rows: ids unique",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "pad rows: every id scored in cohort-run-4",
+   "ok": true,
+   "detail": "144 rows"
+  },
+  {
+   "name": "pad rows: labels and token lengths equal cohort-run-4",
+   "ok": true,
+   "detail": "recomputed [], reported []"
+  },
+  {
+   "name": "pad rows: pad counts equal the released layout recomputed from token lengths",
+   "ok": true,
+   "detail": "recomputed [], reported []"
+  },
+  {
+   "name": "pad rows: question-only score copied from cohort-run-4 (AMENDMENT-6, Method 3)",
+   "ok": true,
+   "detail": "recomputed [], reported []"
+  },
+  {
+   "name": "mixed set: 144 cohort traces",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "mixed set: every mixed trace has a pad row",
+   "ok": true,
+   "detail": "0 missing"
+  },
+  {
+   "name": "mixed: same traces and chunk labels in both arms",
+   "ok": true,
+   "detail": "recomputed ([0, 3, 8, 16, 19, 23, 26, 32, 33, 41, 42, 43, 47, 49, 61, 63, 70, 73, 79, 80, 81, 83, 86, 87, 88, 97, 100, 107, 108, 112, 116, 119, 121, 123, 125, 126, 129, 130, 136, 142, 143, 144, 147, 148, 153, 155, 158, 162, 165, 170, 174, 175, 177, 178, 181, 190, 195, 197, 199, 204, 206, 210, 213, 217, 225, 230, 232, 246, 249, 250, 262, 267, 273, 274, 281, 282, 284, 288, 299, 303, 306, 308, 309, 3"
+  },
+  {
+   "name": "mixed: set size",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "mixed: current_arm count n_traces",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "mixed: current_arm count n_chunks",
+   "ok": true,
+   "detail": "recomputed 1493, reported 1493"
+  },
+  {
+   "name": "mixed: current_arm count traces_with_both_classes",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "mixed: current_arm count within_pairs",
+   "ok": true,
+   "detail": "recomputed 3892, reported 3892"
+  },
+  {
+   "name": "mixed: current_arm count all_pairs",
+   "ok": true,
+   "detail": "recomputed 535506, reported 535506"
+  },
+  {
+   "name": "mixed: current_arm point pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.7407946876412216, reported 0.7407946876412216, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: current_arm point within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5868448098663926, reported 0.5868448098663926, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: current_arm point within_auc_traces",
+   "ok": true,
+   "detail": "recomputed 0.6203947756166197, reported 0.6203947756166197, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: current_arm point pooled_minus_within",
+   "ok": true,
+   "detail": "recomputed 0.15394987777482894, reported 0.15394987777482894, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: pad_arm count n_traces",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "mixed: pad_arm count n_chunks",
+   "ok": true,
+   "detail": "recomputed 1493, reported 1493"
+  },
+  {
+   "name": "mixed: pad_arm count traces_with_both_classes",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "mixed: pad_arm count within_pairs",
+   "ok": true,
+   "detail": "recomputed 3892, reported 3892"
+  },
+  {
+   "name": "mixed: pad_arm count all_pairs",
+   "ok": true,
+   "detail": "recomputed 535506, reported 535506"
+  },
+  {
+   "name": "mixed: pad_arm point pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.7285800719319672, reported 0.7285800719319672, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: pad_arm point within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5732271325796505, reported 0.5732271325796505, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: pad_arm point within_auc_traces",
+   "ok": true,
+   "detail": "recomputed 0.6239841598560285, reported 0.6239841598560285, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: pad_arm point pooled_minus_within",
+   "ok": true,
+   "detail": "recomputed 0.15535293935231664, reported 0.15535293935231664, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: pad minus current point pooled_auc",
+   "ok": true,
+   "detail": "recomputed -0.012214615709254417, reported -0.012214615709254417, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: identity pad minus current equals the difference of reported points (pooled_auc)",
+   "ok": true,
+   "detail": "recomputed -0.012214615709254417, reported -0.012214615709254417, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: pad minus current point within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed -0.013617677286742125, reported -0.013617677286742125, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: identity pad minus current equals the difference of reported points (within_auc_pairs)",
+   "ok": true,
+   "detail": "recomputed -0.013617677286742125, reported -0.013617677286742125, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: pad minus current point pooled_minus_within",
+   "ok": true,
+   "detail": "recomputed 0.0014030615774877075, reported 0.0014030615774877075, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: identity pad minus current equals the difference of reported points (pooled_minus_within)",
+   "ok": true,
+   "detail": "recomputed 0.0014030615774877075, reported 0.0014030615774877075, tolerance 1e-12"
+  },
+  {
+   "name": "mixed: bound lo pad pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.6834866231917094, reported 0.6843457788857609, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound hi pad pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.769146692615697, reported 0.7690165171993448, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound lo pad within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5022549822050806, reported 0.5008529665854559, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound hi pad within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.6431389206167905, reported 0.6451619481134557, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound lo pad within_auc_traces",
+   "ok": true,
+   "detail": "recomputed 0.5677319277309782, reported 0.5692831303139753, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound hi pad within_auc_traces",
+   "ok": true,
+   "detail": "recomputed 0.6789413437862966, reported 0.6798804794647275, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound lo pad pooled_minus_within",
+   "ok": true,
+   "detail": "recomputed 0.08893853468272392, reported 0.08750652229237439, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound hi pad pooled_minus_within",
+   "ok": true,
+   "detail": "recomputed 0.22836912213339322, reported 0.2280503112710613, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound lo diff pooled_auc",
+   "ok": true,
+   "detail": "recomputed -0.03695822628342034, reported -0.037996538293423573, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound hi diff pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.01423315766577909, reported 0.013956931118609324, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound lo diff within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed -0.06786888366859202, reported -0.06789298381693616, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound hi diff within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.053990168424414516, reported 0.05256658111396288, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound lo diff pooled_minus_within",
+   "ok": true,
+   "detail": "recomputed -0.05852044698797448, reported -0.058109450788109494, tolerance 0.01"
+  },
+  {
+   "name": "mixed: bound hi diff pooled_minus_within",
+   "ok": true,
+   "detail": "recomputed 0.05013117468586563, reported 0.04869050275763479, tolerance 0.01"
+  },
+  {
+   "name": "mixed: reported streams agree within 0.01 (pad_arm)",
+   "ok": true,
+   "detail": "largest gap 0.00190"
+  },
+  {
+   "name": "mixed: reported streams agree within 0.01 (pad_minus_current)",
+   "ok": true,
+   "detail": "largest gap 0.00278"
+  },
+  {
+   "name": "mixed: pad chunks",
+   "ok": true,
+   "detail": "recomputed 1493, reported 1493"
+  },
+  {
+   "name": "mixed: zero-pad chunks",
+   "ok": true,
+   "detail": "recomputed 27, reported 27"
+  },
+  {
+   "name": "mixed: median pad",
+   "ok": true,
+   "detail": "recomputed 11038.0, reported 11038.0, tolerance 1e-12"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "pad score change on one wrong chunk",
+   "rejected": true,
+   "failed_checks": [
+    "mixed: pad_arm point pooled_auc",
+    "mixed: pad_arm point within_auc_pairs",
+    "mixed: pad_arm point within_auc_traces",
+    "mixed: pad_arm point pooled_minus_within",
+    "mixed: pad minus current point pooled_auc",
+    "mixed: pad minus current point within_auc_pairs"
+   ]
+  },
+  {
+   "name": "reorder a right and a wrong pad score inside one trace",
+   "rejected": true,
+   "failed_checks": [
+    "mixed: pad_arm point pooled_auc",
+    "mixed: pad_arm point within_auc_pairs",
+    "mixed: pad_arm point within_auc_traces",
+    "mixed: pad_arm point pooled_minus_within",
+    "mixed: pad minus current point pooled_auc",
+    "mixed: pad minus current point within_auc_pairs"
+   ]
+  },
+  {
+   "name": "membership: one pad row dropped",
+   "rejected": true,
+   "failed_checks": [
+    "mixed set: every mixed trace has a pad row",
+    "mixed: same traces and chunk labels in both arms",
+    "mixed: pad_arm count n_traces",
+    "mixed: pad_arm count n_chunks",
+    "mixed: pad_arm count traces_with_both_classes",
+    "mixed: pad_arm count within_pairs"
+   ]
+  },
+  {
+   "name": "label flip in one pad row",
+   "rejected": true,
+   "failed_checks": [
+    "pad rows: labels and token lengths equal cohort-run-4",
+    "mixed: same traces and chunk labels in both arms",
+    "mixed: pad_arm count all_pairs",
+    "mixed: pad_arm point pooled_auc",
+    "mixed: pad_arm point within_auc_pairs",
+    "mixed: pad_arm point within_auc_traces"
+   ]
+  },
+  {
+   "name": "pad count off by one",
+   "rejected": true,
+   "failed_checks": [
+    "pad rows: pad counts equal the released layout recomputed from token lengths"
+   ]
+  },
+  {
+   "name": "reported pad within-trace point moved by 0.001",
+   "rejected": true,
+   "failed_checks": [
+    "mixed: pad_arm point within_auc_pairs",
+    "mixed: identity pad minus current equals the difference of reported points (within_auc_pairs)"
+   ]
+  }
+ ],
+ "recomputed": {
+  "bootstrap_second_stream": {
+   "mixed:pad:pooled_auc": {
+    "lo": 0.6834866231917094,
+    "hi": 0.769146692615697
+   },
+   "mixed:pad:within_auc_pairs": {
+    "lo": 0.5022549822050806,
+    "hi": 0.6431389206167905
+   },
+   "mixed:pad:within_auc_traces": {
+    "lo": 0.5677319277309782,
+    "hi": 0.6789413437862966
+   },
+   "mixed:pad:pooled_minus_within": {
+    "lo": 0.08893853468272392,
+    "hi": 0.22836912213339322
+   },
+   "mixed:diff:pooled_auc": {
+    "lo": -0.03695822628342034,
+    "hi": 0.01423315766577909
+   },
+   "mixed:diff:within_auc_pairs": {
+    "lo": -0.06786888366859202,
+    "hi": 0.053990168424414516
+   },
+   "mixed:diff:pooled_minus_within": {
+    "lo": -0.05852044698797448,
+    "hi": 0.05013117468586563
+   }
+  }
+ },
+ "seconds": 0.8
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://self-verification-probe-check.pages.dev/sitemap.xml

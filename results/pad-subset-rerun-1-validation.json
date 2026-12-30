@@ -1,0 +1,552 @@
+{
+ "validator": "validate/validate_pad_subset_rerun.py",
+ "label": "separately implemented local validation (second implementation)",
+ "mode": "AMENDMENT-7 20-trace pad-arm clean rerun (results/pad-subset-rerun-1)",
+ "inputs": {
+  "results/pad-subset-rerun-1/scores.jsonl": "7e18fdd00274deb829edff2ea342ce2d543a207a5b4b88ed6c50d939bbb47448",
+  "results/pad-subset-rerun-1/compare.json": "db037973d5896d350b74d6292cc913292e15f13b8b732a1075b475d500c1dc45",
+  "results/pad-arm-1/scores.jsonl": "08275e29ff051feced0e9d9424bd7eccd57fa49facaec907786965c5074e47d7",
+  "AMENDMENT-7.md": "b2006fcf6cc2fe672329904e7e97db0ff456df447e0a7ddb7b7ac1f1647bdd2b"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "subset: mixed pool size",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "subset: redrawn ids equal AMENDMENT-7.md",
+   "ok": true,
+   "detail": "recomputed [3, 8, 19, 26, 83, 88, 136, 162, 174, 225, 232, 250, 262, 273, 323, 333, 381, 434, 451, 490], reported [3, 8, 19, 26, 83, 88, 136, 162, 174, 225, 232, 250, 262, 273, 323, 333, 381, 434, 451, 490]"
+  },
+  {
+   "name": "rerun rows: ids in run order equal the subset",
+   "ok": true,
+   "detail": "recomputed [3, 8, 19, 26, 83, 88, 136, 162, 174, 225, 232, 250, 262, 273, 323, 333, 381, 434, 451, 490], reported [3, 8, 19, 26, 83, 88, 136, 162, 174, 225, 232, 250, 262, 273, 323, 333, 381, 434, 451, 490]"
+  },
+  {
+   "name": "trace 3: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, False, True], reported [True, False, True]"
+  },
+  {
+   "name": "trace 3: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [698, 1016, 1164], reported [698, 1016, 1164]"
+  },
+  {
+   "name": "trace 3: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [8384, 8066, 7918], reported [8384, 8066, 7918]"
+  },
+  {
+   "name": "trace 3: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[0, 0], [0, 0], [0, 0]], reported [[0, 0], [0, 0], [0, 0]]"
+  },
+  {
+   "name": "trace 8: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, True, False, False], reported [True, True, False, False]"
+  },
+  {
+   "name": "trace 8: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [647, 703, 803, 1157], reported [647, 703, 803, 1157]"
+  },
+  {
+   "name": "trace 8: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [8435, 8379, 8279, 7925], reported [8435, 8379, 8279, 7925]"
+  },
+  {
+   "name": "trace 8: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[0, 0], [0, 0], [0, 0], [0, 0]], reported [[0, 0], [0, 0], [0, 0], [0, 0]]"
+  },
+  {
+   "name": "trace 19: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, True, False, True], reported [True, True, False, True]"
+  },
+  {
+   "name": "trace 19: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [1108, 2494, 8143, 8557], reported [1108, 2494, 8143, 8557]"
+  },
+  {
+   "name": "trace 19: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [31521, 30135, 24486, 24072], reported [31521, 30135, 24486, 24072]"
+  },
+  {
+   "name": "trace 19: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[0, 2], [0, 2], [0, 2], [0, 2]], reported [[0, 2], [0, 2], [0, 2], [0, 2]]"
+  },
+  {
+   "name": "trace 26: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, True, False, True, False], reported [True, True, False, True, False]"
+  },
+  {
+   "name": "trace 26: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [628, 2764, 4123, 5232, 5875], reported [628, 2764, 4123, 5232, 5875]"
+  },
+  {
+   "name": "trace 26: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [13628, 11492, 10133, 9024, 8381], reported [13628, 11492, 10133, 9024, 8381]"
+  },
+  {
+   "name": "trace 26: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[0, 3], [0, 3], [0, 3], [0, 3], [0, 3]], reported [[0, 3], [0, 3], [0, 3], [0, 3], [0, 3]]"
+  },
+  {
+   "name": "trace 83: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [False, False, False, True, True, True, False, False, False, True, True, True, True, True], reported [False, False, False, True, True, True, False, False, False, True, True, True, True, True]"
+  },
+  {
+   "name": "trace 83: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [631, 2376, 3604, 4715, 6167, 6718, 7513, 8968, 9802, 9988, 10276, 10506, 10983, 11279], reported [631, 2376, 3604, 4715, 6167, 6718, 7513, 8968, 9802, 9988, 10276, 10506, 10983, 11279]"
+  },
+  {
+   "name": "trace 83: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [32153, 30408, 29180, 28069, 26617, 26066, 25271, 23816, 22982, 22796, 22508, 22278, 21801, 21505], reported [32153, 30408, 29180, 28069, 26617, 26066, 25271, 23816, 22982, 22796, 22508, 22278, 21801, 21505]"
+  },
+  {
+   "name": "trace 83: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4]], reported [[1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4]]"
+  },
+  {
+   "name": "trace 88: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, False, True, True, True, False, True, True, True], reported [True, False, True, True, True, False, True, True, True]"
+  },
+  {
+   "name": "trace 88: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [3253, 6331, 6944, 7068, 7249, 7631, 8007, 8720, 8842], reported [3253, 6331, 6944, 7068, 7249, 7631, 8007, 8720, 8842]"
+  },
+  {
+   "name": "trace 88: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [29531, 26453, 25840, 25716, 25535, 25153, 24777, 24064, 23942], reported [29531, 26453, 25840, 25716, 25535, 25153, 24777, 24064, 23942]"
+  },
+  {
+   "name": "trace 88: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4]], reported [[1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4]]"
+  },
+  {
+   "name": "trace 136: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, True, True, False, True, False, False, True], reported [True, True, True, False, True, False, False, True]"
+  },
+  {
+   "name": "trace 136: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [614, 4201, 5444, 6818, 7007, 7312, 7761, 13149], reported [614, 4201, 5444, 6818, 7007, 7312, 7761, 13149]"
+  },
+  {
+   "name": "trace 136: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [12535, 8948, 7705, 6331, 6142, 5837, 5388, 0], reported [12535, 8948, 7705, 6331, 6142, 5837, 5388, 0]"
+  },
+  {
+   "name": "trace 136: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[2, 5], [2, 5], [2, 5], [2, 5], [2, 5], [2, 5], [2, 5], [2, 5]], reported [[2, 5], [2, 5], [2, 5], [2, 5], [2, 5], [2, 5], [2, 5], [2, 5]]"
+  },
+  {
+   "name": "trace 162: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, False, False, True, False], reported [True, False, False, True, False]"
+  },
+  {
+   "name": "trace 162: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [763, 1239, 1697, 2088, 2459], reported [763, 1239, 1697, 2088, 2459]"
+  },
+  {
+   "name": "trace 162: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [15844, 15368, 14910, 11327, 10956], reported [15844, 15368, 14910, 11327, 10956]"
+  },
+  {
+   "name": "trace 162: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[3, 1], [3, 1], [3, 1], [3, 2], [3, 2]], reported [[3, 1], [3, 1], [3, 1], [3, 2], [3, 2]]"
+  },
+  {
+   "name": "trace 174: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [False, True], reported [False, True]"
+  },
+  {
+   "name": "trace 174: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [805, 1760], reported [805, 1760]"
+  },
+  {
+   "name": "trace 174: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [13943, 12988], reported [13943, 12988]"
+  },
+  {
+   "name": "trace 174: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[3, 3], [3, 3]], reported [[3, 3], [3, 3]]"
+  },
+  {
+   "name": "trace 225: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [False, True, False, True], reported [False, True, False, True]"
+  },
+  {
+   "name": "trace 225: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [1391, 1601, 2306, 2455], reported [1391, 1601, 2306, 2455]"
+  },
+  {
+   "name": "trace 225: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [12854, 12644, 11939, 11790], reported [12854, 12644, 11939, 11790]"
+  },
+  {
+   "name": "trace 225: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[4, 4], [4, 4], [4, 4], [4, 4]], reported [[4, 4], [4, 4], [4, 4], [4, 4]]"
+  },
+  {
+   "name": "trace 232: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, False, True, False, False, True], reported [True, False, True, False, False, True]"
+  },
+  {
+   "name": "trace 232: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [1718, 3684, 4618, 5586, 6369, 9405], reported [1718, 3684, 4618, 5586, 6369, 9405]"
+  },
+  {
+   "name": "trace 232: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [12527, 10561, 9627, 8659, 7876, 4840], reported [12527, 10561, 9627, 8659, 7876, 4840]"
+  },
+  {
+   "name": "trace 232: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[4, 4], [4, 4], [4, 4], [4, 4], [4, 4], [4, 4]], reported [[4, 4], [4, 4], [4, 4], [4, 4], [4, 4], [4, 4]]"
+  },
+  {
+   "name": "trace 250: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, False, True], reported [True, False, True]"
+  },
+  {
+   "name": "trace 250: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [846, 1127, 1233], reported [846, 1127, 1233]"
+  },
+  {
+   "name": "trace 250: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [10519, 10238, 10132], reported [10519, 10238, 10132]"
+  },
+  {
+   "name": "trace 250: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[5, 0], [5, 0], [5, 0]], reported [[5, 0], [5, 0], [5, 0]]"
+  },
+  {
+   "name": "trace 262: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [False, False, False, True], reported [False, False, False, True]"
+  },
+  {
+   "name": "trace 262: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [525, 611, 1055, 1236], reported [525, 611, 1055, 1236]"
+  },
+  {
+   "name": "trace 262: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [10840, 10754, 10310, 10129], reported [10840, 10754, 10310, 10129]"
+  },
+  {
+   "name": "trace 262: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[5, 0], [5, 0], [5, 0], [5, 0]], reported [[5, 0], [5, 0], [5, 0], [5, 0]]"
+  },
+  {
+   "name": "trace 273: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [False, True, True], reported [False, True, True]"
+  },
+  {
+   "name": "trace 273: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [750, 1536, 1956], reported [750, 1536, 1956]"
+  },
+  {
+   "name": "trace 273: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [9660, 8874, 8454], reported [9660, 8874, 8454]"
+  },
+  {
+   "name": "trace 273: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[5, 2], [5, 2], [5, 2]], reported [[5, 2], [5, 2], [5, 2]]"
+  },
+  {
+   "name": "trace 323: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, True, False, True, True, True, True], reported [True, True, False, True, True, True, True]"
+  },
+  {
+   "name": "trace 323: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [2377, 3731, 4268, 5421, 5457, 5671, 5763], reported [2377, 3731, 4268, 5421, 5457, 5671, 5763]"
+  },
+  {
+   "name": "trace 323: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [15565, 14211, 13674, 12521, 12485, 12271, 12179], reported [15565, 14211, 13674, 12521, 12485, 12271, 12179]"
+  },
+  {
+   "name": "trace 323: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[6, 3], [6, 3], [6, 3], [6, 3], [6, 3], [6, 3], [6, 3]], reported [[6, 3], [6, 3], [6, 3], [6, 3], [6, 3], [6, 3], [6, 3]]"
+  },
+  {
+   "name": "trace 333: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, True, False, False, False, False, False, True, True, True, True, False, False, False, True], reported [True, True, False, False, False, False, False, True, True, True, True, False, False, False, True]"
+  },
+  {
+   "name": "trace 333: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [2465, 5353, 8847, 9495, 9777, 9957, 10927, 11581, 15856, 21845, 24488, 25835, 26742, 26843, 26894], reported [2465, 5353, 8847, 9495, 9777, 9957, 10927, 11581, 15856, 21845, 24488, 25835, 26742, 26843, 26894]"
+  },
+  {
+   "name": "trace 333: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [15477, 12589, 18047, 17399, 17117, 16937, 15967, 15313, 11038, 5049, 2406, 1059, 152, 51, 0], reported [15477, 12589, 18047, 17399, 17117, 16937, 15967, 15313, 11038, 5049, 2406, 1059, 152, 51, 0]"
+  },
+  {
+   "name": "trace 333: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[6, 3], [6, 3], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4]], reported [[6, 3], [6, 3], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4], [6, 4]]"
+  },
+  {
+   "name": "trace 381: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, True, True, False, False, False, False, True, True, True, False, True, True, True], reported [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, True, True, False, False, False, False, Tr"
+  },
+  {
+   "name": "trace 381: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [2452, 2941, 3451, 4133, 5378, 5806, 6417, 7439, 8046, 8443, 9967, 10397, 10801, 10839, 11144, 11484, 12314, 14160, 14837, 15914, 16464, 16535, 16619, 16676, 16715, 17611, 17827, 18783, 21404, 21496, 21648], reported [2452, 2941, 3451, 4133, 5378, 5806, 6417, 7439, 8046, 8443, 9967, 10397, 10801, 10839, 11144, 11484, 12314, 14160, 14837, 15914, 16464, 16535, 16619, 16676, 16715, 17611, "
+  },
+  {
+   "name": "trace 381: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [19196, 18707, 18197, 17515, 16270, 15842, 15231, 14209, 13602, 13205, 11681, 11251, 10847, 10809, 10504, 10164, 9334, 7488, 6811, 5734, 5184, 5113, 5029, 4972, 4933, 4037, 3821, 2865, 244, 152, 0], reported [19196, 18707, 18197, 17515, 16270, 15842, 15231, 14209, 13602, 13205, 11681, 11251, 10847, 10809, 10504, 10164, 9334, 7488, 6811, 5734, 5184, 5113, 5029, 4972, 4933, 4037, 3821, 28"
+  },
+  {
+   "name": "trace 381: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3]], reported [[7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], [7, 3], ["
+  },
+  {
+   "name": "trace 434: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [False, True, True, True], reported [False, True, True, True]"
+  },
+  {
+   "name": "trace 434: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [723, 1017, 2006, 2785], reported [723, 1017, 2006, 2785]"
+  },
+  {
+   "name": "trace 434: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [20986, 20692, 19703, 18924], reported [20986, 20692, 19703, 18924]"
+  },
+  {
+   "name": "trace 434: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[8, 3], [8, 3], [8, 3], [8, 3]], reported [[8, 3], [8, 3], [8, 3], [8, 3]]"
+  },
+  {
+   "name": "trace 451: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, True, False], reported [True, True, False]"
+  },
+  {
+   "name": "trace 451: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [790, 1651, 1939], reported [790, 1651, 1939]"
+  },
+  {
+   "name": "trace 451: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [10357, 9496, 9208], reported [10357, 9496, 9208]"
+  },
+  {
+   "name": "trace 451: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[9, 0], [9, 0], [9, 0]], reported [[9, 0], [9, 0], [9, 0]]"
+  },
+  {
+   "name": "trace 490: labels equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [True, True, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], reported [True, True, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]"
+  },
+  {
+   "name": "trace 490: token_lengths equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [1589, 3409, 3928, 4922, 5412, 5436, 5560, 5610, 5660, 6248, 6299, 6349, 6411, 6461, 6525, 6585, 6645, 6696, 6746, 6827], reported [1589, 3409, 3928, 4922, 5412, 5436, 5560, 5610, 5660, 6248, 6299, 6349, 6411, 6461, 6525, 6585, 6645, 6696, 6746, 6827]"
+  },
+  {
+   "name": "trace 490: pads equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [5631, 3811, 3292, 2298, 1808, 1784, 1660, 1610, 1560, 972, 921, 871, 809, 759, 695, 635, 575, 524, 474, 393], reported [5631, 3811, 3292, 2298, 1808, 1784, 1660, 1610, 1560, 972, 921, 871, 809, 759, 695, 635, 575, 524, 474, 393]"
+  },
+  {
+   "name": "trace 490: batch equal pad-arm-1",
+   "ok": true,
+   "detail": "recomputed [[9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4]], reported [[9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4], [9, 4]]"
+  },
+  {
+   "name": "compare.json: ids",
+   "ok": true,
+   "detail": "recomputed [3, 8, 19, 26, 83, 88, 136, 162, 174, 225, 232, 250, 262, 273, 323, 333, 381, 434, 451, 490], reported [3, 8, 19, 26, 83, 88, 136, 162, 174, 225, 232, 250, 262, 273, 323, 333, 381, 434, 451, 490]"
+  },
+  {
+   "name": "compare.json: traces",
+   "ok": true,
+   "detail": "recomputed 20, reported 20"
+  },
+  {
+   "name": "compare.json: chunks",
+   "ok": true,
+   "detail": "recomputed 154, reported 154"
+  },
+  {
+   "name": "compare.json: traces_probe_exact",
+   "ok": true,
+   "detail": "recomputed 1, reported 1"
+  },
+  {
+   "name": "compare.json: probe_max_abs_diff",
+   "ok": true,
+   "detail": "recomputed 0.015226930379867554, reported 0.015226930379867554, tolerance 1e-12"
+  },
+  {
+   "name": "compare.json: features_max_abs_diff",
+   "ok": true,
+   "detail": "recomputed 1.25, reported 1.25, tolerance 1e-12"
+  },
+  {
+   "name": "compare.json: reference pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.6999830307144069, reported 0.6999830307144069, tolerance 1e-12"
+  },
+  {
+   "name": "compare.json: rerun pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.6984557950110301, reported 0.6984557950110301, tolerance 1e-12"
+  },
+  {
+   "name": "compare.json: reference within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5073891625615764, reported 0.5073891625615764, tolerance 1e-12"
+  },
+  {
+   "name": "compare.json: rerun within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5049261083743842, reported 0.5049261083743842, tolerance 1e-12"
+  },
+  {
+   "name": "compare.json: auc_max_abs_diff",
+   "ok": true,
+   "detail": "recomputed 0.0024630541871921707, reported 0.0024630541871921707, tolerance 1e-12"
+  },
+  {
+   "name": "compare.json: within_tolerance_0_005",
+   "ok": true,
+   "detail": "recomputed True, reported True"
+  },
+  {
+   "name": "rerun within PROTOCOL.md tolerance (AUCs within 0.005)",
+   "ok": true,
+   "detail": "largest AUC difference 0.00246"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: first rerun row moved to the end",
+   "rejected": true,
+   "failed_checks": [
+    "rerun rows: ids in run order equal the subset"
+   ]
+  },
+  {
+   "name": "score change on one chunk",
+   "rejected": true,
+   "failed_checks": [
+    "compare.json: probe_max_abs_diff",
+    "compare.json: rerun pooled_auc",
+    "compare.json: rerun within_auc_pairs",
+    "compare.json: auc_max_abs_diff"
+   ]
+  },
+  {
+   "name": "membership: last rerun row dropped",
+   "rejected": true,
+   "failed_checks": [
+    "rerun rows: ids in run order equal the subset",
+    "compare.json: chunks",
+    "compare.json: traces_probe_exact",
+    "compare.json: rerun pooled_auc",
+    "compare.json: rerun within_auc_pairs",
+    "compare.json: auc_max_abs_diff"
+   ]
+  },
+  {
+   "name": "label flip on one chunk",
+   "rejected": true,
+   "failed_checks": [
+    "trace 3: labels equal pad-arm-1",
+    "compare.json: rerun pooled_auc",
+    "compare.json: rerun within_auc_pairs",
+    "compare.json: auc_max_abs_diff"
+   ]
+  }
+ ],
+ "recomputed": {
+  "traces": 20,
+  "chunks": 154,
+  "traces_probe_exact": 1,
+  "probe_max_abs_diff": 0.015226930379867554,
+  "features_max_abs_diff": 1.25,
+  "reference_aucs": {
+   "pooled_auc": 0.6999830307144069,
+   "within_auc_pairs": 0.5073891625615764
+  },
+  "rerun_aucs": {
+   "pooled_auc": 0.6984557950110301,
+   "within_auc_pairs": 0.5049261083743842
+  },
+  "auc_max_abs_diff": 0.0024630541871921707
+ },
+ "seconds": 0.1
+}

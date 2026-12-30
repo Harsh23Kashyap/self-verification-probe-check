@@ -1,0 +1,101 @@
+{
+ "subset": "all",
+ "label_audit": {
+  "judge_vs_math_verify_agreement": 0.8372093023255814,
+  "chunks_both_decide": 86,
+  "label_sources": {
+   "math_verify": 92,
+   "no_result": 381
+  },
+  "failed_windows": 0,
+  "windows": 25,
+  "traces_without_labeled_chunk": 0
+ },
+ "point": {
+  "n_traces": 12,
+  "n_chunks": 92,
+  "positive_rate": 0.5,
+  "traces_with_both_classes": 4,
+  "within_pairs": 83,
+  "all_pairs": 2116,
+  "within_pair_fraction": 0.039224952741020794,
+  "pooled_auc": 0.8624763705103969,
+  "within_auc_pairs": 0.6506024096385542,
+  "within_auc_traces": 0.7214381720430108,
+  "ece": 0.08417264343765767,
+  "brier": 0.15058891162875435,
+  "accuracy_at_0.5": 0.8043478260869565,
+  "question_only_probe_pooled_auc": 0.816398865784499,
+  "trace_mean_probe_pooled_auc": 0.849952741020794,
+  "position_within_auc_pairs": 0.8192771084337349
+ },
+ "bootstrap": {
+  "0": {
+   "pooled_auc": {
+    "lo": 0.5115378567972907,
+    "hi": 0.9376320288704002,
+    "sd": 0.11355074986534851
+   },
+   "within_auc_pairs": {
+    "lo": 0.36,
+    "hi": 0.9166666666666666,
+    "sd": 0.1285618516296693
+   },
+   "pooled_minus_within": {
+    "lo": -0.22743269463982535,
+    "hi": 0.310646318885522,
+    "sd": 0.1354654919195601
+   },
+   "within_minus_position": {
+    "lo": -0.64,
+    "hi": -0.07575757575757569,
+    "sd": 0.17012972528506734
+   }
+  },
+  "1": {
+   "pooled_auc": {
+    "lo": 0.5197515983649512,
+    "hi": 0.9363543360309834,
+    "sd": 0.11298404935399853
+   },
+   "within_auc_pairs": {
+    "lo": 0.36,
+    "hi": 0.9166666666666666,
+    "sd": 0.1273578593637928
+   },
+   "pooled_minus_within": {
+    "lo": -0.22851978963659292,
+    "hi": 0.30891449731827936,
+    "sd": 0.1348709032976826
+   },
+   "within_minus_position": {
+    "lo": -0.64,
+    "hi": -0.07575757575757569,
+    "sd": 0.16858387613117057
+   }
+  },
+  "2": {
+   "pooled_auc": {
+    "lo": 0.5162006546804768,
+    "hi": 0.9375,
+    "sd": 0.11400229181705102
+   },
+   "within_auc_pairs": {
+    "lo": 0.35135135135135137,
+    "hi": 0.9090909090909091,
+    "sd": 0.12831285680509777
+   },
+   "pooled_minus_within": {
+    "lo": -0.22347713243546577,
+    "hi": 0.3137797619047623,
+    "sd": 0.13538299404530932
+   },
+   "within_minus_position": {
+    "lo": -0.6486486486486487,
+    "hi": -0.07692307692307698,
+    "sd": 0.17040593284514952
+   }
+  }
+ },
+ "n_boot": 10000
+}

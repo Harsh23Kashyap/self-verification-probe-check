@@ -1,0 +1,17 @@
+{
+ "superseded": [
+  {
+   "record": "dev-validation.json",
+   "superseded_by": "amendment-3-validation.json",
+   "amendment": "AMENDMENT-3.md",
+   "reason": "The first validator run did not reject a planted feature perturbation (probe score moved 0.0014, tolerance was 0.002); the tolerance was lowered to 1e-5 and two feature corruptions were added. The run outputs were not changed."
+  },
+  {
+   "record": "amendment-10-validation.json",
+   "superseded_by": "amendment-10-r2-validation.json",
+   "amendment": "AMENDMENT-10.md",
+   "written": "2026-12-13",
+   "reason": "The first AMENDMENT-10 validation (13 Dec, 199 of 200 checks, 6 of 6 corruptions rejected) failed one check: 'a10 train: merge rule reproduces every labels.jsonl label list', bad id 411. That training trace has one chunk where the judge gives a result but no verdict and math-verify cannot decide (label source 'undecided'). The validator's merge rule kept that chunk as a None label; the sealed labeling code gives it no label, so it merges forward like an unanswered chunk, which is what PROTOCOL.md Methods step 2 implies (no math-verify decision and no judge verdict leaves no label). No cohort-run-4 or a9-judge2-1 row has such a chunk, so earlier validation records are unaffected. The validator now handles the case explicitly (expected_labels_r2 in validate/validate_amendment9_10.py) and counts undecided chunks; the rerun passed 201 of 201 checks with 6 of 6 corruptions rejected. The run outputs were not changed; the failing record is kept."
+  }
+ ]
+}

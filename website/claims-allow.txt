@@ -1,0 +1,7 @@
+# Structural numbers on the site that are not study results: citation identifiers, years and the 404 code.
+2504.05419
+2025
+404
+# Table numbers of the paper cited on the page (Table 9; Tables 11 to 15).
+9
+15

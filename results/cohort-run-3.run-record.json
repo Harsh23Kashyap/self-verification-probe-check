@@ -1,0 +1,19 @@
+{
+ "ran": true,
+ "run": "cohort-run-3",
+ "command": "cd $PKG/../../toolkit && python3 -m prt heavy -- $PKG/environment/.venv/bin/python $PKG/scripts/run_cohort.py --run cohort-run-3",
+ "queued": "2026-12-09T08:39:35+0530",
+ "started": "2026-12-09T09:37:10+05:30",
+ "finished": "2026-12-09T14:40:02+0530",
+ "exit_code": 1,
+ "outputs": [
+  "results/cohort-run-3/labels.jsonl",
+  "results/cohort-run-3/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "label.json.gz"
+ ],
+ "amendment": "AMENDMENT-1.md",
+ "failure_kept": true
+}

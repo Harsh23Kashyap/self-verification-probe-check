@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/self-verification-probe-trace-0.json"
+exit 0
+trace card PASS (trace 0, data a576d7f91537)
+

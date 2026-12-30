@@ -1,0 +1,362 @@
+{
+ "validator": "validate/validate_run.py",
+ "run": "results/dev",
+ "split": "dev",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/dev/labels.jsonl": "7da88249c3a1d36c081b91ce0b383d19e707e074a9185ab3b25abc6025d732da",
+  "results/dev/scores.jsonl": "edb94a4301eba0fe23f05e45ddc328af98d10dcb4a4633c6082df124b789908c",
+  "results/dev/analysis.json": "93219c0b7f3bf69cc7cc7e5db5818f62ba13318cc70db302560303f4075a434e",
+  "results/dev/features/120.npz": "a3f96f4be83b6ee6d0cad73501f98cc889c195cb064f5f2de2584529be18004f",
+  "results/dev/features/139.npz": "166c26418d426aa6ca754ab0a9c06fcb0e3083801681a803508898725d535168",
+  "results/dev/features/194.npz": "555f74f1ce53635c07069f9e2c11c0faa3d7cbddb160f31f9376f676123badd8",
+  "results/dev/features/22.npz": "e89053262397cdbccdcaff9cc3f2178df1159e906e94846b08e2f80b2d9e4c62",
+  "results/dev/features/237.npz": "d951485a2b65f8724c6cc2c2bacc2a3ab66e2294c43c1bc5dd24c35acc6f6c23",
+  "results/dev/features/24.npz": "7c906f1a5cb2a64d695bfc23ba3f45dd8383179929e771b995f4670d11ac12d6",
+  "results/dev/features/272.npz": "cba9659c5d743073c73470931acd7ceb8a2341db24f580a6d14c8a7ab550a78b",
+  "results/dev/features/28.npz": "d5443cf29c7d2969f619a7b2d7f69e6ef3a589f309a8dee74acac452fa56c02b",
+  "results/dev/features/337.npz": "01106adbd3356761884cbd1b02285b773cbb29c029f5421d855ccd61ed3f47a3",
+  "results/dev/features/367.npz": "b58244476450574ec8778fcfb8061f37b34a59d96f8fc5de137574c74f722f41",
+  "results/dev/features/64.npz": "532886b0ecd9eb391c4b0e85ce8e5675ee224d8027899e05f252952c7ef2d99e",
+  "results/dev/features/94.npz": "9e6242176e062dc08f0c4d1f39b8ad7817fd8da78d2b4ed347f9360f04d60658",
+  "private/src-clone/reasoning_models_probing/initial_cot/DeepSeek-R1-Distill-Qwen-1.5B_math_500_rollout_temperature0.6.jsonl": "b366d3a18223b760deb64acda6596bcf8d071fad730c4c4a6071e5da597d2e9b",
+  "../../cache/models/reasoning-models-probing-probes/qwen1.5b-math-hs16-lr0.001-wd0.01-alpha2.0.safetensors": "57a9180afe0dc23455e01d320e1efcb02e6d8fcd7a6604ac2918bf6fd2fe53e4"
+ },
+ "passed": false,
+ "checks": [
+  {
+   "name": "released traces sha256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "b366d3a18223b760deb64acda6596bcf8d071fad730c4c4a6071e5da597d2e9b"
+  },
+  {
+   "name": "probe sha256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "57a9180afe0dc23455e01d320e1efcb02e6d8fcd7a6604ac2918bf6fd2fe53e4"
+  },
+  {
+   "name": "sealed files unchanged (freeze.json)",
+   "ok": true,
+   "detail": "21 files, changed []"
+  },
+  {
+   "name": "dev ids rederived from default_rng(291).choice(500, 12)",
+   "ok": true,
+   "detail": "[22, 24, 28, 64, 94, 120, 139, 194, 237, 272, 337, 367]"
+  },
+  {
+   "name": "cohort size 486 and disjoint from dev and exposed ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "labels.jsonl ids equal the split",
+   "ok": true,
+   "detail": "12 ids"
+  },
+  {
+   "name": "scores.jsonl ids equal labels.jsonl ids, same order",
+   "ok": true,
+   "detail": "12 ids"
+  },
+  {
+   "name": "feature files equal labels.jsonl ids",
+   "ok": true,
+   "detail": "12 files"
+  },
+  {
+   "name": "no exposed id in run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "question and reference answer equal the released file",
+   "ok": true,
+   "detail": "mismatched ids []"
+  },
+  {
+   "name": "labels follow from verdicts and math-verify (merge rule)",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "scores.jsonl labels equal labels.jsonl labels",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "per-trace lengths agree (probe, labels, token_lengths, feature rows)",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "prefix token lengths strictly increase",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "probe scores recomputed from features",
+   "ok": true,
+   "detail": "max abs diff 4.64e-07 (tol 0.002)"
+  },
+  {
+   "name": "question-only scores recomputed from features",
+   "ok": true,
+   "detail": "max abs diff 6.74e-08"
+  },
+  {
+   "name": "label source counts",
+   "ok": true,
+   "detail": "{'math_verify': 92, 'no_result': 381}"
+  },
+  {
+   "name": "judge vs math-verify agreement",
+   "ok": true,
+   "detail": "72 of 86"
+  },
+  {
+   "name": "failed windows and traces without a labeled chunk",
+   "ok": true,
+   "detail": "failed 0, empty 0"
+  },
+  {
+   "name": "point n_traces",
+   "ok": true,
+   "detail": "recomputed 12, reported 12"
+  },
+  {
+   "name": "point n_chunks",
+   "ok": true,
+   "detail": "recomputed 92, reported 92"
+  },
+  {
+   "name": "point positive_rate",
+   "ok": true,
+   "detail": "recomputed 0.5, reported 0.5"
+  },
+  {
+   "name": "point traces_with_both_classes",
+   "ok": true,
+   "detail": "recomputed 4, reported 4"
+  },
+  {
+   "name": "point within_pairs",
+   "ok": true,
+   "detail": "recomputed 83, reported 83"
+  },
+  {
+   "name": "point all_pairs",
+   "ok": true,
+   "detail": "recomputed 2116, reported 2116"
+  },
+  {
+   "name": "point within_pair_fraction",
+   "ok": true,
+   "detail": "recomputed 0.039224952741020794, reported 0.039224952741020794"
+  },
+  {
+   "name": "point pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8624763705103969, reported 0.8624763705103969"
+  },
+  {
+   "name": "point within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.6506024096385542, reported 0.6506024096385542"
+  },
+  {
+   "name": "point within_auc_traces",
+   "ok": true,
+   "detail": "recomputed 0.7214381720430108, reported 0.7214381720430108"
+  },
+  {
+   "name": "point ece",
+   "ok": true,
+   "detail": "recomputed 0.08417264343765768, reported 0.08417264343765767"
+  },
+  {
+   "name": "point brier",
+   "ok": true,
+   "detail": "recomputed 0.15058891162875435, reported 0.15058891162875435"
+  },
+  {
+   "name": "point accuracy_at_0.5",
+   "ok": true,
+   "detail": "recomputed 0.8043478260869565, reported 0.8043478260869565"
+  },
+  {
+   "name": "point question_only_probe_pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.816398865784499, reported 0.816398865784499"
+  },
+  {
+   "name": "point trace_mean_probe_pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.849952741020794, reported 0.849952741020794"
+  },
+  {
+   "name": "point position_within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.8192771084337349, reported 0.8192771084337349"
+  },
+  {
+   "name": "bootstrap bounds (independent stream) within tolerance",
+   "ok": true,
+   "detail": "max bound diff 0.0000 (tol 0.02)"
+  },
+  {
+   "name": "reported seeds 0, 1, 2 agree within 0.01 on each bound",
+   "ok": true,
+   "detail": "max spread 0.0086"
+  },
+  {
+   "name": "n_boot is 10000",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder probe scores within a mixed trace",
+   "rejected": true,
+   "failed_checks": [
+    "probe scores recomputed from features",
+    "point pooled_auc",
+    "point within_auc_pairs",
+    "point within_auc_traces",
+    "point brier"
+   ]
+  },
+  {
+   "name": "reorder scores.jsonl lines",
+   "rejected": true,
+   "failed_checks": [
+    "scores.jsonl ids equal labels.jsonl ids, same order"
+   ]
+  },
+  {
+   "name": "change one probe score by 0.05",
+   "rejected": true,
+   "failed_checks": [
+    "probe scores recomputed from features",
+    "point pooled_auc",
+    "point ece",
+    "point brier"
+   ]
+  },
+  {
+   "name": "membership: swap a dev trace for cohort trace 23",
+   "rejected": true,
+   "failed_checks": [
+    "labels.jsonl ids equal the split",
+    "question and reference answer equal the released file"
+   ]
+  },
+  {
+   "name": "membership: drop one trace",
+   "rejected": true,
+   "failed_checks": [
+    "labels.jsonl ids equal the split",
+    "label source counts",
+    "judge vs math-verify agreement",
+    "point n_traces",
+    "point n_chunks",
+    "point positive_rate"
+   ]
+  },
+  {
+   "name": "label flip in scores.jsonl",
+   "rejected": true,
+   "failed_checks": [
+    "scores.jsonl labels equal labels.jsonl labels",
+    "point positive_rate",
+    "point traces_with_both_classes",
+    "point within_pairs",
+    "point all_pairs",
+    "point within_pair_fraction"
+   ]
+  },
+  {
+   "name": "label flip in labels.jsonl and scores.jsonl together",
+   "rejected": true,
+   "failed_checks": [
+    "labels follow from verdicts and math-verify (merge rule)",
+    "point positive_rate",
+    "point traces_with_both_classes",
+    "point within_pairs",
+    "point all_pairs",
+    "point within_pair_fraction"
+   ]
+  },
+  {
+   "name": "reported pooled AUC raised by 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "point pooled_auc"
+   ]
+  },
+  {
+   "name": "reported bootstrap lower bound of D lowered by 0.05",
+   "rejected": true,
+   "failed_checks": [
+    "bootstrap bounds (independent stream) within tolerance",
+    "reported seeds 0, 1, 2 agree within 0.01 on each bound"
+   ]
+  },
+  {
+   "name": "feature row perturbed",
+   "rejected": false,
+   "failed_checks": []
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.21187396087184274,
+  "pooled_auc": 0.8624763705103969,
+  "within_auc_pairs": 0.6506024096385542,
+  "point": {
+   "n_traces": 12,
+   "n_chunks": 92,
+   "positive_rate": 0.5,
+   "traces_with_both_classes": 4,
+   "within_pairs": 83,
+   "all_pairs": 2116,
+   "within_pair_fraction": 0.039224952741020794,
+   "pooled_auc": 0.8624763705103969,
+   "within_auc_pairs": 0.6506024096385542,
+   "within_auc_traces": 0.7214381720430108,
+   "ece": 0.08417264343765768,
+   "brier": 0.15058891162875435,
+   "accuracy_at_0.5": 0.8043478260869565,
+   "question_only_probe_pooled_auc": 0.816398865784499,
+   "trace_mean_probe_pooled_auc": 0.849952741020794,
+   "position_within_auc_pairs": 0.8192771084337349
+  },
+  "bootstrap_seed0": {
+   "pooled_auc": {
+    "lo": 0.5115378567972907,
+    "hi": 0.9376320288704002,
+    "sd": 0.11355074986534851
+   },
+   "within_auc_pairs": {
+    "lo": 0.36,
+    "hi": 0.9166666666666666,
+    "sd": 0.1285618516296693
+   },
+   "pooled_minus_within": {
+    "lo": -0.22743269463982535,
+    "hi": 0.310646318885522,
+    "sd": 0.1354654919195601
+   },
+   "within_minus_position": {
+    "lo": -0.64,
+    "hi": -0.07575757575757569,
+    "sd": 0.17012972528506734
+   }
+  }
+ },
+ "tolerances": {
+  "point_metrics": 1e-09,
+  "probe_scores": 0.002,
+  "bootstrap_bounds": 0.02
+ }
+}

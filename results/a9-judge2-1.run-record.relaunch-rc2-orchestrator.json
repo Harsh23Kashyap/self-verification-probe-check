@@ -1,0 +1,20 @@
+{
+ "ran": true,
+ "run": "a9-judge2-1",
+ "command": "sh scripts/launch_amendment9_10.sh a9 a9-judge2-1",
+ "queued": "2026-12-12T17:48:43+0530",
+ "started": "2026-12-12T11:15:46+05:30",
+ "finished": "2026-12-12T20:51:47+0530",
+ "exit_code": 2,
+ "outputs": [
+  "results/a9-judge2-1/judge-calls.jsonl",
+  "results/a9-judge2-1/labels.jsonl",
+  "results/a9-judge2-1/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "label.attempt-1.json.gz"
+ ],
+ "amendment": "AMENDMENT-9.md",
+ "failure_kept": true
+}

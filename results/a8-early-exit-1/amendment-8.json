@@ -1,0 +1,1779 @@
+{
+ "amendment": "AMENDMENT-8.md",
+ "inputs": {
+  "last_real_token": "results/cohort-run-4/scores.jsonl",
+  "padded": "results/pad-arm-1/scores.jsonl"
+ },
+ "last_real_token": {
+  "n_traces": 484,
+  "n_chunks": 3425,
+  "mixed_traces": 144,
+  "max_chunks": 66,
+  "thresholds": {
+   "0.8": {
+    "point": {
+     "probe_accuracy": 0.7210743801652892,
+     "probe_saving": 0.17880755343668475,
+     "question_only_accuracy_at_matched_saving": 0.7128099173553719,
+     "probe_minus_question_only": 0.008264462809917328,
+     "static_accuracy_at_matched_saving": 0.7164835368830313,
+     "probe_minus_static": 0.004590843282257895,
+     "trace_mean_accuracy_at_matched_saving": 0.6983471074380165,
+     "probe_minus_trace_mean": 0.022727272727272707,
+     "no_exit_accuracy": 0.7272727272727273,
+     "probe_minus_no_exit": -0.006198347107438051
+    },
+    "intervals": {
+     "0": {
+      "probe_accuracy": {
+       "lo": 0.6797520661157025,
+       "hi": 0.7603305785123967,
+       "sd": 0.020408484326323213
+      },
+      "probe_saving": {
+       "lo": 0.14681753212921242,
+       "hi": 0.21543225883088019,
+       "sd": 0.01745726504427929
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6714876033057852,
+       "hi": 0.7520661157024793,
+       "sd": 0.020551350825051704
+      },
+      "probe_minus_question_only": {
+       "lo": -0.01446280991735538,
+       "hi": 0.03182309348473525,
+       "sd": 0.011873428199696041
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6756841738909254,
+       "hi": 0.7520667612739736,
+       "sd": 0.019627999084894047
+      },
+      "probe_minus_static": {
+       "lo": -0.02116726631446996,
+       "hi": 0.03477281893687861,
+       "sd": 0.014223991610595918
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6590909090909091,
+       "hi": 0.7417355371900827,
+       "sd": 0.02140210475852031
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.04338842975206614,
+       "sd": 0.01195424285465396
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020090685356784637
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.030991735537190146,
+       "hi": 0.018595041322314043,
+       "sd": 0.01287863222236189
+      }
+     },
+     "1": {
+      "probe_accuracy": {
+       "lo": 0.6818181818181818,
+       "hi": 0.7603305785123967,
+       "sd": 0.020247078931815234
+      },
+      "probe_saving": {
+       "lo": 0.14687834990575882,
+       "hi": 0.21517013688937975,
+       "sd": 0.017420215891269356
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6714876033057852,
+       "hi": 0.7520661157024794,
+       "sd": 0.02040458779521219
+      },
+      "probe_minus_question_only": {
+       "lo": -0.01446280991735538,
+       "hi": 0.03137244444382838,
+       "sd": 0.011774331442249746
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.676702900430363,
+       "hi": 0.7524390629457621,
+       "sd": 0.019364287811529834
+      },
+      "probe_minus_static": {
+       "lo": -0.020510236015792833,
+       "hi": 0.0353019427675355,
+       "sd": 0.014203059128151976
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6590909090909091,
+       "hi": 0.7417355371900827,
+       "sd": 0.021342060974393444
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.04338842975206614,
+       "sd": 0.011683827761308547
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.01983343500438466
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.030991735537190146,
+       "hi": 0.018595041322314043,
+       "sd": 0.012991542008263527
+      }
+     },
+     "2": {
+      "probe_accuracy": {
+       "lo": 0.6818181818181818,
+       "hi": 0.7603305785123967,
+       "sd": 0.02019574136371933
+      },
+      "probe_saving": {
+       "lo": 0.14697606484783807,
+       "hi": 0.2155659236611938,
+       "sd": 0.017429336012129888
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6714876033057852,
+       "hi": 0.7520661157024794,
+       "sd": 0.020456710409174225
+      },
+      "probe_minus_question_only": {
+       "lo": -0.01446280991735538,
+       "hi": 0.03143587432711688,
+       "sd": 0.011815171787180794
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6756183346513517,
+       "hi": 0.7521032476223047,
+       "sd": 0.01964273419868128
+      },
+      "probe_minus_static": {
+       "lo": -0.02030803126583843,
+       "hi": 0.03566680213399925,
+       "sd": 0.014249232536241179
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6590909090909091,
+       "hi": 0.7417355371900827,
+       "sd": 0.021393239225882398
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.043899692108248074,
+       "sd": 0.011872616372892726
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020088116911433015
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.030991735537190146,
+       "hi": 0.02066115702479332,
+       "sd": 0.012935207255168786
+      }
+     }
+    },
+    "descriptive": {
+     "traces_stopped_before_last_chunk": 307,
+     "of_them_mixed": 85,
+     "mixed_early_correct_at_stop": 56,
+     "mixed_early_correct_at_last_chunk": 59
+    },
+    "streams_agree_within_0.01": {
+     "probe_accuracy": true,
+     "probe_saving": true,
+     "question_only_accuracy_at_matched_saving": true,
+     "probe_minus_question_only": true,
+     "static_accuracy_at_matched_saving": true,
+     "probe_minus_static": true,
+     "trace_mean_accuracy_at_matched_saving": true,
+     "probe_minus_trace_mean": true,
+     "no_exit_accuracy": true,
+     "probe_minus_no_exit": true
+    },
+    "reading": {
+     "question_only": {
+      "side": "probe rule not shown to differ from the question only rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "static": {
+      "side": "probe rule not shown to differ from the static rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "trace_mean": {
+      "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     }
+    }
+   },
+   "0.85": {
+    "point": {
+     "probe_accuracy": 0.7148760330578512,
+     "probe_saving": 0.15205060178134144,
+     "question_only_accuracy_at_matched_saving": 0.7169421487603306,
+     "probe_minus_question_only": -0.0020661157024793875,
+     "static_accuracy_at_matched_saving": 0.7162181050531172,
+     "probe_minus_static": -0.0013420719952660365,
+     "trace_mean_accuracy_at_matched_saving": 0.7066115702479339,
+     "probe_minus_trace_mean": 0.008264462809917328,
+     "no_exit_accuracy": 0.7272727272727273,
+     "probe_minus_no_exit": -0.012396694214876103
+    },
+    "intervals": {
+     "0": {
+      "probe_accuracy": {
+       "lo": 0.6735537190082644,
+       "hi": 0.7541322314049587,
+       "sd": 0.0205360319349767
+      },
+      "probe_saving": {
+       "lo": 0.12358166669492647,
+       "hi": 0.18506377685247166,
+       "sd": 0.01568804917799973
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6776859504132231,
+       "hi": 0.756198347107438,
+       "sd": 0.020375276595915155
+      },
+      "probe_minus_question_only": {
+       "lo": -0.024793388429751984,
+       "hi": 0.02000035037930743,
+       "sd": 0.011101417520611424
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6776859504132231,
+       "hi": 0.7544449507677745,
+       "sd": 0.019648702040279156
+      },
+      "probe_minus_static": {
+       "lo": -0.02859735159451865,
+       "hi": 0.02458305562741705,
+       "sd": 0.013488296135003741
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6652892561983471,
+       "hi": 0.7458677685950413,
+       "sd": 0.020760510563019086
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.01446280991735549,
+       "hi": 0.03099255341681444,
+       "sd": 0.012099286626201638
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020090685356784637
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.037190082644628086,
+       "hi": 0.010330578512396715,
+       "sd": 0.01201296426027422
+      }
+     },
+     "1": {
+      "probe_accuracy": {
+       "lo": 0.6756198347107438,
+       "hi": 0.7541322314049587,
+       "sd": 0.02027967948965655
+      },
+      "probe_saving": {
+       "lo": 0.12321742966518218,
+       "hi": 0.1847780142474381,
+       "sd": 0.015675515519492856
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6776859504132232,
+       "hi": 0.756198347107438,
+       "sd": 0.020101232431506567
+      },
+      "probe_minus_question_only": {
+       "lo": -0.024793388429751984,
+       "hi": 0.018595041322314154,
+       "sd": 0.011037103687656641
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6781488272477897,
+       "hi": 0.7546472762059394,
+       "sd": 0.01945144266965371
+      },
+      "probe_minus_static": {
+       "lo": -0.028264337457381633,
+       "hi": 0.024793388429752095,
+       "sd": 0.01353605115029096
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6652892561983471,
+       "hi": 0.7479338842975206,
+       "sd": 0.020607635362814743
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.01446280991735538,
+       "hi": 0.030991735537190146,
+       "sd": 0.011842899400764748
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.01983343500438466
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.03512396694214881,
+       "hi": 0.010330578512396715,
+       "sd": 0.012067419259088467
+      }
+     },
+     "2": {
+      "probe_accuracy": {
+       "lo": 0.6756198347107438,
+       "hi": 0.7541322314049587,
+       "sd": 0.02029748572286646
+      },
+      "probe_saving": {
+       "lo": 0.1240020190370502,
+       "hi": 0.18506860401212646,
+       "sd": 0.015579933779296055
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6776859504132231,
+       "hi": 0.756198347107438,
+       "sd": 0.020161317564673688
+      },
+      "probe_minus_question_only": {
+       "lo": -0.024793388429751984,
+       "hi": 0.018595041322314154,
+       "sd": 0.011112466373930907
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6774922961931205,
+       "hi": 0.7540126847379602,
+       "sd": 0.019599282971089715
+      },
+      "probe_minus_static": {
+       "lo": -0.027187788149662866,
+       "hi": 0.025774834771289872,
+       "sd": 0.013520844873556903
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6652892561983471,
+       "hi": 0.7458739978126074,
+       "sd": 0.020741651536913753
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.01446280991735538,
+       "hi": 0.03305785123966942,
+       "sd": 0.01206456229082045
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020088116911433015
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.03512396694214881,
+       "hi": 0.012396694214875992,
+       "sd": 0.012092451475711575
+      }
+     }
+    },
+    "descriptive": {
+     "traces_stopped_before_last_chunk": 277,
+     "of_them_mixed": 75,
+     "mixed_early_correct_at_stop": 47,
+     "mixed_early_correct_at_last_chunk": 53
+    },
+    "streams_agree_within_0.01": {
+     "probe_accuracy": true,
+     "probe_saving": true,
+     "question_only_accuracy_at_matched_saving": true,
+     "probe_minus_question_only": true,
+     "static_accuracy_at_matched_saving": true,
+     "probe_minus_static": true,
+     "trace_mean_accuracy_at_matched_saving": true,
+     "probe_minus_trace_mean": true,
+     "no_exit_accuracy": true,
+     "probe_minus_no_exit": true
+    },
+    "reading": {
+     "question_only": {
+      "side": "probe rule not shown to differ from the question only rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "static": {
+      "side": "probe rule not shown to differ from the static rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "trace_mean": {
+      "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     }
+    }
+   },
+   "0.9": {
+    "point": {
+     "probe_accuracy": 0.7252066115702479,
+     "probe_saving": 0.11753120026049224,
+     "question_only_accuracy_at_matched_saving": 0.7272727272727273,
+     "probe_minus_question_only": -0.0020661157024793875,
+     "static_accuracy_at_matched_saving": 0.7190392542067183,
+     "probe_minus_static": 0.00616735736352958,
+     "trace_mean_accuracy_at_matched_saving": 0.7128099173553719,
+     "probe_minus_trace_mean": 0.012396694214875992,
+     "no_exit_accuracy": 0.7272727272727273,
+     "probe_minus_no_exit": -0.0020661157024793875
+    },
+    "intervals": {
+     "0": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.020212485883274872
+      },
+      "probe_saving": {
+       "lo": 0.09287066045326782,
+       "hi": 0.1461568257846794,
+       "sd": 0.013670626223975416
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6863850988703426,
+       "hi": 0.7656237186593372,
+       "sd": 0.02016410720411139
+      },
+      "probe_minus_question_only": {
+       "lo": -0.022727272727272707,
+       "hi": 0.019987531617986207,
+       "sd": 0.010839312774361985
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6811971216125551,
+       "hi": 0.7569944955562269,
+       "sd": 0.019546000624409674
+      },
+      "probe_minus_static": {
+       "lo": -0.01892621722331131,
+       "hi": 0.030144031582671774,
+       "sd": 0.012617339076564319
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.671487603305785,
+       "hi": 0.7529540152615749,
+       "sd": 0.020914690345287913
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.0085513293210717,
+       "hi": 0.03305785123966942,
+       "sd": 0.010964568127676233
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020090685356784637
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.024793388429751984,
+       "hi": 0.018595041322314043,
+       "sd": 0.011019698353081645
+      }
+     },
+     "1": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.019958479174234798
+      },
+      "probe_saving": {
+       "lo": 0.09279784326796829,
+       "hi": 0.14614208695721165,
+       "sd": 0.01353874593819998
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.019992042157227375
+      },
+      "probe_minus_question_only": {
+       "lo": -0.022727272727272707,
+       "hi": 0.020063576287561644,
+       "sd": 0.010783678586658199
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6815765350041354,
+       "hi": 0.7574727496850645,
+       "sd": 0.019330782538774387
+      },
+      "probe_minus_static": {
+       "lo": -0.018595041322314043,
+       "hi": 0.030877517013399868,
+       "sd": 0.012764632633469625
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6714876033057852,
+       "hi": 0.7541322314049587,
+       "sd": 0.02061934155275069
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.008264462809917328,
+       "hi": 0.03305785123966953,
+       "sd": 0.010682476096734369
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.01983343500438466
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.022727272727272818,
+       "hi": 0.02066115702479332,
+       "sd": 0.01112719409674491
+      }
+     },
+     "2": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.02006685949779286
+      },
+      "probe_saving": {
+       "lo": 0.09343339586182034,
+       "hi": 0.146165125038216,
+       "sd": 0.013507412983991825
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7660190665567027,
+       "sd": 0.020032068586356054
+      },
+      "probe_minus_question_only": {
+       "lo": -0.022727272727272707,
+       "hi": 0.02066115702479332,
+       "sd": 0.010927275507807577
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.680242599613035,
+       "hi": 0.7572953640038369,
+       "sd": 0.019573995850378632
+      },
+      "probe_minus_static": {
+       "lo": -0.018440041000254676,
+       "hi": 0.03099764527783118,
+       "sd": 0.012679036696880345
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6714876033057852,
+       "hi": 0.7541322314049587,
+       "sd": 0.02080655878797444
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.008264462809917439,
+       "hi": 0.03331148062139112,
+       "sd": 0.010954953221021429
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020088116911433015
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.022727272727272818,
+       "hi": 0.02066115702479332,
+       "sd": 0.01114073524646565
+      }
+     }
+    },
+    "descriptive": {
+     "traces_stopped_before_last_chunk": 229,
+     "of_them_mixed": 66,
+     "mixed_early_correct_at_stop": 44,
+     "mixed_early_correct_at_last_chunk": 45
+    },
+    "streams_agree_within_0.01": {
+     "probe_accuracy": true,
+     "probe_saving": true,
+     "question_only_accuracy_at_matched_saving": true,
+     "probe_minus_question_only": true,
+     "static_accuracy_at_matched_saving": true,
+     "probe_minus_static": true,
+     "trace_mean_accuracy_at_matched_saving": true,
+     "probe_minus_trace_mean": true,
+     "no_exit_accuracy": true,
+     "probe_minus_no_exit": true
+    },
+    "reading": {
+     "question_only": {
+      "side": "probe rule not shown to differ from the question only rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "static": {
+      "side": "probe rule not shown to differ from the static rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "trace_mean": {
+      "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     }
+    }
+   }
+  },
+  "n_boot": 10000,
+  "streams": [
+   0,
+   1,
+   2
+  ],
+  "note": "Accuracy differences between rules come only from mixed traces: in a trace whose chunks are all right or all wrong, every stopping chunk has the same label. This follows from the definitions.",
+  "curves": {
+   "probe": [
+    {
+     "threshold": 0.05,
+     "accuracy": 0.6735537190082644,
+     "saving": 0.7365123928409847
+    },
+    {
+     "threshold": 0.1,
+     "accuracy": 0.6756198347107438,
+     "saving": 0.7212072206227454
+    },
+    {
+     "threshold": 0.15,
+     "accuracy": 0.6797520661157025,
+     "saving": 0.6849350213428658
+    },
+    {
+     "threshold": 0.2,
+     "accuracy": 0.6818181818181818,
+     "saving": 0.6535968556783658
+    },
+    {
+     "threshold": 0.25,
+     "accuracy": 0.6776859504132231,
+     "saving": 0.6078106643597371
+    },
+    {
+     "threshold": 0.3,
+     "accuracy": 0.6838842975206612,
+     "saving": 0.5725169849367373
+    },
+    {
+     "threshold": 0.35,
+     "accuracy": 0.6900826446280992,
+     "saving": 0.5323403323870401
+    },
+    {
+     "threshold": 0.4,
+     "accuracy": 0.6942148760330579,
+     "saving": 0.49725842843349355
+    },
+    {
+     "threshold": 0.45,
+     "accuracy": 0.6983471074380165,
+     "saving": 0.4694032577428836
+    },
+    {
+     "threshold": 0.5,
+     "accuracy": 0.6983471074380165,
+     "saving": 0.43372369495459595
+    },
+    {
+     "threshold": 0.55,
+     "accuracy": 0.7066115702479339,
+     "saving": 0.38984557550402354
+    },
+    {
+     "threshold": 0.6,
+     "accuracy": 0.7045454545454546,
+     "saving": 0.33299558075655744
+    },
+    {
+     "threshold": 0.65,
+     "accuracy": 0.7107438016528925,
+     "saving": 0.3101225744698394
+    },
+    {
+     "threshold": 0.7,
+     "accuracy": 0.71900826446281,
+     "saving": 0.2527418854629533
+    },
+    {
+     "threshold": 0.75,
+     "accuracy": 0.7148760330578512,
+     "saving": 0.21241121439001764
+    },
+    {
+     "threshold": 0.8,
+     "accuracy": 0.7210743801652892,
+     "saving": 0.17880755343668475
+    },
+    {
+     "threshold": 0.85,
+     "accuracy": 0.7148760330578512,
+     "saving": 0.15205060178134144
+    },
+    {
+     "threshold": 0.9,
+     "accuracy": 0.7252066115702479,
+     "saving": 0.11753120026049224
+    },
+    {
+     "threshold": 0.95,
+     "accuracy": 0.7293388429752066,
+     "saving": 0.05573461603977359
+    },
+    {
+     "threshold": 0.98,
+     "accuracy": 0.7272727272727273,
+     "saving": 0.0007068947982336038
+    }
+   ],
+   "static": [
+    {
+     "m": 1,
+     "accuracy": 0.6714876033057852,
+     "saving": 0.7389536701400354
+    },
+    {
+     "m": 2,
+     "accuracy": 0.6983471074380165,
+     "saving": 0.5904547020222883
+    },
+    {
+     "m": 3,
+     "accuracy": 0.6818181818181818,
+     "saving": 0.495159507525772
+    },
+    {
+     "m": 4,
+     "accuracy": 0.7024793388429752,
+     "saving": 0.41470994084935353
+    },
+    {
+     "m": 5,
+     "accuracy": 0.7045454545454546,
+     "saving": 0.3552169380196817
+    },
+    {
+     "m": 6,
+     "accuracy": 0.71900826446281,
+     "saving": 0.3099321439587699
+    },
+    {
+     "m": 7,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.2802496774190848
+    },
+    {
+     "m": 8,
+     "accuracy": 0.7086776859504132,
+     "saving": 0.2503889176976072
+    },
+    {
+     "m": 9,
+     "accuracy": 0.7024793388429752,
+     "saving": 0.22516294364554312
+    },
+    {
+     "m": 10,
+     "accuracy": 0.7148760330578512,
+     "saving": 0.20339820108038975
+    },
+    {
+     "m": 11,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.18339839360354382
+    },
+    {
+     "m": 12,
+     "accuracy": 0.7148760330578512,
+     "saving": 0.1627159659870181
+    },
+    {
+     "m": 13,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.14629667064687357
+    },
+    {
+     "m": 14,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.13356921604990202
+    },
+    {
+     "m": 15,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.12028553694916932
+    },
+    {
+     "m": 16,
+     "accuracy": 0.7252066115702479,
+     "saving": 0.10943099781821042
+    },
+    {
+     "m": 17,
+     "accuracy": 0.71900826446281,
+     "saving": 0.09890249246334626
+    },
+    {
+     "m": 18,
+     "accuracy": 0.7231404958677686,
+     "saving": 0.08742434572470947
+    },
+    {
+     "m": 19,
+     "accuracy": 0.7231404958677686,
+     "saving": 0.07950076234983716
+    },
+    {
+     "m": 20,
+     "accuracy": 0.7272727272727273,
+     "saving": 0.0703634460472694
+    }
+   ]
+  },
+  "endpoints": {
+   "E8-1": {
+    "what": "probe rule at 0.85 minus question-only rule, accuracy at matched token saving (primary)",
+    "point": -0.0020661157024793875,
+    "interval": {
+     "lo": -0.024793388429751984,
+     "hi": 0.02000035037930743,
+     "sd": 0.011101417520611424
+    },
+    "reading": {
+     "side": "probe rule not shown to differ from the question only rule at the same token saving",
+     "equivalent_within_margin": false,
+     "margin": 0.02
+    }
+   },
+   "E8-2": {
+    "what": "probe rule at 0.85 minus static rule (fixed chunk count), accuracy at matched token saving",
+    "point": -0.0013420719952660365,
+    "interval": {
+     "lo": -0.02859735159451865,
+     "hi": 0.02458305562741705,
+     "sd": 0.013488296135003741
+    },
+    "reading": {
+     "side": "probe rule not shown to differ from the static rule at the same token saving",
+     "equivalent_within_margin": false,
+     "margin": 0.02
+    }
+   },
+   "E8-3": {
+    "what": "probe rule at 0.85 minus trace-mean rule (uses later chunks, not a usable rule), accuracy at matched token saving",
+    "point": 0.008264462809917328,
+    "interval": {
+     "lo": -0.01446280991735549,
+     "hi": 0.03099255341681444,
+     "sd": 0.012099286626201638
+    },
+    "reading": {
+     "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+     "equivalent_within_margin": false,
+     "margin": 0.02
+    }
+   }
+  }
+ },
+ "padded": {
+  "n_traces": 484,
+  "n_chunks": 3425,
+  "mixed_traces": 144,
+  "max_chunks": 66,
+  "thresholds": {
+   "0.8": {
+    "point": {
+     "probe_accuracy": 0.7252066115702479,
+     "probe_saving": 0.1827998977116112,
+     "question_only_accuracy_at_matched_saving": 0.7128099173553719,
+     "probe_minus_question_only": 0.012396694214875992,
+     "static_accuracy_at_matched_saving": 0.7168823607227212,
+     "probe_minus_static": 0.008324250847526748,
+     "trace_mean_accuracy_at_matched_saving": 0.7024793388429752,
+     "probe_minus_trace_mean": 0.022727272727272707,
+     "no_exit_accuracy": 0.7272727272727273,
+     "probe_minus_no_exit": -0.0020661157024793875
+    },
+    "intervals": {
+     "0": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.020135775227863646
+      },
+      "probe_saving": {
+       "lo": 0.13606649488116676,
+       "hi": 0.23473791481187878,
+       "sd": 0.025034406186334634
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6673553719008264,
+       "hi": 0.7541322314049587,
+       "sd": 0.02214487684211454
+      },
+      "probe_minus_question_only": {
+       "lo": -0.012667743841469337,
+       "hi": 0.04338842975206603,
+       "sd": 0.014217033221149233
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6750552251643163,
+       "hi": 0.753248955043323,
+       "sd": 0.019993266976032542
+      },
+      "probe_minus_static": {
+       "lo": -0.015215153090619646,
+       "hi": 0.03776078726898227,
+       "sd": 0.013431406250127526
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6590909090909091,
+       "hi": 0.7458677685950413,
+       "sd": 0.022265002412847124
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.004132231404958664,
+       "hi": 0.051652892561983355,
+       "sd": 0.014020808709648249
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020090685356784637
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.024793388429752095,
+       "hi": 0.02066115702479343,
+       "sd": 0.01182818480184417
+      }
+     },
+     "1": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.019788534316323002
+      },
+      "probe_saving": {
+       "lo": 0.13602192273936098,
+       "hi": 0.23296895871795392,
+       "sd": 0.02476751749092945
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6673553719008265,
+       "hi": 0.7541322314049587,
+       "sd": 0.021807091047031147
+      },
+      "probe_minus_question_only": {
+       "lo": -0.012396694214876103,
+       "hi": 0.04242260363160592,
+       "sd": 0.014096979536221377
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6755209040359783,
+       "hi": 0.7525200217345439,
+       "sd": 0.01966547682238491
+      },
+      "probe_minus_static": {
+       "lo": -0.014625436986489323,
+       "hi": 0.03731737905478306,
+       "sd": 0.013328058372251234
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6590909090909091,
+       "hi": 0.7458677685950413,
+       "sd": 0.021926054229906837
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.004132231404958664,
+       "hi": 0.04958677685950419,
+       "sd": 0.013809970802209
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.01983343500438466
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.024793388429752095,
+       "hi": 0.02066115702479343,
+       "sd": 0.011884727431619904
+      }
+     },
+     "2": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.020148819212247607
+      },
+      "probe_saving": {
+       "lo": 0.13703246421961462,
+       "hi": 0.23399922131817946,
+       "sd": 0.02460737323251603
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6673553719008265,
+       "hi": 0.7541322314049587,
+       "sd": 0.02196952397472112
+      },
+      "probe_minus_question_only": {
+       "lo": -0.012396694214876103,
+       "hi": 0.042977741140408275,
+       "sd": 0.01407494910726351
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6745064297502855,
+       "hi": 0.7527117935237316,
+       "sd": 0.019969839071372796
+      },
+      "probe_minus_static": {
+       "lo": -0.01446280991735538,
+       "hi": 0.03826793987944048,
+       "sd": 0.013521703879516565
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6590909090909092,
+       "hi": 0.7438016528925621,
+       "sd": 0.021942953547958777
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.004132231404958664,
+       "hi": 0.04958677685950419,
+       "sd": 0.013897764567755874
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020088116911433015
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.024793388429752095,
+       "hi": 0.02066115702479343,
+       "sd": 0.011973420691036145
+      }
+     }
+    },
+    "descriptive": {
+     "traces_stopped_before_last_chunk": 204,
+     "of_them_mixed": 58,
+     "mixed_early_correct_at_stop": 36,
+     "mixed_early_correct_at_last_chunk": 37
+    },
+    "streams_agree_within_0.01": {
+     "probe_accuracy": true,
+     "probe_saving": true,
+     "question_only_accuracy_at_matched_saving": true,
+     "probe_minus_question_only": true,
+     "static_accuracy_at_matched_saving": true,
+     "probe_minus_static": true,
+     "trace_mean_accuracy_at_matched_saving": true,
+     "probe_minus_trace_mean": true,
+     "no_exit_accuracy": true,
+     "probe_minus_no_exit": true
+    },
+    "reading": {
+     "question_only": {
+      "side": "probe rule not shown to differ from the question only rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "static": {
+      "side": "probe rule not shown to differ from the static rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "trace_mean": {
+      "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     }
+    }
+   },
+   "0.85": {
+    "point": {
+     "probe_accuracy": 0.7252066115702479,
+     "probe_saving": 0.0973853263037271,
+     "question_only_accuracy_at_matched_saving": 0.7334710743801653,
+     "probe_minus_question_only": -0.008264462809917439,
+     "static_accuracy_at_matched_saving": 0.7195544573103204,
+     "probe_minus_static": 0.005652154259927489,
+     "trace_mean_accuracy_at_matched_saving": 0.71900826446281,
+     "probe_minus_trace_mean": 0.00619834710743794,
+     "no_exit_accuracy": 0.7272727272727273,
+     "probe_minus_no_exit": -0.0020661157024793875
+    },
+    "intervals": {
+     "0": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.020176442007173806
+      },
+      "probe_saving": {
+       "lo": 0.0680314226037279,
+       "hi": 0.13253811983046215,
+       "sd": 0.0163818319376995
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7685950413223142,
+       "sd": 0.02054394463459034
+      },
+      "probe_minus_question_only": {
+       "lo": -0.024793388429752206,
+       "hi": 0.016528925619834767,
+       "sd": 0.010769826826492015
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6828117896568433,
+       "hi": 0.7602490326235959,
+       "sd": 0.019737115842490983
+      },
+      "probe_minus_static": {
+       "lo": -0.01692958471305292,
+       "hi": 0.024435222241911986,
+       "sd": 0.010517229026496749
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6776859504132231,
+       "hi": 0.758776440702193,
+       "sd": 0.020756989917421677
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.012396694214875992,
+       "hi": 0.02616985039174922,
+       "sd": 0.009688675743721962
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020090685356784637
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.02066115702479332,
+       "hi": 0.01446280991735538,
+       "sd": 0.008934373997480902
+      }
+     },
+     "1": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.019874181439843798
+      },
+      "probe_saving": {
+       "lo": 0.06753572826178172,
+       "hi": 0.13234790002037627,
+       "sd": 0.016426078314721804
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6900826446280991,
+       "hi": 0.768595041322314,
+       "sd": 0.02038434653138684
+      },
+      "probe_minus_question_only": {
+       "lo": -0.024793388429752095,
+       "hi": 0.016528925619834767,
+       "sd": 0.010847133689419265
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6830008253253412,
+       "hi": 0.7598987210099853,
+       "sd": 0.019496626390815293
+      },
+      "probe_minus_static": {
+       "lo": -0.01695926423665708,
+       "hi": 0.024793388429752095,
+       "sd": 0.010568230651900103
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6776859504132232,
+       "hi": 0.7582644628099174,
+       "sd": 0.020439650571586202
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.012396694214875992,
+       "hi": 0.025107553483241993,
+       "sd": 0.009621513379405916
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.01983343500438466
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.018595041322314043,
+       "hi": 0.016528925619834656,
+       "sd": 0.008997922676027975
+      }
+     },
+     "2": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.020083136710462798
+      },
+      "probe_saving": {
+       "lo": 0.06776548360917287,
+       "hi": 0.13267772367935676,
+       "sd": 0.016648517734389575
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6892522362053024,
+       "hi": 0.768595041322314,
+       "sd": 0.020324273039748778
+      },
+      "probe_minus_question_only": {
+       "lo": -0.024793388429752095,
+       "hi": 0.016528925619834767,
+       "sd": 0.010881993118169009
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6823127600716324,
+       "hi": 0.7598141444588945,
+       "sd": 0.019799134323818586
+      },
+      "probe_minus_static": {
+       "lo": -0.016528925619834767,
+       "hi": 0.024793388429752095,
+       "sd": 0.010587448972188954
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6776859504132231,
+       "hi": 0.7582644628099173,
+       "sd": 0.02072675243969466
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.012396694214875992,
+       "hi": 0.026588803888857336,
+       "sd": 0.009721746491816145
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020088116911433015
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.018595041322314154,
+       "hi": 0.016528925619834656,
+       "sd": 0.009056396167794892
+      }
+     }
+    },
+    "descriptive": {
+     "traces_stopped_before_last_chunk": 138,
+     "of_them_mixed": 37,
+     "mixed_early_correct_at_stop": 24,
+     "mixed_early_correct_at_last_chunk": 25
+    },
+    "streams_agree_within_0.01": {
+     "probe_accuracy": true,
+     "probe_saving": true,
+     "question_only_accuracy_at_matched_saving": true,
+     "probe_minus_question_only": true,
+     "static_accuracy_at_matched_saving": true,
+     "probe_minus_static": true,
+     "trace_mean_accuracy_at_matched_saving": true,
+     "probe_minus_trace_mean": true,
+     "no_exit_accuracy": true,
+     "probe_minus_no_exit": true
+    },
+    "reading": {
+     "question_only": {
+      "side": "probe rule not shown to differ from the question only rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "static": {
+      "side": "probe rule not shown to differ from the static rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "trace_mean": {
+      "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     }
+    }
+   },
+   "0.9": {
+    "point": {
+     "probe_accuracy": 0.7355371900826446,
+     "probe_saving": 0.0352874014940634,
+     "question_only_accuracy_at_matched_saving": 0.731404958677686,
+     "probe_minus_question_only": 0.004132231404958664,
+     "static_accuracy_at_matched_saving": 0.7231404958677686,
+     "probe_minus_static": 0.012396694214875992,
+     "trace_mean_accuracy_at_matched_saving": 0.7252066115702479,
+     "probe_minus_trace_mean": 0.010330578512396715,
+     "no_exit_accuracy": 0.7272727272727273,
+     "probe_minus_no_exit": 0.008264462809917328
+    },
+    "intervals": {
+     "0": {
+      "probe_accuracy": {
+       "lo": 0.6962809917355371,
+       "hi": 0.7747933884297521,
+       "sd": 0.019953528816504196
+      },
+      "probe_saving": {
+       "lo": 0.019729845100323468,
+       "hi": 0.05625083432819813,
+       "sd": 0.009507850160490113
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6880165289256198,
+       "hi": 0.768595041322314,
+       "sd": 0.020347897349118533
+      },
+      "probe_minus_question_only": {
+       "lo": -0.007678709823868147,
+       "hi": 0.022727272727272707,
+       "sd": 0.007542765794238262
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6838842975206612,
+       "hi": 0.763178570490771,
+       "sd": 0.020196995979088205
+      },
+      "probe_minus_static": {
+       "lo": -0.0019098915630934687,
+       "hi": 0.024793388429752095,
+       "sd": 0.006715171132398152
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6818181818181819,
+       "hi": 0.762396694214876,
+       "sd": 0.02056529618778952
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.028925619834710647,
+       "sd": 0.007910594655365503
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020090685356784637
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.02066115702479332,
+       "sd": 0.0058388346368957785
+      }
+     },
+     "1": {
+      "probe_accuracy": {
+       "lo": 0.6962809917355371,
+       "hi": 0.7727272727272727,
+       "sd": 0.01967900182405435
+      },
+      "probe_saving": {
+       "lo": 0.01969278827319706,
+       "hi": 0.05630766181704868,
+       "sd": 0.009461814888224951
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6900826446280992,
+       "hi": 0.768595041322314,
+       "sd": 0.020246392262591374
+      },
+      "probe_minus_question_only": {
+       "lo": -0.008264462809917328,
+       "hi": 0.022727272727272707,
+       "sd": 0.0076498857372794575
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.685087670363206,
+       "hi": 0.7633568823355448,
+       "sd": 0.019920764117894146
+      },
+      "probe_minus_static": {
+       "lo": -0.0019584501550179265,
+       "hi": 0.024793388429752095,
+       "sd": 0.006696339061412325
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6834282067981091,
+       "hi": 0.7623966942148761,
+       "sd": 0.02027957406258892
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.028836735719006853,
+       "sd": 0.007841772880874228
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.01983343500438466
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.02066115702479343,
+       "sd": 0.005848218742040209
+      }
+     },
+     "2": {
+      "probe_accuracy": {
+       "lo": 0.6962809917355371,
+       "hi": 0.7747933884297521,
+       "sd": 0.01988552107263051
+      },
+      "probe_saving": {
+       "lo": 0.019873995222587655,
+       "hi": 0.05705563764672858,
+       "sd": 0.009636248540041773
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6880165289256199,
+       "hi": 0.768595041322314,
+       "sd": 0.020421903662232576
+      },
+      "probe_minus_question_only": {
+       "lo": -0.008264462809917328,
+       "hi": 0.022727272727272707,
+       "sd": 0.007565681191285925
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6838842975206612,
+       "hi": 0.7632762669967744,
+       "sd": 0.02017240899572046
+      },
+      "probe_minus_static": {
+       "lo": -0.0015906844783770107,
+       "hi": 0.024793388429752095,
+       "sd": 0.006792414676217794
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6818181818181818,
+       "hi": 0.7623966942148761,
+       "sd": 0.020673957309999408
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.027697623666343388,
+       "sd": 0.007862793446088189
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6880165289256198,
+       "hi": 0.7665289256198347,
+       "sd": 0.020088116911433015
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.02066115702479343,
+       "sd": 0.005865216499914981
+      }
+     }
+    },
+    "descriptive": {
+     "traces_stopped_before_last_chunk": 64,
+     "of_them_mixed": 14,
+     "mixed_early_correct_at_stop": 11,
+     "mixed_early_correct_at_last_chunk": 7
+    },
+    "streams_agree_within_0.01": {
+     "probe_accuracy": true,
+     "probe_saving": true,
+     "question_only_accuracy_at_matched_saving": true,
+     "probe_minus_question_only": true,
+     "static_accuracy_at_matched_saving": true,
+     "probe_minus_static": true,
+     "trace_mean_accuracy_at_matched_saving": true,
+     "probe_minus_trace_mean": true,
+     "no_exit_accuracy": true,
+     "probe_minus_no_exit": true
+    },
+    "reading": {
+     "question_only": {
+      "side": "probe rule not shown to differ from the question only rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "static": {
+      "side": "probe rule not shown to differ from the static rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     },
+     "trace_mean": {
+      "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+      "equivalent_within_margin": false,
+      "margin": 0.02
+     }
+    }
+   }
+  },
+  "n_boot": 10000,
+  "streams": [
+   0,
+   1,
+   2
+  ],
+  "note": "Accuracy differences between rules come only from mixed traces: in a trace whose chunks are all right or all wrong, every stopping chunk has the same label. This follows from the definitions.",
+  "curves": {
+   "probe": [
+    {
+     "threshold": 0.05,
+     "accuracy": 0.6714876033057852,
+     "saving": 0.7389536701400354
+    },
+    {
+     "threshold": 0.1,
+     "accuracy": 0.6714876033057852,
+     "saving": 0.73757127018825
+    },
+    {
+     "threshold": 0.15,
+     "accuracy": 0.6756198347107438,
+     "saving": 0.7278999113974962
+    },
+    {
+     "threshold": 0.2,
+     "accuracy": 0.6756198347107438,
+     "saving": 0.7233099082878288
+    },
+    {
+     "threshold": 0.25,
+     "accuracy": 0.6797520661157025,
+     "saving": 0.7163418256970698
+    },
+    {
+     "threshold": 0.3,
+     "accuracy": 0.6818181818181818,
+     "saving": 0.7057199884653519
+    },
+    {
+     "threshold": 0.35,
+     "accuracy": 0.6818181818181818,
+     "saving": 0.6876655019015847
+    },
+    {
+     "threshold": 0.4,
+     "accuracy": 0.6880165289256198,
+     "saving": 0.6659154078372828
+    },
+    {
+     "threshold": 0.45,
+     "accuracy": 0.6838842975206612,
+     "saving": 0.64080076239169
+    },
+    {
+     "threshold": 0.5,
+     "accuracy": 0.6880165289256198,
+     "saving": 0.6160213583512987
+    },
+    {
+     "threshold": 0.55,
+     "accuracy": 0.6880165289256198,
+     "saving": 0.5739575603633331
+    },
+    {
+     "threshold": 0.6,
+     "accuracy": 0.6962809917355371,
+     "saving": 0.5116579047705145
+    },
+    {
+     "threshold": 0.65,
+     "accuracy": 0.6921487603305785,
+     "saving": 0.45346568881645555
+    },
+    {
+     "threshold": 0.7,
+     "accuracy": 0.7004132231404959,
+     "saving": 0.37885752575101816
+    },
+    {
+     "threshold": 0.75,
+     "accuracy": 0.7066115702479339,
+     "saving": 0.2894694438550167
+    },
+    {
+     "threshold": 0.8,
+     "accuracy": 0.7252066115702479,
+     "saving": 0.1827998977116112
+    },
+    {
+     "threshold": 0.85,
+     "accuracy": 0.7252066115702479,
+     "saving": 0.0973853263037271
+    },
+    {
+     "threshold": 0.9,
+     "accuracy": 0.7355371900826446,
+     "saving": 0.0352874014940634
+    },
+    {
+     "threshold": 0.95,
+     "accuracy": 0.7272727272727273,
+     "saving": 0.0029564860004277493
+    },
+    {
+     "threshold": 0.98,
+     "accuracy": 0.7272727272727273,
+     "saving": 0.0003323117050311186
+    }
+   ],
+   "static": [
+    {
+     "m": 1,
+     "accuracy": 0.6714876033057852,
+     "saving": 0.7389536701400354
+    },
+    {
+     "m": 2,
+     "accuracy": 0.6983471074380165,
+     "saving": 0.5904547020222883
+    },
+    {
+     "m": 3,
+     "accuracy": 0.6818181818181818,
+     "saving": 0.495159507525772
+    },
+    {
+     "m": 4,
+     "accuracy": 0.7024793388429752,
+     "saving": 0.41470994084935353
+    },
+    {
+     "m": 5,
+     "accuracy": 0.7045454545454546,
+     "saving": 0.3552169380196817
+    },
+    {
+     "m": 6,
+     "accuracy": 0.71900826446281,
+     "saving": 0.3099321439587699
+    },
+    {
+     "m": 7,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.2802496774190848
+    },
+    {
+     "m": 8,
+     "accuracy": 0.7086776859504132,
+     "saving": 0.2503889176976072
+    },
+    {
+     "m": 9,
+     "accuracy": 0.7024793388429752,
+     "saving": 0.22516294364554312
+    },
+    {
+     "m": 10,
+     "accuracy": 0.7148760330578512,
+     "saving": 0.20339820108038975
+    },
+    {
+     "m": 11,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.18339839360354382
+    },
+    {
+     "m": 12,
+     "accuracy": 0.7148760330578512,
+     "saving": 0.1627159659870181
+    },
+    {
+     "m": 13,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.14629667064687357
+    },
+    {
+     "m": 14,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.13356921604990202
+    },
+    {
+     "m": 15,
+     "accuracy": 0.7169421487603306,
+     "saving": 0.12028553694916932
+    },
+    {
+     "m": 16,
+     "accuracy": 0.7252066115702479,
+     "saving": 0.10943099781821042
+    },
+    {
+     "m": 17,
+     "accuracy": 0.71900826446281,
+     "saving": 0.09890249246334626
+    },
+    {
+     "m": 18,
+     "accuracy": 0.7231404958677686,
+     "saving": 0.08742434572470947
+    },
+    {
+     "m": 19,
+     "accuracy": 0.7231404958677686,
+     "saving": 0.07950076234983716
+    },
+    {
+     "m": 20,
+     "accuracy": 0.7272727272727273,
+     "saving": 0.0703634460472694
+    }
+   ]
+  },
+  "endpoints": {
+   "E8-1": {
+    "what": "probe rule at 0.85 minus question-only rule, accuracy at matched token saving (primary)",
+    "point": -0.008264462809917439,
+    "interval": {
+     "lo": -0.024793388429752206,
+     "hi": 0.016528925619834767,
+     "sd": 0.010769826826492015
+    },
+    "reading": {
+     "side": "probe rule not shown to differ from the question only rule at the same token saving",
+     "equivalent_within_margin": false,
+     "margin": 0.02
+    }
+   },
+   "E8-2": {
+    "what": "probe rule at 0.85 minus static rule (fixed chunk count), accuracy at matched token saving",
+    "point": 0.005652154259927489,
+    "interval": {
+     "lo": -0.01692958471305292,
+     "hi": 0.024435222241911986,
+     "sd": 0.010517229026496749
+    },
+    "reading": {
+     "side": "probe rule not shown to differ from the static rule at the same token saving",
+     "equivalent_within_margin": false,
+     "margin": 0.02
+    }
+   },
+   "E8-3": {
+    "what": "probe rule at 0.85 minus trace-mean rule (uses later chunks, not a usable rule), accuracy at matched token saving",
+    "point": 0.00619834710743794,
+    "interval": {
+     "lo": -0.012396694214875992,
+     "hi": 0.02616985039174922,
+     "sd": 0.009688675743721962
+    },
+    "reading": {
+     "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+     "equivalent_within_margin": false,
+     "margin": 0.02
+    }
+   }
+  }
+ }
+}

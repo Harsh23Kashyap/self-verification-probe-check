@@ -1,0 +1,165 @@
+{
+ "validator": "validate/validate_cohort.py",
+ "run": "results/cohort-run-3",
+ "layout": "labels-only",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/cohort-run-3/labels.jsonl": "b40b0380249d13aa6bc520252369d813a6961625fd9cc40048f68135b0740a56",
+  "private/src-clone/reasoning_models_probing/initial_cot/DeepSeek-R1-Distill-Qwen-1.5B_math_500_rollout_temperature0.6.jsonl": "b366d3a18223b760deb64acda6596bcf8d071fad730c4c4a6071e5da597d2e9b",
+  "../../cache/models/reasoning-models-probing-probes/qwen1.5b-math-hs16-lr0.001-wd0.01-alpha2.0.safetensors": "57a9180afe0dc23455e01d320e1efcb02e6d8fcd7a6604ac2918bf6fd2fe53e4"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "released traces sha256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "b366d3a18223b760deb64acda6596bcf8d071fad730c4c4a6071e5da597d2e9b"
+  },
+  {
+   "name": "probe sha256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "57a9180afe0dc23455e01d320e1efcb02e6d8fcd7a6604ac2918bf6fd2fe53e4"
+  },
+  {
+   "name": "sealed files unchanged (results/freeze.json)",
+   "ok": true,
+   "detail": "21 files, changed []"
+  },
+  {
+   "name": "sealed files unchanged (results/freeze-amendment-4.json)",
+   "ok": true,
+   "detail": "7 files, changed []"
+  },
+  {
+   "name": "dev ids rederived from default_rng(291).choice(500, 12)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort is 486 ids, disjoint from dev and exposed ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "labels.jsonl ids unique",
+   "ok": true,
+   "detail": "330 lines, 330 unique"
+  },
+  {
+   "name": "labels.jsonl ids are 0..n-1 in order",
+   "ok": true,
+   "detail": "330 ids, last [329]"
+  },
+  {
+   "name": "question and reference answer equal the released file",
+   "ok": true,
+   "detail": "mismatched ids []"
+  },
+  {
+   "name": "labels follow from verdicts and math-verify (merge rule)",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "label_sources say math_verify exactly where math-verify decided an answered chunk",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "audit arithmetic consistent",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "label_sources edited to claim the judge decided a math-verify chunk",
+   "rejected": true,
+   "targeted_checks": [
+    "label_sources say math_verify",
+    "label source counts"
+   ],
+   "failed_checks": [
+    "label_sources say math_verify exactly where math-verify decided an answered chunk"
+   ]
+  },
+  {
+   "name": "reorder labels.jsonl lines",
+   "rejected": true,
+   "targeted_checks": [
+    "labels.jsonl ids are 0..n-1"
+   ],
+   "failed_checks": [
+    "labels.jsonl ids are 0..n-1 in order"
+   ]
+  },
+  {
+   "name": "label flip in labels.jsonl",
+   "rejected": true,
+   "targeted_checks": [
+    "labels follow from verdicts"
+   ],
+   "failed_checks": [
+    "labels follow from verdicts and math-verify (merge rule)"
+   ]
+  },
+  {
+   "name": "membership: duplicate an id",
+   "rejected": true,
+   "targeted_checks": [
+    "labels.jsonl ids unique"
+   ],
+   "failed_checks": [
+    "labels.jsonl ids unique",
+    "labels.jsonl ids are 0..n-1 in order"
+   ]
+  },
+  {
+   "name": "membership: drop a middle trace",
+   "rejected": true,
+   "targeted_checks": [
+    "labels.jsonl ids are 0..n-1"
+   ],
+   "failed_checks": [
+    "labels.jsonl ids are 0..n-1 in order"
+   ]
+  },
+  {
+   "name": "math-verify verdict changed (score change)",
+   "rejected": true,
+   "targeted_checks": [
+    "labels follow from verdicts"
+   ],
+   "failed_checks": [
+    "labels follow from verdicts and math-verify (merge rule)"
+   ]
+  }
+ ],
+ "recomputed": {
+  "n_label_rows": 330,
+  "audit_all": {
+   "label_sources": {
+    "no_result": 11825,
+    "math_verify": 2459,
+    "judge": 2
+   },
+   "chunks_both_decide": 2443,
+   "agreement_count": 1891,
+   "judge_vs_math_verify_agreement": 0.7740483012689316,
+   "failed_windows": 0,
+   "windows": 709,
+   "traces_without_labeled_chunk": 1
+  },
+  "positive_labels": 1239,
+  "labeled_chunks": 2461,
+  "mixed_traces": 94,
+  "cohort_ids_present": 318,
+  "primary_endpoint": null
+ },
+ "tolerances": {
+  "point_metrics": 1e-09,
+  "probe_scores": 1e-05,
+  "bootstrap_bounds": 0.02
+ },
+ "scope": "labels only: the run stopped before scoring, so no probe score, metric or endpoint exists to recompute"
+}

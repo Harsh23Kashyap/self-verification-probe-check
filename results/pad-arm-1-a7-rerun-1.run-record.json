@@ -1,0 +1,18 @@
+{
+ "ran": true,
+ "run": "pad-arm-1-a7-rerun-1",
+ "command": "cd $PKG && environment/.venv/bin/python scripts/run_amendment7.py --run pad-arm-1-a7-rerun-1",
+ "queued": "2026-12-12T08:31:47+0530",
+ "started": "2026-12-12T08:31:47+05:30",
+ "finished": "2026-12-12T08:59:04+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/pad-arm-1-a7-rerun-1/amendment-7-full.json",
+  "results/pad-arm-1-a7-rerun-1/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "analyze-full.json.gz"
+ ],
+ "amendment": "AMENDMENT-7.md"
+}

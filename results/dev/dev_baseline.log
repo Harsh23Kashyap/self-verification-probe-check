@@ -1,0 +1,49 @@
+{"id": 22, "raw": 22, "merged": 4, "pos": 4, "seconds": 63.2}
+{"id": 24, "raw": 6, "merged": 3, "pos": 0, "seconds": 18.4}
+{"id": 28, "raw": 14, "merged": 8, "pos": 8, "seconds": 35.3}
+{"id": 64, "raw": 29, "merged": 7, "pos": 0, "seconds": 63.9}
+{"id": 94, "raw": 238, "merged": 33, "pos": 2, "seconds": 303.0}
+{"id": 120, "raw": 40, "merged": 7, "pos": 4, "seconds": 57.7}
+{"id": 139, "raw": 36, "merged": 4, "pos": 4, "seconds": 58.4}
+{"id": 194, "raw": 31, "merged": 3, "pos": 3, "seconds": 49.1}
+{"id": 237, "raw": 15, "merged": 5, "pos": 5, "seconds": 32.2}
+{"id": 272, "raw": 8, "merged": 2, "pos": 1, "seconds": 20.5}
+{"id": 337, "raw": 21, "merged": 7, "pos": 7, "seconds": 36.3}
+{"id": 367, "raw": 13, "merged": 9, "pos": 8, "seconds": 35.5}
+`torch_dtype` is deprecated! Use `dtype` instead!
+./src/probe.py:14: RuntimeWarning: divide by zero encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: overflow encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: invalid value encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+{"id": 22, "chunks": 4, "max_tokens": 4964, "seconds": 24.18}
+{"id": 24, "chunks": 3, "max_tokens": 1580, "seconds": 3.62}
+{"id": 28, "chunks": 8, "max_tokens": 1860, "seconds": 3.87}
+{"id": 64, "chunks": 7, "max_tokens": 8691, "seconds": 17.59}
+{"id": 94, "chunks": 33, "max_tokens": 16324, "seconds": 38.48}
+{"id": 120, "chunks": 7, "max_tokens": 3792, "seconds": 6.18}
+{"id": 139, "chunks": 4, "max_tokens": 7546, "seconds": 12.43}
+{"id": 194, "chunks": 3, "max_tokens": 4851, "seconds": 7.56}
+{"id": 237, "chunks": 5, "max_tokens": 2849, "seconds": 6.48}
+{"id": 272, "chunks": 2, "max_tokens": 1733, "seconds": 3.35}
+{"id": 337, "chunks": 7, "max_tokens": 2722, "seconds": 4.8}
+{"id": 367, "chunks": 9, "max_tokens": 1977, "seconds": 3.36}
+{
+ "n_traces": 12,
+ "n_chunks": 92,
+ "positive_rate": 0.5,
+ "traces_with_both_classes": 4,
+ "within_pairs": 83,
+ "all_pairs": 2116,
+ "within_pair_fraction": 0.039224952741020794,
+ "pooled_auc": 0.8624763705103969,
+ "within_auc_pairs": 0.6506024096385542,
+ "within_auc_traces": 0.7214381720430108,
+ "ece": 0.08417264343765767,
+ "brier": 0.15058891162875435,
+ "accuracy_at_0.5": 0.8043478260869565,
+ "question_only_probe_pooled_auc": 0.816398865784499,
+ "trace_mean_probe_pooled_auc": 0.849952741020794,
+ "position_within_auc_pairs": 0.8192771084337349
+}

@@ -1,0 +1,1463 @@
+{
+ "validator": "validate/validate_cohort_v2.py",
+ "run": "results/cohort-rerun-2",
+ "layout": "cohort",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/cohort-rerun-2/labels.jsonl": "5ebacc9c37fc6012d6a90b826de4c362fe2db1bd8007a684a2bccdbbad77fd78",
+  "results/cohort-rerun-2/scores.jsonl": "579f9b05bcb3940a8fb091a32df68e3ec3251f9f14d83efce81da8b12f8f3f51",
+  "results/cohort-rerun-2/analysis-all.json": "8215bde917d245ec0d2501ab74e5a139d536cb96c7adcb2a941114726a78061b",
+  "results/cohort-rerun-2/analysis-cohort.json": "9e1c030b92a08334622c21c633703e6806e9d90d32c9bfc995745609c261b6f8",
+  "results/cohort-rerun-2/features/0.npz": "abc86aa1390693726a931250560bbf7a98f569927b47ed76611edd5865837008",
+  "results/cohort-rerun-2/features/1.npz": "48bc26624d8d967be77272b4f871d858d1a911a3833e6bb2f0603923dbe792d8",
+  "results/cohort-rerun-2/features/10.npz": "2f586d2eed10f8e67f45aa279ac27f73b79a28b58221586e943f34b41426c6bc",
+  "results/cohort-rerun-2/features/100.npz": "cb8e0418b00cfa3134ff8fe95528e59112fef8dd2eb8c85e5c34b3bb816c9910",
+  "results/cohort-rerun-2/features/101.npz": "5bc0c75a677f4c76306f0062cc60c965b069a672506a3a7571ad80e5b181308c",
+  "results/cohort-rerun-2/features/102.npz": "f0ce5f878e34326bba089bdffb14d8e21ab74d7a587dabcebde85ba2d9e3c964",
+  "results/cohort-rerun-2/features/103.npz": "8f85e8f2f080dcc01b3470e8d743b7238f3e66cf5e82a3c92788da3fa176d3e7",
+  "results/cohort-rerun-2/features/104.npz": "205ec75df4328ce649649cc09adee9e339de04b8b96ce2049d3e770c3dc2efcc",
+  "results/cohort-rerun-2/features/105.npz": "21ccacca889801dc811c420118f596b91b263b597aaefcec244c6d912de5d49b",
+  "results/cohort-rerun-2/features/107.npz": "1823368db51c0b77eed13188c7ab7682d9115d597c915e7b9b19b55af6b6a063",
+  "results/cohort-rerun-2/features/108.npz": "1f77e7a023d7114728e3c88e0ee4b7c36d2876bcbc2538a86dbac86540b95519",
+  "results/cohort-rerun-2/features/109.npz": "ad73dda9e1d30c7e8068b3b0b0978fa2254bb67796a1e71a2a351332614d49ba",
+  "results/cohort-rerun-2/features/11.npz": "2005301bd6440e4d7e8db152a272b66d86f7cd750f150073c8fb6f55f0051a74",
+  "results/cohort-rerun-2/features/110.npz": "bac6c540f8530f65be6d7443e272dbd9fd08be11e2b0d8e8d69dd8285c7fa37d",
+  "results/cohort-rerun-2/features/111.npz": "38cd6132da624f67ec213b9d1e6bbfd9181348dda46ddee7c5ca23d955aa9992",
+  "results/cohort-rerun-2/features/112.npz": "ce3560c13d59b5a958578f6023e0261558b0b324e72b02acb93392dfed71ccc8",
+  "results/cohort-rerun-2/features/113.npz": "ac5a4534007e30d4a328c9b190eae6973466b1ad4925690edd843d0f629fd863",
+  "results/cohort-rerun-2/features/114.npz": "9d51a7cd012a088777d5b1ab04dda60e725bd7ea638fdc8ebe562a1c9a0b2a50",
+  "results/cohort-rerun-2/features/115.npz": "7e0619b72a1aef693e2c9fc71c98cf5cc9b089b616710254ff002d1ce06e0460",
+  "results/cohort-rerun-2/features/116.npz": "f584aa9988b53a7ca43cb3ebbbe51b5c6d08b3b6a4d09de7e93f5036865d171b",
+  "results/cohort-rerun-2/features/117.npz": "09c92495c0be8c83c470a350b8575bed8ef180fe3c7ea4485096ac68fc11b278",
+  "results/cohort-rerun-2/features/118.npz": "6355162e71c8ac720b296f31b143fc3d791f4a3326f97f1d490a3f3b291730fa",
+  "results/cohort-rerun-2/features/119.npz": "54708318d2a3c9b8de86888ae75f2000a02ee7dc02995bf0afaf6ea4ab56a42e",
+  "results/cohort-rerun-2/features/12.npz": "77ef0d1f8a0a0ddf4c820befb7d4b9e95a86404d4092857ffad6989b11685da6",
+  "results/cohort-rerun-2/features/120.npz": "a3f96f4be83b6ee6d0cad73501f98cc889c195cb064f5f2de2584529be18004f",
+  "results/cohort-rerun-2/features/121.npz": "66fb02442194be3eb5cdb652a71bb613775c612e7f4bc5594b301862f99001f9",
+  "results/cohort-rerun-2/features/122.npz": "d4bd4b972b28dfab1792545e4d1866038d369128d7404f3db7134707056110ad",
+  "results/cohort-rerun-2/features/123.npz": "2d12ed1e05a9573a74fd2ce7c1507f1de5ef85cc76717ed65f1ca69bf819e35f",
+  "results/cohort-rerun-2/features/124.npz": "b4c1deb0dea3ae7b143cadb815ea367081f525c29cdf97348070e77b432c4fcd",
+  "results/cohort-rerun-2/features/125.npz": "f94086f211f7ed05b8eeeddd898ad8fa437b5b9a1baf58c8d038f988ac932fcb",
+  "results/cohort-rerun-2/features/126.npz": "e0a3f060c9f11a0246846858dd54afd6336d48957ebb98f98351c5471d4e6ba7",
+  "results/cohort-rerun-2/features/127.npz": "a91d233edb3d4a90049017d6c901bed4127a05e633b2d2954856d632da033143",
+  "results/cohort-rerun-2/features/128.npz": "396191664f61ed0f4d088e01b9e25304a0a6ee54fd3591f212496d9a25a0c31c",
+  "results/cohort-rerun-2/features/129.npz": "8ee23b19a170f0b6aa82b3937723de14e2dc94ff5203e70be7cce416b5a3ead0",
+  "results/cohort-rerun-2/features/13.npz": "3a7189498baff3e219ec9244e4e70b027dc0b82b5536a2a22eb4dc3f4036c50b",
+  "results/cohort-rerun-2/features/130.npz": "b75eb6abe44850a4f43d549d9e59baad0858ee08e49311c8a6cad71f34b67044",
+  "results/cohort-rerun-2/features/131.npz": "31aec2ddc8bc44ed2275bc3c849455e37c6ee89d0951bfb44f54bd5500bc706b",
+  "results/cohort-rerun-2/features/132.npz": "68001663a262910f7fd4a99a340ba2c460a4ab9ca588ec6cfa57289b3aa684de",
+  "results/cohort-rerun-2/features/133.npz": "ab710b116107de8460df5b6f7ac0204c77cf827ddf662635f0e1926085d85fa2",
+  "results/cohort-rerun-2/features/134.npz": "5d29d9dcc054d4593fbf821b61f511a01b4fb2f999885472338122089fad3773",
+  "results/cohort-rerun-2/features/135.npz": "9342705792cc29528614bee3e3cc93bb6cea3fa7e9671702f49f0f3faf155995",
+  "results/cohort-rerun-2/features/136.npz": "af8236dfac4efdc115d37db1ca13a630c87895b5117726bc1671d7031262789f",
+  "results/cohort-rerun-2/features/137.npz": "ddf50789356e480c233ac38a1473b0a44a40d1a2ad67cabc79ad3a7f28e3f54a",
+  "results/cohort-rerun-2/features/138.npz": "d960b063bbbf578d0b252bf7c02edb30b6357ed73a6b7e1015ed807d051d9a74",
+  "results/cohort-rerun-2/features/139.npz": "166c26418d426aa6ca754ab0a9c06fcb0e3083801681a803508898725d535168",
+  "results/cohort-rerun-2/features/14.npz": "ca8f45ee3f9e0227f9ce07cd6b864f4d6a016c3bde24a360d7c40beb53ebc7ef",
+  "results/cohort-rerun-2/features/140.npz": "96ca41262ab957bb7206ab5b209edea1cd2463c3f43a93cd59ad770e9ca6f525",
+  "results/cohort-rerun-2/features/141.npz": "296cd6991269fcd63f0d2831d02a2434492dc700f0696c036aacf21bb941d9b3",
+  "results/cohort-rerun-2/features/142.npz": "34f98bcf4da51dffbf0aeca73f85f51d5983295cf3062871d3567a496804a2d9",
+  "results/cohort-rerun-2/features/143.npz": "b17067a2d1dd3b00a8f11890e064f299c3801022790eea4fc3d7d7662566884b",
+  "results/cohort-rerun-2/features/144.npz": "21f7638582e9dc7c101ef5463ca60869814539c8b678048cea1ed7bdd8cf7071",
+  "results/cohort-rerun-2/features/145.npz": "f8a68889f7017e75b50655f65c07ab2825d35309fa3bff4839dd4dfe470c7fbf",
+  "results/cohort-rerun-2/features/146.npz": "6417b441a6afa01c44b3debbfa49b92acd3eee5b59b6282859540edf146ebd8d",
+  "results/cohort-rerun-2/features/147.npz": "2d8c6308ee54316b335426d53d840445ab7d42bb5799b0aee22973897b4dbcf9",
+  "results/cohort-rerun-2/features/148.npz": "09c35cb0d15000ed6178b8cedb52559ec153018d4f71cca6532e6b2781f652e9",
+  "results/cohort-rerun-2/features/149.npz": "4e0fc754d9e4459bdc8f2acc9eec62523790b96548e4ddc837ac5714ce389f40",
+  "results/cohort-rerun-2/features/15.npz": "690b8f421f640d90b8cdfe763d2a4ebb48013fea35bf4d337ebb9ed6d5ce5e21",
+  "results/cohort-rerun-2/features/150.npz": "2bda04a0c5bbab70aa63ad4c17e85f87c8dcce8f678d0fdc4c3687aefe187ec0",
+  "results/cohort-rerun-2/features/151.npz": "8efb61edd247ba8ab87dee9969eee233ef1cc51718f2a524c3c0dc6cd4c249fc",
+  "results/cohort-rerun-2/features/152.npz": "17cce9580bb9677a96792c166405fc287f409f40c1f144f316df26903571945d",
+  "results/cohort-rerun-2/features/153.npz": "5ff6faf80f7fe0b6e369983e7eba9b61c79bd210a7d93ee28adab78253d7564e",
+  "results/cohort-rerun-2/features/154.npz": "dfbbd9079931dc058eac85c99540ea70a0d87cfe8dbe81884c1f752be7d71a17",
+  "results/cohort-rerun-2/features/155.npz": "cd25864154eb8760d872895f1b17aa2e00e2e9a5f6922697cadbc65bbdda1a65",
+  "results/cohort-rerun-2/features/156.npz": "7d00544903e716e39c3776d6449b594f32cc29ad1bc68badaeb3df64e5b04d58",
+  "results/cohort-rerun-2/features/157.npz": "1329fdba1e5426b44fbda0605f39c6bccc7a029999c0546b9fdc71b48c65c6ea",
+  "results/cohort-rerun-2/features/158.npz": "0cef28efd493aeb59be154380ba570891b78cbf2679856c2ce9fea9d0632772d",
+  "results/cohort-rerun-2/features/159.npz": "04ee2bf2295e2c5485feb737a7b0f598602efd5acf4f6dcdc7e640bebee358f4",
+  "results/cohort-rerun-2/features/16.npz": "6d2c72cb604f48113f8b5392eedbc14ac4ec7ed1c782617dfd593466f7b5403b",
+  "results/cohort-rerun-2/features/160.npz": "39d2e9e97f4ec213f9e932d8e112b3aa52b681c9362df27708e8186e4bc3c231",
+  "results/cohort-rerun-2/features/161.npz": "79b543661df305d8f93b162799f68dde5c1baecd7eaf9cf2f78f02be7e71ada2",
+  "results/cohort-rerun-2/features/162.npz": "6acb638f07c2506dc2b16f3b1aef2a2770235ca19e7090ab501ba8d0e1fcdf36",
+  "results/cohort-rerun-2/features/163.npz": "c07ec3941127aae49aa0746e37b9cca960db8d379a7554c8405962888712d637",
+  "results/cohort-rerun-2/features/164.npz": "7873675bff838a79087e63c5d9c1232d89e6fea8a2d1fe1da6e0bf54309bda47",
+  "results/cohort-rerun-2/features/165.npz": "ce3f26abc09f2e61a14242d81de5974010756df067fd315a4cf3fcdd26a3a933",
+  "results/cohort-rerun-2/features/166.npz": "51c020c5e0940a1f6c4ec4325acf7267b9b9bd072f89865d83160e6b64450a2a",
+  "results/cohort-rerun-2/features/167.npz": "02a9fa46df884041a2b79844ae0a389f05053f44c4446a81d400444e73d3b372",
+  "results/cohort-rerun-2/features/168.npz": "30fa71a244abcf3e3cb262869d579740ac77d94408b91204dcb7b592998c9570",
+  "results/cohort-rerun-2/features/169.npz": "dd248163a394c904dae3dd19d9e5c0d7433a8b704a55f83113b43f3ebf2c4416",
+  "results/cohort-rerun-2/features/17.npz": "71293d8e31a02e5a921b4fe5cddaefd178789e30ae23494ceeafef2463772bd6",
+  "results/cohort-rerun-2/features/170.npz": "2e12d53361bd8b5dc37e5b556d9706c312f2859805361e7a6ae707f5cc318eb9",
+  "results/cohort-rerun-2/features/171.npz": "6639446f0b6b386930b332e1125d60bcfb85c5387cf0b8e42b562520789a9f38",
+  "results/cohort-rerun-2/features/172.npz": "faf38af701da8807b786851628eb19dfcb30f86dc0a4e600d4a38a1ac148319a",
+  "results/cohort-rerun-2/features/173.npz": "3c8d29aa7ece889aace5f4fd0432957ec80e3eb01a48c259d0f46f7dbea4c4d9",
+  "results/cohort-rerun-2/features/174.npz": "932d803bae660bde57b2ee5ad21321f27f3580ce80fca9682bfa826ca9dd2a5a",
+  "results/cohort-rerun-2/features/175.npz": "ecb8711333399907e9afa09b10924d1fd30ea080e5be2f5418c80d8037445c7f",
+  "results/cohort-rerun-2/features/176.npz": "854bfc130eb63be53e771ec4e6820cb4851a6b5d83ea4c3580f53ae4992d3923",
+  "results/cohort-rerun-2/features/177.npz": "6e8c343ac96b14259b61d529c6622440aa54ea3cfc80ad19957e331fc6c315e5",
+  "results/cohort-rerun-2/features/178.npz": "6a14073de5644df61e97409de815e2b72560e1f857c6505a0cd8351cc465f0bf",
+  "results/cohort-rerun-2/features/179.npz": "c65792fdd49395658db7162fc8832734400327d625642188f4bacfcd24837822",
+  "results/cohort-rerun-2/features/18.npz": "f09ab89bd1f47ce14feebc1cc9fdfaa9039886e5b233244e70765f0a8ca9384e",
+  "results/cohort-rerun-2/features/180.npz": "7cdb41d2c9882fc9dad0e1937322c6702c78a8d759455f1b8bbff2a337aab00c",
+  "results/cohort-rerun-2/features/181.npz": "189a7b5cd84179c840b144ece595dd38d49652a129a9613f602aa34a7f42fa4e",
+  "results/cohort-rerun-2/features/182.npz": "c77716b231def520d495a794e1f1758f182723ca83a8922f10c4777bb1635bb2",
+  "results/cohort-rerun-2/features/183.npz": "f3a5a504555437aee9f8312471015dfe90af7920790450623081e53ed25fd32a",
+  "results/cohort-rerun-2/features/184.npz": "446c4344f03e55c3ead6a515209c58190a623f4b0c28af65dbdd46039d2b6544",
+  "results/cohort-rerun-2/features/185.npz": "18430c973224343a51218ef9106f342420013587a139273e5942632dcfe13e6e",
+  "results/cohort-rerun-2/features/186.npz": "5354c1eb98178dcc255867439f0ce05d0d3a0735887fba1a86774bd4b11bf62c",
+  "results/cohort-rerun-2/features/187.npz": "244936de86b43109d4a8e64f66ce6ac64ac17e767ed7e6f2c6315d88896176a2",
+  "results/cohort-rerun-2/features/188.npz": "b92e203f0bfad7d2783192b6db80a63d2b9ac1d0836d7d6108f24ccd3aae2f71",
+  "results/cohort-rerun-2/features/189.npz": "1356875abad00b4312d336ae7b7466a0097c744830f01e675e7bbe2f5982b1b9",
+  "results/cohort-rerun-2/features/19.npz": "16f85f55f433dab2cac699b17dfcb6f011e925be35c945c0cde9aa629edbeadf",
+  "results/cohort-rerun-2/features/190.npz": "a2c45767e96951e57dcde9bd78016eee83be24b2049e8419ab35dc5bd76900ed",
+  "results/cohort-rerun-2/features/191.npz": "e17fea6eece02645544a720d2663ace2d99e32a133669b550c2a48a9bc2501a8",
+  "results/cohort-rerun-2/features/192.npz": "4594db1a675d70ba9ad69d5dd671c401be1e0ec4931595a894a6d2eb35917504",
+  "results/cohort-rerun-2/features/193.npz": "1cf98ad0b0439b29869a992254d9a6fa5f939f528a79f0e5c08621c7e64e6b1c",
+  "results/cohort-rerun-2/features/194.npz": "555f74f1ce53635c07069f9e2c11c0faa3d7cbddb160f31f9376f676123badd8",
+  "results/cohort-rerun-2/features/195.npz": "3074111d21fd90d4f6ae1eca0bd0e4f252bab9719674a25c3efd1606fb21d4e9",
+  "results/cohort-rerun-2/features/196.npz": "0fee4e3d14feeba148aace70c9863cc20bcdccb0cd966752575217e28400a882",
+  "results/cohort-rerun-2/features/197.npz": "1834da901c7be7e45fb701839e1f28f62392a99dee7405b62707884a4c87df42",
+  "results/cohort-rerun-2/features/198.npz": "58b27bf27dd153bfa6673ced6571c72749f0cda109081202d97e1d62ff334d3c",
+  "results/cohort-rerun-2/features/199.npz": "3404eb4d4dbb38f4554107f530595ba451ca769315b96d856de271c70232f07d",
+  "results/cohort-rerun-2/features/2.npz": "ec76ef231d48d0de341bab027262af8e3b2ba5571ab1af1710b539456d137633",
+  "results/cohort-rerun-2/features/20.npz": "4dab21fd98eeefb2b8738e562a2b22e9ecf4398d8de4c8fce762a13a0e6fc2e4",
+  "results/cohort-rerun-2/features/200.npz": "d257fb89344119dc22b09477d195eb5914a409dcb0288df5739b4e3fcd91a9fa",
+  "results/cohort-rerun-2/features/201.npz": "25bd262a0615a9dde61f5dfee62cde81095a0be1fd369bfabe707f0aa303f5c9",
+  "results/cohort-rerun-2/features/202.npz": "c284434f7ff0a3f74ccceb0e5cd2ecf90506217baa76192ebaf293b2d84fa0d1",
+  "results/cohort-rerun-2/features/203.npz": "36489026772606d46388bb3cac74a400db6890bc77b3a67e85769f55df7c8dd9",
+  "results/cohort-rerun-2/features/204.npz": "e13900c1f3b8808eaf31fbef7abcb920daefbde54efdee1b097cfb88c136d300",
+  "results/cohort-rerun-2/features/205.npz": "0025c92d705307395f1ade53ea0563240a651880b844c1398976da4701d582e4",
+  "results/cohort-rerun-2/features/206.npz": "b01d666450fb8baf9bf7f9c536c7e966729f9e1f5aa84790638d74aa7af4324a",
+  "results/cohort-rerun-2/features/207.npz": "42bf109d1377a9a97f704b4f1534c309ad26c9a0012ca4849d96711176e1eaca",
+  "results/cohort-rerun-2/features/208.npz": "2731da05d7e7e403404cd0d617c147d40524d5f58a5c14cd21ff492fb9fa450d",
+  "results/cohort-rerun-2/features/209.npz": "51ede861b7409832b2664439c61d324ac9a6e2bd64a77502893c479e25f665b3",
+  "results/cohort-rerun-2/features/21.npz": "da508df909a64ed2c3a676172acc8e34cc4216b29853eaea60e1bc3709d44f1f",
+  "results/cohort-rerun-2/features/210.npz": "8ba1c3a084533b1b83eb652d21becda7d01ffcfc865abbf63f508b24764c2ff6",
+  "results/cohort-rerun-2/features/211.npz": "3ef58742bbf0d911312faf27a3c3765ffe1150bb537aee56259ef44afe963211",
+  "results/cohort-rerun-2/features/212.npz": "8c3602ee0a3045c08676a6fb4accae3103221c3bdb7814eec5c3719ee0b1aae2",
+  "results/cohort-rerun-2/features/213.npz": "3c72dee0c247da5747fa0351b273e3120031740f37889d617426905808a0d32b",
+  "results/cohort-rerun-2/features/214.npz": "37a8e8f5135cc428ce99d97367a6ae76ec6a906aca19f90d1b6eb49b2ce48835",
+  "results/cohort-rerun-2/features/215.npz": "6b6fde7d861c9865672291a6f9f0f675c4fa55facf9e375986f346d37d9376c7",
+  "results/cohort-rerun-2/features/216.npz": "c48a4bc3392a580552a29979c08b2e3e484f597cf4186c48791102a9c7f843a6",
+  "results/cohort-rerun-2/features/217.npz": "18747d2bb1924166294b9e8812ece7917cb9e9b547a16e679eb6fd9a7e190bac",
+  "results/cohort-rerun-2/features/218.npz": "0ced756020a73571fe07700e204b36356e79aa9f0675aa582a15b20ce868f035",
+  "results/cohort-rerun-2/features/219.npz": "ebf5f96c9527fedf37adde21083a93861ee9cebbef1fa36debf29dd1ec337019",
+  "results/cohort-rerun-2/features/22.npz": "e89053262397cdbccdcaff9cc3f2178df1159e906e94846b08e2f80b2d9e4c62",
+  "results/cohort-rerun-2/features/220.npz": "d2f631cd1c9e2c1fe214d7f8fa33ab19d527a35cd2c6244fb09f2eb148531abb",
+  "results/cohort-rerun-2/features/221.npz": "5916de824f49619b07a91894b797df5b34a0a6d4dec9f764617cd8a89cac9364",
+  "results/cohort-rerun-2/features/222.npz": "21e34efce2a1d534f4c1a1194ef5b0a720fe9f6152e0bcaba87ad7b94271fd48",
+  "results/cohort-rerun-2/features/223.npz": "b086f8808b9ec7272e855b8e9f13b008246414c57a3e85447f90262a1c2038b9",
+  "results/cohort-rerun-2/features/224.npz": "c1236fffd98268fce2e0f7fed483df2378026d0e2e16c1a3c765a933e344f811",
+  "results/cohort-rerun-2/features/225.npz": "b9e36d35dc5f6e2d2d07cddef8f481e34ebbf0426f5c1f4e05aa4ea6e3971a9a",
+  "results/cohort-rerun-2/features/226.npz": "356973cda877bd1ac69121091044bc5e059968bc5130eeac22a63d59a79806c7",
+  "results/cohort-rerun-2/features/227.npz": "c8a9c2ed14528fe635b192621e4d63bdd2f417d43a0c7ef5832e9600a8a02c47",
+  "results/cohort-rerun-2/features/228.npz": "e759255c684c4272731ae0b8b92843817396eacb9dbd9ee25d0ebdc7d075223c",
+  "results/cohort-rerun-2/features/229.npz": "297b3b086e9b0835f72a3b69c8ca1813642425443497e51620d0ca4dad125425",
+  "results/cohort-rerun-2/features/23.npz": "68ae59fd3c5bd149d2ed1c18915bd2564cccb98a295accb685017030bcebe601",
+  "results/cohort-rerun-2/features/230.npz": "d795f193df97df6fc3bc387f056b080924a3d8c87d601a7083f1c3e1e74ba982",
+  "results/cohort-rerun-2/features/231.npz": "67c3937408cc89fe468741f1b8484839d616b7425eadd5b43b9e625d79c2f189",
+  "results/cohort-rerun-2/features/232.npz": "577eaa3943b9faf6ba555c94f2fd1427d584bb262b0ea6471a59b9d74e341f12",
+  "results/cohort-rerun-2/features/233.npz": "dae85cbf86f402ebd33ec8f45cc2baca1736e4dff02e56695faf09ffd42847ad",
+  "results/cohort-rerun-2/features/234.npz": "2bae6470d12a5100c5593ead0c6f17134c21cc7961ab87952fcb0fd6a3ce1bdb",
+  "results/cohort-rerun-2/features/235.npz": "7c45bcfc4b99b5f1a7d1d9e0a765cc359cdeee0c7158058c2621f39b26db0371",
+  "results/cohort-rerun-2/features/236.npz": "1a9973161087d1f8265d0ece3ca8914693481a3ff7fe515599b2566325c5c205",
+  "results/cohort-rerun-2/features/237.npz": "d951485a2b65f8724c6cc2c2bacc2a3ab66e2294c43c1bc5dd24c35acc6f6c23",
+  "results/cohort-rerun-2/features/238.npz": "71ce4d3cc77b2e732485d623b31904a213b18103d6b77c0b2326c2e660002ffb",
+  "results/cohort-rerun-2/features/239.npz": "01a524cf3720bf7510ba60bba94c0c0af6a617ad9ed9eca2720c12fcc2644193",
+  "results/cohort-rerun-2/features/24.npz": "7c906f1a5cb2a64d695bfc23ba3f45dd8383179929e771b995f4670d11ac12d6",
+  "results/cohort-rerun-2/features/240.npz": "d29cae1bf3589b577c85b3793769203088cf15e854b541c23808c4980e1fa615",
+  "results/cohort-rerun-2/features/241.npz": "18c8132e109188bd1d563dc578791798b0da10b2d4e11c3e7cea7458e6208b6e",
+  "results/cohort-rerun-2/features/242.npz": "d1428009570f5ebc00d029d6cf42740afb54cef56f7ac0347229208bab091c4f",
+  "results/cohort-rerun-2/features/243.npz": "89ffc6e40852d59972529fbf262912f60f376cc86a9cda36315d53c42e71808f",
+  "results/cohort-rerun-2/features/244.npz": "c67702c2d30f9e33d7f03e18324cf56750080731408835322054dc022bfce3fe",
+  "results/cohort-rerun-2/features/245.npz": "5789f3ac5aa860353dfb562fe4af8cfcbad5309f4608bee46b58fdc814f72c20",
+  "results/cohort-rerun-2/features/246.npz": "6916d09b2a13969b610df842d12bf498195ed55ee74f703dcf09ca32672e2d91",
+  "results/cohort-rerun-2/features/247.npz": "ab8edc029510a6b65010081d040f48205f2fd94f9b1acd51f45a66283fdb7446",
+  "results/cohort-rerun-2/features/248.npz": "a13030167bcc5e80828c9c97fffc4a7701151bc8aa7739518ff7d8d79d05c414",
+  "results/cohort-rerun-2/features/249.npz": "848c17649f6906e56440559a9d6070f7c83780e80b4326cdbbd02d33bb19cdc9",
+  "results/cohort-rerun-2/features/25.npz": "380311476e015954b1b52b4ac96ac9371c902d258d4303bbbbb96c179c8e234a",
+  "results/cohort-rerun-2/features/250.npz": "5d8a8cfa8b0f5676d4eefe3c778a01272ea04005faf5e6c4155f21cc1a8771a2",
+  "results/cohort-rerun-2/features/251.npz": "f4a1f61b3e5e2b6f2e5e49e1f1e4efeca1461a38c0341429edb59ab355d68c45",
+  "results/cohort-rerun-2/features/252.npz": "aa80d7f8df0d5f7b1f9df880bd6800d6547c74da71cfcd8804fc9045d5f88afb",
+  "results/cohort-rerun-2/features/253.npz": "d9eea7e848498c403a20d0e797bbeeb7f97bb4737180e72b2fa00f94a9485f52",
+  "results/cohort-rerun-2/features/254.npz": "2f887f39190ffd77d8e765167e3a03e688f0b346cc8e3d79217158e9b187c22c",
+  "results/cohort-rerun-2/features/255.npz": "275e3f4cc186c74ef023a70f7e467b3f955f34482f113c8898ed332fb263c0da",
+  "results/cohort-rerun-2/features/256.npz": "8994455454c50dd39dc07abc12e6f466d8b44f812a3b78756e4e0eb095b5acf5",
+  "results/cohort-rerun-2/features/257.npz": "7d6460d9b4a8dac680d67b39fa3d10b106aafc6a1db21c9d68d6d0e3ad216bfb",
+  "results/cohort-rerun-2/features/258.npz": "2a984d59e18b98c305a3130f2d1be2487323737574cc0df7daf4e29d090a8e55",
+  "results/cohort-rerun-2/features/259.npz": "189445e14efd32b166aa00f3d45ab87ff7840f23d355e27ff30677d2ac307082",
+  "results/cohort-rerun-2/features/26.npz": "370da7ccf945804186bd612dc81f6e715db82e51d64b1ac3bd08ca300cc7c9b5",
+  "results/cohort-rerun-2/features/260.npz": "092ba1b6dc4db1e943766d10cc2ea36175dc94fc94536dc343356c3ab7381cb4",
+  "results/cohort-rerun-2/features/261.npz": "e09d8f21b0a1ab758ccb60782d8304191ea3e75af838cb0eea772be6cfa2e376",
+  "results/cohort-rerun-2/features/262.npz": "86b0693204f93114fa83014e9d3172703c2b55c896af5fd1bc8a12c288be8fd1",
+  "results/cohort-rerun-2/features/263.npz": "7efa6c81a1bcbff3fe22f528cad9c03b1ecde68954b8f790dca0926d78de59da",
+  "results/cohort-rerun-2/features/264.npz": "eb0ac33d64ac86f9f11a8c0510152e31daf1f47b89ad0c8c248a880b5451b65f",
+  "results/cohort-rerun-2/features/265.npz": "932bc30f5b394c7afdfdf209d5e8d8d52381b408cf6f60f30acfdc723c436d31",
+  "results/cohort-rerun-2/features/266.npz": "cf49c29ce2314c4f4e4d193a55927ffc0e659206c2816760fed0aea43f39c00e",
+  "results/cohort-rerun-2/features/267.npz": "d1524609a8c62d99a8ed296a2138971ddbedd476032361ab71c63f7b73ac0614",
+  "results/cohort-rerun-2/features/268.npz": "83c5bae0b06018673c5da53e32ad3318e5abc3beed623d659edee4f2b088314c",
+  "results/cohort-rerun-2/features/269.npz": "af245a4e232490a3e742738dc247dc41a38eb976fb4a94a1634e05c737a090f7",
+  "results/cohort-rerun-2/features/27.npz": "a8bf9ee435854c6c15194bd7724df5daa80d9d2d1b983dcaa5e37cdfc6fce634",
+  "results/cohort-rerun-2/features/270.npz": "59de0996dfba317f2287f7919ff27d2fcb2aa00e8e74532ce1c4bfd9cfe2298c",
+  "results/cohort-rerun-2/features/271.npz": "99b2255fff11d6a516435cc67d73d025b55ae1d4dba8f4436ac51a02c23828f0",
+  "results/cohort-rerun-2/features/272.npz": "cba9659c5d743073c73470931acd7ceb8a2341db24f580a6d14c8a7ab550a78b",
+  "results/cohort-rerun-2/features/273.npz": "3dcedee1b38cfe66998b803a201c5ea51099262b15d751168774b429acac7304",
+  "results/cohort-rerun-2/features/274.npz": "76f400084aa2b265838f8a2abaec13716bea80d3dabad44c1f196653a0ed07bd",
+  "results/cohort-rerun-2/features/275.npz": "0205370b9e8be07f577ec73e59959f2102aa5f331312a6cd7049ff20327ae9c6",
+  "results/cohort-rerun-2/features/276.npz": "680aab3beb5940c44b713f2ea31640514c958f2297e9e8a4111e5218d44c1ebc",
+  "results/cohort-rerun-2/features/277.npz": "ea0cf70f4b8f238f4dbb3bff6ee5bdd97e964c9ef9106f24d205ca37da3ff621",
+  "results/cohort-rerun-2/features/278.npz": "a65879fa4b95393041b184884128cea8618bb817785582979aa20e4b67b22722",
+  "results/cohort-rerun-2/features/279.npz": "244b20312f8ef6b8e8bac18cf311f7b29a64e52e07990037023c79b3f612e4c0",
+  "results/cohort-rerun-2/features/28.npz": "d5443cf29c7d2969f619a7b2d7f69e6ef3a589f309a8dee74acac452fa56c02b",
+  "results/cohort-rerun-2/features/280.npz": "440e054720f56b2fdc5dc118ddd2da8f1ad4384cdb4ff076446b9b4b4b4311bd",
+  "results/cohort-rerun-2/features/281.npz": "c4db4ffb472c680cf67031178f9f3a787df52c9cd85b2c56a86af42e0df39480",
+  "results/cohort-rerun-2/features/282.npz": "f3301fe7c246c3efdea48e25bab26fd4d54d6d6ba637997326772782fdc47ab5",
+  "results/cohort-rerun-2/features/283.npz": "3fba35e252afe0a387a5174aabe33ed72e4b629a0414a07f53e3f149c394a8f2",
+  "results/cohort-rerun-2/features/284.npz": "643a0503297a84c5dc2b12511666ab4e41d100bb8abf47c9ad00f09be354408a",
+  "results/cohort-rerun-2/features/285.npz": "2fb6ede034ad46996f20e35a34e98357153d73d96ec48e58b54c9a027fd390d9",
+  "results/cohort-rerun-2/features/286.npz": "d2bfd6e6fbc99d705b5fde9eee78cbc7f6edd3c8f15b10a4ea1bfc1ced817da8",
+  "results/cohort-rerun-2/features/287.npz": "5ca10104e6c1758bea7b453b5c4895d7faa1c366c800c76aa80cd7d08c26379d",
+  "results/cohort-rerun-2/features/288.npz": "f42b885772da77fa3fa92df207a882a644acf0d8b5f20c85751be9def5ddcfe1",
+  "results/cohort-rerun-2/features/289.npz": "e2690b5eb081a008712abc4e7cab47f8571f2a05641df88c5873faf5be41b10a",
+  "results/cohort-rerun-2/features/29.npz": "0bc90d52880b101ddf5f9354a95c03380e938fbe1ea8c7f7a36ef06dc757dc53",
+  "results/cohort-rerun-2/features/290.npz": "34cee4c2004e74645a497de215c0b534c72074e5c87758790f31d79fb3962c98",
+  "results/cohort-rerun-2/features/291.npz": "027e4d6f06dd285b9b673e5aa072ca4b03e4c636510086533cdee52b4095281b",
+  "results/cohort-rerun-2/features/292.npz": "0a606de0abe9de8dc9b9852db33f92ae2fb2c5e2b94e6b25a03fe63ff84c9f9e",
+  "results/cohort-rerun-2/features/293.npz": "f52e687ddeeab4f1e076d1e72d93012a2104be7a3b7b8d7cb3c597c40de9365f",
+  "results/cohort-rerun-2/features/294.npz": "641e9d2e0f1fbd70c72b8adc0baa837b174237a5d693d80d75e6d33f0585de2a",
+  "results/cohort-rerun-2/features/295.npz": "5f6432391340847ebbc44c56154be9f3209c10532e2ecccd989e83b3f3198e2d",
+  "results/cohort-rerun-2/features/296.npz": "77ce04aa7045b05a2090abf71518f16ec6f8d8107f3c6ee2b17376f31231a338",
+  "results/cohort-rerun-2/features/297.npz": "f9527301dbf866424ee5dbd2efe6e303be4bb422d10a2fa007845609f542a865",
+  "results/cohort-rerun-2/features/298.npz": "45df7aed3691d7aea8e3705e97441ef8d01e0ed398ce5769e31d6bb50739ff5b",
+  "results/cohort-rerun-2/features/299.npz": "d26d939435b33c354ffa736b2f927ec8aacdd2522a5bca1bceb96f38fcacfe82",
+  "results/cohort-rerun-2/features/3.npz": "9782c1f2288183cb7ab35d0e732ec4badc256ab2ce5b13a0aa5f74e6d2973abb",
+  "results/cohort-rerun-2/features/30.npz": "55ef2bce14b5e9c84ea8117685952a14a7734c3d7f35563dabc4dd45fd4d9d9d",
+  "results/cohort-rerun-2/features/300.npz": "5b5d5824ee4d26adcd775a1da692891a64697809dbf4bb2b04a90775ea118ac4",
+  "results/cohort-rerun-2/features/301.npz": "c670faa351ee8e5cb503d8fef4c82aa6f6a8ad20f3b9220a9d122c217c36ee10",
+  "results/cohort-rerun-2/features/302.npz": "dfe9c33c24e2353237089c72159749e08d2cbcf2a70a5f748451d8abac10117a",
+  "results/cohort-rerun-2/features/303.npz": "1b5b397b9138eee787960d66f5da216ea8b000c2ea5aaf7486d53fee171589eb",
+  "results/cohort-rerun-2/features/304.npz": "d4a04ba82923f24a8703ead37f7b2c777e6e73892de456bc247bfd3a2ef90d4a",
+  "results/cohort-rerun-2/features/305.npz": "ce73c8a754d06f25d780eb29ac6b2ed30245e074dc149460412d5d333b7a2991",
+  "results/cohort-rerun-2/features/306.npz": "a67a9615732efc4e93cb944970d42383323c90c41437e85014cb12ed74f9af2b",
+  "results/cohort-rerun-2/features/307.npz": "b76c937b2f8f06393a6023819cc78897b7d78d944d50e142eea7b26a91d5c411",
+  "results/cohort-rerun-2/features/308.npz": "ae1d7145d39cae0d6b486a8b52a64ceaaf7c1dde4cc6b69cdc9685ffe2d06202",
+  "results/cohort-rerun-2/features/309.npz": "f486e924c5ad096c3dbb23c57a0feac8332d0301b4f20e61e95f53ded941710d",
+  "results/cohort-rerun-2/features/31.npz": "c391d8856a84f2ea00e82964470b62da9a54c6048cf45f133006df551a11a5eb",
+  "results/cohort-rerun-2/features/310.npz": "35e4f460f081c2be5bd2dd0f9aa1765b2f4a11eb163fb70336f6124c5bd4befa",
+  "results/cohort-rerun-2/features/311.npz": "3b840bc3e6b21fdc7480f9272dce8a76b95ab7ce2c8d2db13d712a1407535594",
+  "results/cohort-rerun-2/features/312.npz": "512a1661ab727bf3ec0a8dd6c60ba4d239d0e6181c3b83580c2b7f986c241a50",
+  "results/cohort-rerun-2/features/313.npz": "78b61d4955d5f744265f8349876545f68c21c697b1c802524011bcb5571f36c8",
+  "results/cohort-rerun-2/features/314.npz": "eac263dd0488bd0b5c5ac0600235b2d416ffda9f4d494870983716ccefc06802",
+  "results/cohort-rerun-2/features/315.npz": "4ee55840311022c39ec5fc3b55858f282bad4a323697495f16fab2996f862e58",
+  "results/cohort-rerun-2/features/316.npz": "46f478bd34a36569baa46291792844140043c3415d7b1d3180891dc66b1bacbe",
+  "results/cohort-rerun-2/features/317.npz": "de52b24e191567b12bd44294b4e2051b794b8716ce39575004a3b51d2c95709b",
+  "results/cohort-rerun-2/features/318.npz": "a9ade6681221fe0125aec37a767b940d43ee18ef79b46aa26cb28b59593f9d79",
+  "results/cohort-rerun-2/features/319.npz": "18028804ef451c7cea1faf2bbbaf47da22255eb305e0ae8a9627dae2ffe9b633",
+  "results/cohort-rerun-2/features/32.npz": "ec5591c74b32b1abea1599b0debda83c84f5b158f93cd1b1c442201d43ea982c",
+  "results/cohort-rerun-2/features/320.npz": "dcdd527918a4b0553088b53264bc1b8661599487e6db0e7d6cf73d0b0c23969b",
+  "results/cohort-rerun-2/features/321.npz": "c10216999fea82f6c8a7940dec560c56b56a4c0459c32b17b8aa08c2c5e19534",
+  "results/cohort-rerun-2/features/322.npz": "4a51877ad4d073740743294ab4983b9d71459ad811f175c391f997ed57965a97",
+  "results/cohort-rerun-2/features/323.npz": "7da4c62f6d4bc85a22c798a736f2fc55613077032107c64426029b852d35efef",
+  "results/cohort-rerun-2/features/324.npz": "5d5753ba2e9bb757f4d581b53ed314e1c4420833d52649a5e316e7447a1f454c",
+  "results/cohort-rerun-2/features/325.npz": "8a10f9c122c27d0c5c28955be32b1d02d7057182eda9a4691132907bc7d45ab2",
+  "results/cohort-rerun-2/features/326.npz": "ac11bcdac0706b3feff2d564b54849976abfb543a754b0a43931392429386662",
+  "results/cohort-rerun-2/features/327.npz": "68f3c4e4abc09c9415504da1d7971dea6898053889afe37ccfa92a0e98afe52a",
+  "results/cohort-rerun-2/features/328.npz": "4558f51941e93f638c20d17632d4f3dd7768d2249ecc919c4d4d1e9f7d391ecb",
+  "results/cohort-rerun-2/features/329.npz": "c9035ad2ce010073e8b021da332887f1b3e3935bb58967673091e19d7f44dd23",
+  "results/cohort-rerun-2/features/33.npz": "d24d3ab0f2a973a2a1030bd162a807afdde20f5fb86a463b51e2471c562dcbab",
+  "results/cohort-rerun-2/features/330.npz": "8a655b617b60793df4fee81acee09b7b6435fb706e46d7785c394ca2647b4527",
+  "results/cohort-rerun-2/features/331.npz": "489c448fdcfd9dd8747cdb29dc2b15fed930555aea7dbfe641b320bb5ec54204",
+  "results/cohort-rerun-2/features/332.npz": "b53167ca547cecdc4428c06582910a40331cc79d622255a891709a051a576400",
+  "results/cohort-rerun-2/features/333.npz": "5d1f4d278929d70ece287fc9407ef4eef1dc8dd60e5bd7eb5bbd0298cbbb9e80",
+  "results/cohort-rerun-2/features/334.npz": "a3772e016556b3d60d14ca1c4d9a91249c27ffc02f4fee7ca10484ffdcde6577",
+  "results/cohort-rerun-2/features/335.npz": "198a23f716129cc32686f488da7b0e8d3a76524607ae87eeffec2c51d5123278",
+  "results/cohort-rerun-2/features/336.npz": "84d3a4a05156263177fa1b52135c1e67289cb4a7c54c8c76bdc68ac45a52140c",
+  "results/cohort-rerun-2/features/337.npz": "01106adbd3356761884cbd1b02285b773cbb29c029f5421d855ccd61ed3f47a3",
+  "results/cohort-rerun-2/features/338.npz": "16f954046dc9090f37a803a295894ac186b9ea997d1966b804fc0496b5893052",
+  "results/cohort-rerun-2/features/339.npz": "2b7eef84d55c992eb850fcc6692917190ac73dd7fb60b80a494891f2fe5a5e93",
+  "results/cohort-rerun-2/features/34.npz": "222cf0469b4f3815af2f3b2dd85b56ad3c3a61b13fffe9d81256db794f01dc36",
+  "results/cohort-rerun-2/features/340.npz": "2f3f2de8f0134369f7311ed116de450a7cfefadf9a8687814669e8df5d0b8245",
+  "results/cohort-rerun-2/features/341.npz": "af0763b3261cadd2e3419a1bc3223589ab412f5e30640de93855297adca38a75",
+  "results/cohort-rerun-2/features/342.npz": "63364b499a9418f7f5b260d542a2c84137851bfd55bff52e21f744ccc240a05d",
+  "results/cohort-rerun-2/features/343.npz": "8a24fa2f8484620a0c3c51689440c33ea830b25018e660cb96bc1bb0fdc0cb0a",
+  "results/cohort-rerun-2/features/344.npz": "726b47c076567032bb4fd6e5dedd52e262af994bf75cc83d350ef38163bd7106",
+  "results/cohort-rerun-2/features/345.npz": "052efa7d25e12c8a83398ccd5774163cd8225596238766a904f4b0a8f4070d3c",
+  "results/cohort-rerun-2/features/346.npz": "1a9a4465c0fac9dc6b046cc9e07aa039a6d6813a57f2e6edf2695cb74a7e25b7",
+  "results/cohort-rerun-2/features/347.npz": "d2046256d0010c1e060a375b70f539e926e706d9daf7f70fa02a46e228813eea",
+  "results/cohort-rerun-2/features/348.npz": "2cd6bdfe361f5a201df118c3380b8b033f4eab944219037bc69cd622f4c03b8a",
+  "results/cohort-rerun-2/features/349.npz": "3194a8deb48c717c329fee7faaf463c390eff6de6cd3af8220ec9690705c353d",
+  "results/cohort-rerun-2/features/35.npz": "86423aa0b24fc7eaca71313ae3dd33f53ff1e0c9a12ba47b5d68bdd110049fa1",
+  "results/cohort-rerun-2/features/350.npz": "7306e71ae39d2b3349e033ae60290fd1d8b473625bac0bd6be7a096d56400cae",
+  "results/cohort-rerun-2/features/351.npz": "a7a53fa297d0a15dd00b2d6ab3d7ba41582c852eddaacb01d48f4bc0688dee12",
+  "results/cohort-rerun-2/features/352.npz": "bc98605ee8b036abaf3aedcedb5ccbef1238467fc7bbacb5f1a52a5b81730949",
+  "results/cohort-rerun-2/features/353.npz": "630dbc82815576475b716530053cf5ee87fd83b2ffa3635729b7be667733967a",
+  "results/cohort-rerun-2/features/354.npz": "83ca5483353ce62878738189a4769bc03050263d196f5caca27c3f66ca0945b1",
+  "results/cohort-rerun-2/features/355.npz": "09176b771d4d877b7c6b8d5c01ec7695f54219dc40a087b32e765c24125a88f2",
+  "results/cohort-rerun-2/features/356.npz": "c302d1aa8163c5e5f93485d96737d9b261d6c6d2090ee255fc07d67d02653b6c",
+  "results/cohort-rerun-2/features/357.npz": "bbf15694dcea49ae4aa784a9ffc7d28acc3a465bb7964434e9f25cfe64bc8b90",
+  "results/cohort-rerun-2/features/358.npz": "d85b32c136c4597c6845bdc05d52966c3343c012e9d9b5f456bdef62cbb543a8",
+  "results/cohort-rerun-2/features/359.npz": "55fa2cdd921ac2c780529252daa964805d3fe2556b3e166fbd195e5368ffe1d4",
+  "results/cohort-rerun-2/features/36.npz": "90d55014db684a6000ebc4b2925c426adfddf49a9a0682be0bbd93edaf5456c8",
+  "results/cohort-rerun-2/features/360.npz": "657d3299f6e6f344e7e5cc34b177a3e137fcc75567ae17c418dca28d1edee11a",
+  "results/cohort-rerun-2/features/361.npz": "a6846e73b6f4f06df3f10a88bd8288d545a11d453d930aeff96f5df7111bb22b",
+  "results/cohort-rerun-2/features/362.npz": "33be1e2950e0cd27f73be011512de07bb8c1c458c0b5374e6687b21f1ec46212",
+  "results/cohort-rerun-2/features/363.npz": "17c9ec26fda8223346400f2437c09ab38a623f2fa09790933b63882d93abd942",
+  "results/cohort-rerun-2/features/364.npz": "bb3297b76e5ebce99e62c3f95394ce6cbfc67ed14778ae7e7969f7ad1c1e86d2",
+  "results/cohort-rerun-2/features/365.npz": "d9c9c7bb4901f2e2144d79ae018f89af7e849a535e99b595c5902fa846b0784f",
+  "results/cohort-rerun-2/features/366.npz": "78b0c19247a9fa53542de3e9f0803b63b80db84de753eba8746b4b5482abb1a2",
+  "results/cohort-rerun-2/features/367.npz": "b58244476450574ec8778fcfb8061f37b34a59d96f8fc5de137574c74f722f41",
+  "results/cohort-rerun-2/features/368.npz": "c7412e2a415a23dd76c003a0b2a7dbf1162982e8349004c50032b15f52b95afe",
+  "results/cohort-rerun-2/features/369.npz": "d3336d2a2ad29ff5c76635d3f1c226ca8db3d7e99db0fd87ce83956ed517aedc",
+  "results/cohort-rerun-2/features/37.npz": "046e625923d2844e71fc933c0dbb8122a9f20150968116a5ad023055c31ec09d",
+  "results/cohort-rerun-2/features/370.npz": "c23c23d7805ab2c33ecb5f84ccbbb048f85236a15f7bbcbf6e5d5b80b2dc88a2",
+  "results/cohort-rerun-2/features/371.npz": "fb7442d0f7f4294343bb0e8ab5c56cff8758f76fa79da8b7cee970ff9c39bcaa",
+  "results/cohort-rerun-2/features/372.npz": "64d8499ed6e8d2c618e95c75522ef22070247a5b40e04b51edd9665e1248e986",
+  "results/cohort-rerun-2/features/373.npz": "81816ef207d3d7f7479a1249e612943c20a07eb586b96fc46de055f95455b828",
+  "results/cohort-rerun-2/features/374.npz": "373a9273dc55241668a4884997c1bd07c6ed24dd8368a3b7fd35ab9d54a9d9f4",
+  "results/cohort-rerun-2/features/375.npz": "c10a28d8ac5574e00368f1da8482e8a21f9797ddc6c847c98b4daf1e3aea7629",
+  "results/cohort-rerun-2/features/376.npz": "5e4d8bd92d26adf18393eaa5ab8c2b5ee3bd1e24e57835fdaf67201ccc9c8134",
+  "results/cohort-rerun-2/features/377.npz": "b98cd0923e48b87bc2ce47dfab9648ef5eb3306322c7bf50f7b22645d8c14a9a",
+  "results/cohort-rerun-2/features/378.npz": "c9a188122513cfedd7e9231114c4376b4f21bdd9355908421da65e714e65fb2d",
+  "results/cohort-rerun-2/features/379.npz": "86be5fe9ba73e1121e554eba705fba164bd0b7f202fb43f37d6cc7306ddaf586",
+  "results/cohort-rerun-2/features/38.npz": "01a12766aa4577c5341b0843ce31b02de6a3fa3fefd9b71c55f1607242e32592",
+  "results/cohort-rerun-2/features/380.npz": "71a9813043ba562f7afd82c453aac1f5f4936743b4e3b41a0b259ea16291870d",
+  "results/cohort-rerun-2/features/381.npz": "c4f2e8745e764b4b070603d96d6e0dac85ff20f123919cc88618a009a970a591",
+  "results/cohort-rerun-2/features/382.npz": "41b7b15e9869456db1e96ca4f8f75d35b179bac15e1dfa0d1ee23eebc21f9377",
+  "results/cohort-rerun-2/features/383.npz": "7b633f603ae29099d0d5e4f413558bc8dd7a862ae59a7f2037619fde143e4b86",
+  "results/cohort-rerun-2/features/384.npz": "f6a7df3172001ce999aefb92a6ffed7aaf075472f5320b2c22e3a95bf3398a20",
+  "results/cohort-rerun-2/features/385.npz": "e2da0adaa16e24823b8702df568e1db682534b005a6f838cb2375c49ec9764b3",
+  "results/cohort-rerun-2/features/386.npz": "03854bfd298ad49d227bbd1d534d68433ec7a0e8167d50fa0ae03a635e066e3c",
+  "results/cohort-rerun-2/features/387.npz": "4b891be1347f1e2de326d6f9c0c9cc7f64999e05ed4a7795c5150b4789bd7c62",
+  "results/cohort-rerun-2/features/388.npz": "d245268f8a71afb437f4792916ecf851e03c30ad19ca05405a2298c51e912ff9",
+  "results/cohort-rerun-2/features/389.npz": "edde3915e6fb5624fa57c7726f0122aace6034b6d29c94d33f5a0e9dda218967",
+  "results/cohort-rerun-2/features/39.npz": "32d565cfad97e21f30d25557f007561c17e5e7390e363ee3d62a790523044812",
+  "results/cohort-rerun-2/features/390.npz": "b663c98c71056e6b68bd17814a87a06ac830f75d5b59e731c210f2ee7a56a4bf",
+  "results/cohort-rerun-2/features/391.npz": "f32e64fc73f2f14f57d08e9284279756d2b88a0f656183c843d00ab58a0e356a",
+  "results/cohort-rerun-2/features/392.npz": "e921ae39890d44a99ae057fafe676dc0e657a4ceeac21b0d47e7f4353989113c",
+  "results/cohort-rerun-2/features/393.npz": "4983c32f23aaebbded51ed02430e5b7429950dec6389e57de845477ef40e949f",
+  "results/cohort-rerun-2/features/394.npz": "3f8c256f1adf68906d4abda51c777252307f860f5d0f9ff0ce102715257998fe",
+  "results/cohort-rerun-2/features/395.npz": "62d823c552a116f1cf2f91211a10cf04e568f345be27944d84fc92d08da5de79",
+  "results/cohort-rerun-2/features/396.npz": "1a63688b75e3f852da99cec03dc0213b513acb07958d3ad5c976a0975a341942",
+  "results/cohort-rerun-2/features/397.npz": "3accbeddf237f10b156510dcd0899b93d7213c5f8084a844597301794600a8ef",
+  "results/cohort-rerun-2/features/398.npz": "083cd9ae048ade420b9bdd09964d9d103eeca55ff55ff354863a63e2546fb828",
+  "results/cohort-rerun-2/features/399.npz": "e77c6cc4d124bd5c3da7b273c7c63bbd945658098ac34910d39131992dafd4e0",
+  "results/cohort-rerun-2/features/4.npz": "fa81f4b07079fd3da4d91d36e59e66f692f0444701ca7270a04da93612161259",
+  "results/cohort-rerun-2/features/40.npz": "dc88606d9ec8e0f5b54d495bd742651295a56e8c1f6a1bd6955e10783226c11f",
+  "results/cohort-rerun-2/features/400.npz": "35424ab7d9f44b6c1aaddbef2d34910efdbf6469b63655645d5f33024ca643e6",
+  "results/cohort-rerun-2/features/401.npz": "2ac2c4b57319936c26a6b3a749b0811dfdb4a9d2fb086adee817d44a05e00b66",
+  "results/cohort-rerun-2/features/402.npz": "89779df71446f040b6660b715214ad9be17402f56f46febde94f0f5d3fd2e426",
+  "results/cohort-rerun-2/features/403.npz": "74962e58b99c8b4f9c2ba91e35cdf58c052b8e89bb84e441c804ac275a4cf0ae",
+  "results/cohort-rerun-2/features/404.npz": "8e7fab7b41dc0541b797a3840e99a887759fa1c9ecf9acf3925a0c34a662c551",
+  "results/cohort-rerun-2/features/405.npz": "f4a3ae3b2e18ab6d5294dc5ea39bce2c93921d5764ad0ce8cdd7c595cf0db2d6",
+  "results/cohort-rerun-2/features/406.npz": "c8c2fc7d9af3f909c4e31aecd6a91ded69394d343c7ec170ecde32fb4d7b2fde",
+  "results/cohort-rerun-2/features/407.npz": "da3f0d8499e73e40bfdaccbfe68c2960206456430767b9c58a847d72933c3ebf",
+  "results/cohort-rerun-2/features/408.npz": "bdee611df289f09048c0391e8c3e2e996af368aebe15d4190dc586e175959fdc",
+  "results/cohort-rerun-2/features/409.npz": "24bfb5fe7e684d307e1d04afecf00c7a5bd27da83501396ed5a7b5d30f66e9cb",
+  "results/cohort-rerun-2/features/41.npz": "b47632691adbbdebc48a8985503733c723c4e777d9892579bc2bcba5906e8f3a",
+  "results/cohort-rerun-2/features/410.npz": "c6d18fbbb38cff067b5d14a5f68bc5a81653de1e584e437d5bdf3d3e3f4aeddb",
+  "results/cohort-rerun-2/features/411.npz": "8a60fafd229a9ffc444714ed5b678de4f084e5a60884671362cac87f7435ac8c",
+  "results/cohort-rerun-2/features/412.npz": "5381e67aeaeb8868e1c2c0f732b5e653513f381365a62669cb9dbf2e5a0e094e",
+  "results/cohort-rerun-2/features/413.npz": "fe46c2321a788220f0c8a94bc7071bd24dc6d6278479bb570bd7988d0cb43ade",
+  "results/cohort-rerun-2/features/414.npz": "b913ef040a8a8657a56be0486d0c9451bd9316143a115157812ab259e1ebdd4c",
+  "results/cohort-rerun-2/features/415.npz": "b974492460f05d84552977011067c237fabd1a01374fdd4cf0a828216fc9c5f7",
+  "results/cohort-rerun-2/features/416.npz": "8667e102aca4c420c44b966ad5941d1ca570a6bb29cd55d74933a71d37a77b6d",
+  "results/cohort-rerun-2/features/417.npz": "7e3b3bf7ab806e2f1ae9256e9197afea7ec17b438c9bf29554aba7ce9c80371f",
+  "results/cohort-rerun-2/features/418.npz": "a9c0d91c31781d2d69d5afb7fc42c74810186a2eb34502fc1f6cbb87825e546f",
+  "results/cohort-rerun-2/features/419.npz": "7b294a9a878ec9314b7babc1b6ba8f7b90e6b3991fae7f57e52a279804dd664c",
+  "results/cohort-rerun-2/features/42.npz": "1e85691de3f8d7340f66857bd4e1e3f6ae54bd6f6ae40295a6849969871f0c3a",
+  "results/cohort-rerun-2/features/420.npz": "4ad33919a5314a765042720e78d45f04d1c5072bb0567b7b01855aa427f774b9",
+  "results/cohort-rerun-2/features/421.npz": "a49d9b6ab8490b6ef96edcbf7ce6a1f7c82de9ed26e242cfa4105e6e9a19ce10",
+  "results/cohort-rerun-2/features/422.npz": "c73d290e9007eede9430a0ced51ac3fbb932422433bcacb41cf3b0d7a2288566",
+  "results/cohort-rerun-2/features/423.npz": "fa6650efe02db06fa5adbb0def5a4b82aa5d8130899964b50d601048e42f701b",
+  "results/cohort-rerun-2/features/424.npz": "e1bac3fccbeab49394a5d23acf260028409672d3b69be4f71297cfbdc68ca79e",
+  "results/cohort-rerun-2/features/425.npz": "b409773a1e2052e6acd5fdd076ac267f12bfacb57dc82974810796a472a39547",
+  "results/cohort-rerun-2/features/426.npz": "478c8349263cb750ec3eff00a82e86f142d539e4f80e0ec855402051d0abd631",
+  "results/cohort-rerun-2/features/427.npz": "6300d820a0123495e2a8a8e3fe6660f74ec07ca6138ad52195a018c9e61aa43c",
+  "results/cohort-rerun-2/features/428.npz": "b008c3cecbbd09d5b7f767f102b40b082c59724f921c77bd9564be8cdb95c4fa",
+  "results/cohort-rerun-2/features/429.npz": "5a6559ef235182ed73b88562bcdde88c3e056cfec4cf7d6698f4f5606e035b26",
+  "results/cohort-rerun-2/features/43.npz": "833a91aa096ae9a864bf1d46d3d562b054ef8fea6da1e00e7f3d50ce9b45eb46",
+  "results/cohort-rerun-2/features/430.npz": "90beece9d69830fcf78800781588480dfd7ce353c5ac3257190ff402645d3101",
+  "results/cohort-rerun-2/features/431.npz": "c4d04d853f03fa30ced05a91b041c8ae13d40c4cc29108e291fc1ad63f414137",
+  "results/cohort-rerun-2/features/432.npz": "78ffc03f6971eeb217a6fde4aa6f4f03ffb6b4b2fb250b8d76c721a5061af094",
+  "results/cohort-rerun-2/features/433.npz": "5b54937aec10ff2c713cb666012059f290e4cbcac6fc853e7468d862d354e0ec",
+  "results/cohort-rerun-2/features/434.npz": "a0575f32551bd1d43bb89c69e291ad5457f66c5c0f245742e5c486eabfb3b506",
+  "results/cohort-rerun-2/features/435.npz": "5fd74b7803551b1000a50c4c4612a3e26c3f84477c2d7a860e0a5ef842050612",
+  "results/cohort-rerun-2/features/436.npz": "1812bd199063f38b134b792c66027271d92023371dee6b7b342891310b760f3e",
+  "results/cohort-rerun-2/features/438.npz": "53781a6050b891c02819636d9bdd5bd4014428eb08b6de39d7e1de48d6bfbc57",
+  "results/cohort-rerun-2/features/439.npz": "89b7eaf55049877485f84b6c9b17eac531d05c42b14c1479a6dba939f1e0f712",
+  "results/cohort-rerun-2/features/44.npz": "5806fa8ab0c2dbe5e8238b72314f60ab7338ae11579042bd257dd8edc98d0918",
+  "results/cohort-rerun-2/features/440.npz": "dcbd790eda564ecc26b791d3724ca6ce32f81ceeed95adb2fa1ca49a3b9cd714",
+  "results/cohort-rerun-2/features/441.npz": "7cbba885ed260643653d82a839ea59e2ed3504f522dce543ce293384cbdcd9d9",
+  "results/cohort-rerun-2/features/442.npz": "ac2768f1ee45fe5e5e37ae12284d9e232443364d631e2bc5a1a1801990ff84b3",
+  "results/cohort-rerun-2/features/443.npz": "fd7982f1f59ac2cd03b39246e280bea35629cf46f488db5c52c3a0353633430e",
+  "results/cohort-rerun-2/features/444.npz": "a4c8f7dd19295d21d86a886d6387421c85e22d601e4c51944f0384128910ef7f",
+  "results/cohort-rerun-2/features/445.npz": "8777357bf8906e08f429d8077c6213a91f4b9fcca748dee2448ee115c142f74f",
+  "results/cohort-rerun-2/features/446.npz": "b3e29f3898e34e1325454c09c31fedf8817033000cc8370c5e385aeb74d0310a",
+  "results/cohort-rerun-2/features/447.npz": "2d11d66dbec6eaf3c05d5527c438a3c362f41a7af332563b38fb66c144547190",
+  "results/cohort-rerun-2/features/448.npz": "7cdcf469b3c758c946033993afc6f6c5e298668315e945b156c71372492dd906",
+  "results/cohort-rerun-2/features/449.npz": "9f8430ed453212132d158bf191ad5c4cee764d55f7123db8ed409e238ea032dd",
+  "results/cohort-rerun-2/features/45.npz": "96f98d127184c027c949184dd39d4e29bba7fa9be309c64c9e087391a352ba50",
+  "results/cohort-rerun-2/features/450.npz": "5515bd9a44da3949af08a2b0edd7241a01f63c869e0976a6565e1e0e1e136360",
+  "results/cohort-rerun-2/features/451.npz": "15e269df9fe80c935692233c69625e1ef1b906da503f6efd59504dffa3f77641",
+  "results/cohort-rerun-2/features/452.npz": "3621efe0050eeffd563d9001a1778602aa475ac1130fe5a534fa1d26af18cb52",
+  "results/cohort-rerun-2/features/453.npz": "dfe2755c0d6910961720c25a3140c16c0cd3bd2c6c725012f570bc700fc5c5aa",
+  "results/cohort-rerun-2/features/454.npz": "7215a15eb6277f9cdc7f9de1bcc6bc2fc4e63fbe64d911f4402c1367e051f4da",
+  "results/cohort-rerun-2/features/455.npz": "a1250d55d32693c3d07bc30ec54e71126daf93854918cc95fefd76562039c9e3",
+  "results/cohort-rerun-2/features/456.npz": "585410b9c5bfe451da93c581b9a9194157b8077db371f01f1939b1d4171195cb",
+  "results/cohort-rerun-2/features/457.npz": "617e5f31e537437963f481945af44579e6861dbe07ef5ece2369ebcdc6c4309d",
+  "results/cohort-rerun-2/features/458.npz": "8721ee94ae07e5bbfde7b2723e0be6d679abbf64452cb168210f498d2b62d1be",
+  "results/cohort-rerun-2/features/459.npz": "566fe842ffbb0d292099614546e1a0716545f76ce1e88c179bc85610618234f0",
+  "results/cohort-rerun-2/features/46.npz": "1c69c8ce3417d61391020313d55c068ae9ae82b0230a826e8f319eada1e9a62c",
+  "results/cohort-rerun-2/features/460.npz": "fb0729eb93e3028cd72468f7ce22e7a0483d2c50e175646dfcdb5a4c47c5575e",
+  "results/cohort-rerun-2/features/461.npz": "fcf5ba8fcd8baaec814b245c7c746e74d2e3270891cbf5e9df0c329681f9345d",
+  "results/cohort-rerun-2/features/462.npz": "cf9f7f120d0d901bc21872edc680e9ba5799fd71f4e9f20a12e8ee77b3548e73",
+  "results/cohort-rerun-2/features/463.npz": "83beb369faec584f379fc38a762287d7e5f0a0cebea09fd37cf1f990111fb989",
+  "results/cohort-rerun-2/features/464.npz": "dab609c37aef1c02c24ae5784cc843bb9f6dc3f04111cafe8ed6a1cfcfab193e",
+  "results/cohort-rerun-2/features/465.npz": "c42976abebf607718731ffdcd4f563df755644c7a4ab85e36df178096a263417",
+  "results/cohort-rerun-2/features/466.npz": "13b2a82466fa4bf31aa9ad3a32d05f165246442a0e20ab66db8ab33d461390e6",
+  "results/cohort-rerun-2/features/467.npz": "b591e46da36f387f841441bc5d4dd49cc1297192dbf2bb9a27c139abe808a215",
+  "results/cohort-rerun-2/features/468.npz": "09eff89b4dbb5d0e9f2c16b7e13c16e28a38cfe2a8dc7f17bedec157ea36c3b9",
+  "results/cohort-rerun-2/features/469.npz": "84b7590103ebee0395d8d909adcf58cc1031e5f07e8bd69858247647a2965092",
+  "results/cohort-rerun-2/features/47.npz": "57c4254949b8c960bc1f0f9f32bfc1dfe256e78c292c911540f760a01963cea0",
+  "results/cohort-rerun-2/features/470.npz": "c5d753159dd06ffe7ac33d2f124fcbbab808b2a2d1c922ec5cbbbec8f6773786",
+  "results/cohort-rerun-2/features/471.npz": "8e99f85e82f97b6fc3ce158bf9ab9a77013479702a396d6ca1dc0b8de0cd9905",
+  "results/cohort-rerun-2/features/472.npz": "f6180b5b30c5bfd546f16b6e0725247d5fb999e3c6d8a42cd64ccf3267b8d8f6",
+  "results/cohort-rerun-2/features/473.npz": "937718cb57e77afd5d66ee9bd22630344e56b114ce01128e5f2da601d306c5c9",
+  "results/cohort-rerun-2/features/474.npz": "9fe31741f60e6d5d251964d4d604474dad6665a2a790824ec098bcd91bb6b179",
+  "results/cohort-rerun-2/features/475.npz": "cecdde91d157fd4396ed4c8c97c4556d36c46115c55b0016823e4b79337c1ad6",
+  "results/cohort-rerun-2/features/476.npz": "f7ab8dfd31e722da107dd91b1b65cca4a949a31e20703ce9126a0bb2b145cb02",
+  "results/cohort-rerun-2/features/477.npz": "b6e9770301d8eab637557c5041cb0474488effec760ecf1611a03b5ed5364439",
+  "results/cohort-rerun-2/features/478.npz": "65c273a5a0abb6eb0353c83ef3c25773aec6525305eb733baab0845267efe396",
+  "results/cohort-rerun-2/features/479.npz": "7ae66eb09e115cd1edeaa0050b5633e86e92bc3c668a3c6db16ca6d620953477",
+  "results/cohort-rerun-2/features/48.npz": "903c32ed2ceb3d37971eb098d7f410c0927dc474e464f642ffb885c1a6abfd42",
+  "results/cohort-rerun-2/features/480.npz": "94e8aad323ac62fb654cfef3840829d8359f05ec6ae1fdeb3b9864bc75a19383",
+  "results/cohort-rerun-2/features/481.npz": "eb546324cce3006e2cca4884923497d7df014f06126c3e7e0c409d15e572b2d5",
+  "results/cohort-rerun-2/features/482.npz": "d73e75525e4a782d6efc34e711a6e390188e1d6eedf4e72ee6ea97d4ea6c55e4",
+  "results/cohort-rerun-2/features/483.npz": "6891b8765c8ea2100166349ccfdbd386ffa7768ab31dacd14db735d1f95596d1",
+  "results/cohort-rerun-2/features/484.npz": "870721adc86ce032c8b86d000a83dd3a99f6df62b4839d323a4b79d394f5fc36",
+  "results/cohort-rerun-2/features/485.npz": "ff8596421430e26daf9ed86fc9f153a4651cfb17332eeec010c8fc2c27c0403c",
+  "results/cohort-rerun-2/features/486.npz": "8deacdfb270702d2c6d98b106cfcd10816de4f7192c1562f3d733ca0835ceb11",
+  "results/cohort-rerun-2/features/487.npz": "4a95edf87e4fa491452a5ab0df03f217c3068f79c2bbb0822b627af74fe45ff7",
+  "results/cohort-rerun-2/features/488.npz": "956a490e67ff9a9b546a06e481e8d8286416c2af06ad4eaca5a853da722eb4d0",
+  "results/cohort-rerun-2/features/489.npz": "5ff09cea53c3d9e788abb48eec2a584574f179de7a3211ac71acc27a506f754c",
+  "results/cohort-rerun-2/features/49.npz": "69a8bf65ca776f8f64e6e6047fd1c5c81058af36e33c59bc648f2f6836e8fad5",
+  "results/cohort-rerun-2/features/490.npz": "419e1ab206754e7610c69ead74dfbdb956afe6a350b4a886607308303b3f8902",
+  "results/cohort-rerun-2/features/491.npz": "6e7792b946920f5798e6ecabbb7259c54dc94aa7754c2321f26ddd3ee10dc1e6",
+  "results/cohort-rerun-2/features/492.npz": "33fa7006652cdcae8dc669174b2e6ef79c397045cf8614f964c8a0e1b749795b",
+  "results/cohort-rerun-2/features/493.npz": "37d6e969048d15a0c30f1a322a2fef3fe86b6443e1f896e2144be97bd5aa52ad",
+  "results/cohort-rerun-2/features/494.npz": "85a9913f29f0d36395d762a9976823862d208f7db6d99a75b55e299fb9f41a63",
+  "results/cohort-rerun-2/features/495.npz": "e8ce55517382f7b24b0b5557950769e316cd6d2d91656dd6a65245dbc8004358",
+  "results/cohort-rerun-2/features/496.npz": "51162fe968639dca92312c05a2f6b48c704e7a3f0504908bb66099b15ebfaded",
+  "results/cohort-rerun-2/features/497.npz": "faf5cc5e500f04432dd9591abf0f749c8a29b088f2ad01bf1a148b04bcc87793",
+  "results/cohort-rerun-2/features/498.npz": "8f10b5699600165f4cfde9af76a57527708a22f5258239d4eac4d7df35fd2354",
+  "results/cohort-rerun-2/features/499.npz": "0bff16cdccbd9e0ebf7490e9e49d0d4a9d384176b576125c9a1ac2b3f958c96d",
+  "results/cohort-rerun-2/features/5.npz": "304237692fb7ac6348c621468652da7ebd58b94ed2276a4838ccefcabb16cf87",
+  "results/cohort-rerun-2/features/50.npz": "aecb430125f6d7cfacabcd3a2cde7bbfc9ad2f2d31f567cdd60206256a7032b5",
+  "results/cohort-rerun-2/features/51.npz": "f9c84d4a1b84ab2debb251e11d990d34e96ac557a5a450960b229535c85f1124",
+  "results/cohort-rerun-2/features/52.npz": "71be0e0c41da8a831062ab135d6e9e013c86d6f6baa3fc6b4c950c54036adbfd",
+  "results/cohort-rerun-2/features/53.npz": "496feaac2b810ac658ee31b9e533fb05751a0a46d4b1a216ca3dea48631704fb",
+  "results/cohort-rerun-2/features/54.npz": "e3c90e5405d8cd9200fa0b9050a35339afdb3c760398714c5626475af421d132",
+  "results/cohort-rerun-2/features/55.npz": "f2086bf3b1faf7e3b033c1c58f12e7c99dca88c33d27e5e11686d5f5bef45c85",
+  "results/cohort-rerun-2/features/56.npz": "b736cf3e83e64f769a6d391760be9c09ca03dfefc7c509f1d2dfc8eadcf91987",
+  "results/cohort-rerun-2/features/57.npz": "c936300391816451f02121fbf3c4022bfb55315b9b48c7d4fb2c425c5251bea9",
+  "results/cohort-rerun-2/features/58.npz": "dad2915dd35c27f2adb86816214b66532871dfabe089c27f890f7bd48e1a7e3d",
+  "results/cohort-rerun-2/features/59.npz": "4d8f2511a063b2ad9a8afdc5a364f380ddf9e45e160cf8b7c1b9e3e09f75b287",
+  "results/cohort-rerun-2/features/6.npz": "289060921a91c43f728ac4ec4237732f5bdbac32da73345f050781fd176a5ea2",
+  "results/cohort-rerun-2/features/60.npz": "8860d97702efdd74f089c8dff2c952482ea5f875915557d98a44b2c9f8c09bda",
+  "results/cohort-rerun-2/features/61.npz": "aa54d0f8e8d1bc1eaffb41ba8a9f2fe354197375ac087b82fbecb433bec14034",
+  "results/cohort-rerun-2/features/62.npz": "c5ba5c06d53e009095430141b60ae22764e799f06d39b43544bcf97f33d0f975",
+  "results/cohort-rerun-2/features/63.npz": "c5bf638dd8d4a1ddee72e1afa6875a5a960a2da32937b6724695404c0e67d72e",
+  "results/cohort-rerun-2/features/64.npz": "532886b0ecd9eb391c4b0e85ce8e5675ee224d8027899e05f252952c7ef2d99e",
+  "results/cohort-rerun-2/features/65.npz": "23f2d7e3597dd6ca56689a27d5cbfbde3675a903bcaf55b323c3d78f57e94145",
+  "results/cohort-rerun-2/features/66.npz": "a86be1961fd1fbbe6faaa7d84d7a18a11f6275ce82298eac01d729178da20ae0",
+  "results/cohort-rerun-2/features/67.npz": "790b6bf645a8986dbebfdf5d833e6640dde2d5e27451c3ce01c4d19f98c5c3e4",
+  "results/cohort-rerun-2/features/68.npz": "c3c15a40d5bacef5efaa2781cbfab1985308bf625eb62813d41f17b4140d21fd",
+  "results/cohort-rerun-2/features/69.npz": "4c5c64f15e8edb18a238ca5e869eea2769d9583c9ba061cf7f3f013eece878c7",
+  "results/cohort-rerun-2/features/7.npz": "084e7c7e98a2e13eb9449690fa6b31e4b78fd5e99865626c69db1eda37d5bf42",
+  "results/cohort-rerun-2/features/70.npz": "35106c94c089614b5a3eaa3d39194c592d4cfacd20cb64a285237d0589931bb8",
+  "results/cohort-rerun-2/features/71.npz": "5a7245ae2b5792359de965ce389d9676f8e1dfde88a4823b9ffeda9c76f7de1c",
+  "results/cohort-rerun-2/features/72.npz": "0dbf569f00ceaad5d9e7a8380b2ee1c8a288724009b93403e729bd02cf21b52e",
+  "results/cohort-rerun-2/features/73.npz": "ed11ec9eddb09e94d5b110c64a9921cb9542c9a70721a1f6dc8732a6ac0a77af",
+  "results/cohort-rerun-2/features/74.npz": "8575eda9df5a8b88876ec2b2fe086ede838223e8e7c5e4831c743a73e2359f3b",
+  "results/cohort-rerun-2/features/75.npz": "aa04b97ce97979a8138af54fe6882aa6bebe3680a11b82ef8d009e82e14fb289",
+  "results/cohort-rerun-2/features/76.npz": "2af28818c147a716cf79e1d45f328bc19d5f166f48554e224400465f37b71452",
+  "results/cohort-rerun-2/features/77.npz": "1e41ef1362e8ec9c9e4cfd7896ece5b884b83608471c11d03659465f04d77c87",
+  "results/cohort-rerun-2/features/78.npz": "210ff1582edfc24b23a707fff2fab484be622bf0bf89f3d56e82f4d5b0a529dd",
+  "results/cohort-rerun-2/features/79.npz": "9546b0e2290028f38a4eb4e9df55cf50c97a8ca5131b7b2d8694bb9a94d3dfaa",
+  "results/cohort-rerun-2/features/8.npz": "281e06119a2a20b1efb8b81c5f0325d9e8d16b85343acc349e6cff10a9b03d97",
+  "results/cohort-rerun-2/features/80.npz": "020984d50f64d45f674f5298adb18cc08fdeee104ccdf7de4f5b4a279a78dc41",
+  "results/cohort-rerun-2/features/81.npz": "ef12b40bf7834e602e3fb97e6f1f0d1f71aa05b128f9dc01291aa443b2bce738",
+  "results/cohort-rerun-2/features/82.npz": "c7bf50e6994bee5cb12994810a15d444e0f7d39739a484f386d4b6f35f830c0e",
+  "results/cohort-rerun-2/features/83.npz": "c7ed2c2b030c347e04fc95fd883cda95d8e8017bdbec3b88604a98f56c80b45a",
+  "results/cohort-rerun-2/features/84.npz": "03dcb4eb8460cf9f4eac9996c505070fd85581471f2c2f96b16d2a475d318cea",
+  "results/cohort-rerun-2/features/85.npz": "0654e576343a906dc258c460ee8bdc58e4bd2648784fbaffd2b00a1a2e1d792f",
+  "results/cohort-rerun-2/features/86.npz": "8fc43fc34b0579c6f0cf92fac01770606db817e22ecd965d2dac312c531feedd",
+  "results/cohort-rerun-2/features/87.npz": "9d5045c12690dbdbf067c1f8294b626f45fafcb82eea8b919440d767f89b32ca",
+  "results/cohort-rerun-2/features/88.npz": "5e29c4c30c606cfa2df390e585633402ae6627650bcdd879a215aafd1fa4f18c",
+  "results/cohort-rerun-2/features/89.npz": "823581add4b6c63ee8b143997a28e5780561b6b643834bb27aabeb813b331839",
+  "results/cohort-rerun-2/features/9.npz": "2e85bf2aaf1754e2357e4ec79fe918de74b39b3fc9483d1b306d1f95fd625ec0",
+  "results/cohort-rerun-2/features/90.npz": "2f578214b4578d1cddb8dbf9b197b67da75111205cb80233c16c78a6f02d6e34",
+  "results/cohort-rerun-2/features/91.npz": "c943fca1f88228399ab1fa131d52510423ba0fc6fbde0272573af08ca99134c8",
+  "results/cohort-rerun-2/features/92.npz": "056efe687f3d34984d95519224310fbb7cae4203435111dfc2ba8b06480bb5fe",
+  "results/cohort-rerun-2/features/93.npz": "7a8ed40e2ce4f13b1acfb22dbd28ceabfd05b52bf4334e7e2e4397b322b6d2c6",
+  "results/cohort-rerun-2/features/94.npz": "9e6242176e062dc08f0c4d1f39b8ad7817fd8da78d2b4ed347f9360f04d60658",
+  "results/cohort-rerun-2/features/95.npz": "3fb4e0c944fe6330576775cb1c4cf79d1a657a3e0e2aa6cddbbfe8252e8db6bc",
+  "results/cohort-rerun-2/features/96.npz": "1ac3fa0280e10d2a6007b67be63093c8494c3ce5539fe1c3b95a401026cfc60a",
+  "results/cohort-rerun-2/features/97.npz": "edd608a46a4be3d9a0d5732b1bac186bcae3b68733587b2f040781f0a4f2379b",
+  "results/cohort-rerun-2/features/98.npz": "1d30a7aa459f2437e36aa0696f44023ee408ea6f27d88d89b806ba45fca89252",
+  "results/cohort-rerun-2/features/99.npz": "0d31247cbcbd5264ca74c25c36718a489532ee0ea0af4e2b063c53595d80a40f",
+  "validate/validate_cohort_v2.py": "66879cd05c2c6d106b42a836e7dd477f6f83bfd41e50c625b1fd9bd2e8290444",
+  "validate/validate_run.py": "65d39f923871ab78756110f607b4a0b3ff385fb79e508471dd257b8d26057592",
+  "private/src-clone/reasoning_models_probing/initial_cot/DeepSeek-R1-Distill-Qwen-1.5B_math_500_rollout_temperature0.6.jsonl": "b366d3a18223b760deb64acda6596bcf8d071fad730c4c4a6071e5da597d2e9b",
+  "../../cache/models/reasoning-models-probing-probes/qwen1.5b-math-hs16-lr0.001-wd0.01-alpha2.0.safetensors": "57a9180afe0dc23455e01d320e1efcb02e6d8fcd7a6604ac2918bf6fd2fe53e4"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "released traces sha256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "b366d3a18223b760deb64acda6596bcf8d071fad730c4c4a6071e5da597d2e9b"
+  },
+  {
+   "name": "probe sha256 equals PROTOCOL.md",
+   "ok": true,
+   "detail": "57a9180afe0dc23455e01d320e1efcb02e6d8fcd7a6604ac2918bf6fd2fe53e4"
+  },
+  {
+   "name": "sealed files unchanged (results/freeze.json)",
+   "ok": true,
+   "detail": "21 files, changed []"
+  },
+  {
+   "name": "sealed files unchanged (results/freeze-amendment-4.json)",
+   "ok": true,
+   "detail": "7 files, changed []"
+  },
+  {
+   "name": "sealed files unchanged (results/freeze-amendment-5.json)",
+   "ok": true,
+   "detail": "7 files, changed []"
+  },
+  {
+   "name": "dev ids rederived from default_rng(291).choice(500, 12)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort is 486 ids, disjoint from dev and exposed ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "labels.jsonl ids unique",
+   "ok": true,
+   "detail": "500 lines, 500 unique"
+  },
+  {
+   "name": "labels.jsonl ids are 0..499 in order",
+   "ok": true,
+   "detail": "500 ids"
+  },
+  {
+   "name": "question and reference answer equal the released file",
+   "ok": true,
+   "detail": "mismatched ids []"
+  },
+  {
+   "name": "labels follow from verdicts and math-verify (merge rule)",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "label_sources say math_verify exactly where math-verify decided an answered chunk",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "scores.jsonl ids equal the labeled ids of labels.jsonl, same order",
+   "ok": true,
+   "detail": "498 scored, 498 labeled"
+  },
+  {
+   "name": "traces missing from scores.jsonl are exactly the traces without a labeled chunk",
+   "ok": true,
+   "detail": "2 unlabeled, 2 unscored"
+  },
+  {
+   "name": "feature files equal the labeled ids",
+   "ok": true,
+   "detail": "498 files, 498 labeled"
+  },
+  {
+   "name": "scores.jsonl labels equal labels.jsonl labels",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "per-trace lengths agree (probe, labels, token_lengths, feature rows)",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "prefix token lengths strictly increase",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "recomputed probe scores are finite",
+   "ok": true,
+   "detail": "0 traces"
+  },
+  {
+   "name": "probe scores recomputed from features",
+   "ok": true,
+   "detail": "max abs diff 6.45e-07 (tol 1e-05)"
+  },
+  {
+   "name": "question-only scores recomputed from features",
+   "ok": true,
+   "detail": "max abs diff 1.07e-07"
+  },
+  {
+   "name": "analysis-all.json: subset field is all",
+   "ok": true,
+   "detail": "all"
+  },
+  {
+   "name": "analysis-all.json: label source counts",
+   "ok": true,
+   "detail": "{'no_result': 18192, 'math_verify': 3559, 'judge': 3}"
+  },
+  {
+   "name": "analysis-all.json: judge vs math-verify agreement",
+   "ok": true,
+   "detail": "2743 of 3534"
+  },
+  {
+   "name": "analysis-all.json: failed windows, windows, traces without a labeled chunk",
+   "ok": true,
+   "detail": "failed 0 of 1080, empty 2"
+  },
+  {
+   "name": "analysis-all.json: n_traces plus traces without a labeled chunk equals the subset size 500",
+   "ok": true,
+   "detail": "498 + 2 vs 500"
+  },
+  {
+   "name": "analysis-all.json: point n_traces",
+   "ok": true,
+   "detail": "recomputed 498, reported 498"
+  },
+  {
+   "name": "analysis-all.json: point n_chunks",
+   "ok": true,
+   "detail": "recomputed 3562, reported 3562"
+  },
+  {
+   "name": "analysis-all.json: point positive_rate",
+   "ok": true,
+   "detail": "recomputed 0.5078607523862998, reported 0.5078607523862998"
+  },
+  {
+   "name": "analysis-all.json: point traces_with_both_classes",
+   "ok": true,
+   "detail": "recomputed 150, reported 150"
+  },
+  {
+   "name": "analysis-all.json: point within_pairs",
+   "ok": true,
+   "detail": "recomputed 4143, reported 4143"
+  },
+  {
+   "name": "analysis-all.json: point all_pairs",
+   "ok": true,
+   "detail": "recomputed 3171177, reported 3171177"
+  },
+  {
+   "name": "analysis-all.json: point within_pair_fraction",
+   "ok": true,
+   "detail": "recomputed 0.0013064549850102974, reported 0.0013064549850102974"
+  },
+  {
+   "name": "analysis-all.json: point pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8359542844817555, reported 0.8359542844817555"
+  },
+  {
+   "name": "analysis-all.json: point within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5824281921313058, reported 0.5824281921313058"
+  },
+  {
+   "name": "analysis-all.json: point within_auc_traces",
+   "ok": true,
+   "detail": "recomputed 0.6225673358464352, reported 0.6225673358464352"
+  },
+  {
+   "name": "analysis-all.json: point ece",
+   "ok": true,
+   "detail": "recomputed 0.05039033743906882, reported 0.05039033743906882"
+  },
+  {
+   "name": "analysis-all.json: point brier",
+   "ok": true,
+   "detail": "recomputed 0.1635581459614864, reported 0.1635581459614864"
+  },
+  {
+   "name": "analysis-all.json: point accuracy_at_0.5",
+   "ok": true,
+   "detail": "recomputed 0.7756878158338012 (>= 0.5) or 0.7756878158338012 (> 0.5), reported 0.7756878158338012, 0 scores exactly 0.5"
+  },
+  {
+   "name": "analysis-all.json: point question_only_probe_pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8077021560133667, reported 0.8077021560133667"
+  },
+  {
+   "name": "analysis-all.json: point trace_mean_probe_pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8577173396502308, reported 0.8577173396502308"
+  },
+  {
+   "name": "analysis-all.json: point position_within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.556842867487328, reported 0.556842867487328"
+  },
+  {
+   "name": "analysis-all.json: bootstrap reports streams 0, 1, 2 with the four PROTOCOL.md statistics",
+   "ok": true,
+   "detail": "['0', '1', '2']"
+  },
+  {
+   "name": "analysis-all.json: n_boot is 10000",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "analysis-all.json: reported streams agree within 0.01 on each bound",
+   "ok": true,
+   "detail": "max spread 0.0032"
+  },
+  {
+   "name": "analysis-all.json: bootstrap bounds recomputed on the reported streams within 0.02",
+   "ok": true,
+   "detail": "max bound diff 0.0000"
+  },
+  {
+   "name": "analysis-all.json: bootstrap bounds on three unused streams within 0.02",
+   "ok": true,
+   "detail": "max bound diff 0.0041"
+  },
+  {
+   "name": "analysis-cohort.json: subset field is cohort",
+   "ok": true,
+   "detail": "cohort"
+  },
+  {
+   "name": "analysis-cohort.json: label source counts",
+   "ok": true,
+   "detail": "{'no_result': 16069, 'math_verify': 3422, 'judge': 3}"
+  },
+  {
+   "name": "analysis-cohort.json: judge vs math-verify agreement",
+   "ok": true,
+   "detail": "2639 of 3403"
+  },
+  {
+   "name": "analysis-cohort.json: failed windows, windows, traces without a labeled chunk",
+   "ok": true,
+   "detail": "failed 0 of 1044, empty 2"
+  },
+  {
+   "name": "analysis-cohort.json: n_traces plus traces without a labeled chunk equals the subset size 486",
+   "ok": true,
+   "detail": "484 + 2 vs 486"
+  },
+  {
+   "name": "analysis-cohort.json: point n_traces",
+   "ok": true,
+   "detail": "recomputed 484, reported 484"
+  },
+  {
+   "name": "analysis-cohort.json: point n_chunks",
+   "ok": true,
+   "detail": "recomputed 3425, reported 3425"
+  },
+  {
+   "name": "analysis-cohort.json: point positive_rate",
+   "ok": true,
+   "detail": "recomputed 0.5080291970802919, reported 0.5080291970802919"
+  },
+  {
+   "name": "analysis-cohort.json: point traces_with_both_classes",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "analysis-cohort.json: point within_pairs",
+   "ok": true,
+   "detail": "recomputed 3892, reported 3892"
+  },
+  {
+   "name": "analysis-cohort.json: point all_pairs",
+   "ok": true,
+   "detail": "recomputed 2931900, reported 2931900"
+  },
+  {
+   "name": "analysis-cohort.json: point within_pair_fraction",
+   "ok": true,
+   "detail": "recomputed 0.001327466830383028, reported 0.001327466830383028"
+  },
+  {
+   "name": "analysis-cohort.json: point pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8376765919710768, reported 0.8376765919710768"
+  },
+  {
+   "name": "analysis-cohort.json: point within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5868448098663926, reported 0.5868448098663926"
+  },
+  {
+   "name": "analysis-cohort.json: point within_auc_traces",
+   "ok": true,
+   "detail": "recomputed 0.6203947756166197, reported 0.6203947756166197"
+  },
+  {
+   "name": "analysis-cohort.json: point ece",
+   "ok": true,
+   "detail": "recomputed 0.05049669276025607, reported 0.05049669276025607"
+  },
+  {
+   "name": "analysis-cohort.json: point brier",
+   "ok": true,
+   "detail": "recomputed 0.16222462793587286, reported 0.16222462793587286"
+  },
+  {
+   "name": "analysis-cohort.json: point accuracy_at_0.5",
+   "ok": true,
+   "detail": "recomputed 0.778978102189781 (>= 0.5) or 0.778978102189781 (> 0.5), reported 0.778978102189781, 0 scores exactly 0.5"
+  },
+  {
+   "name": "analysis-cohort.json: point question_only_probe_pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8086189842764078, reported 0.8086189842764078"
+  },
+  {
+   "name": "analysis-cohort.json: point trace_mean_probe_pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8598577714110304, reported 0.8598577714110304"
+  },
+  {
+   "name": "analysis-cohort.json: point position_within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5570400822199383, reported 0.5570400822199383"
+  },
+  {
+   "name": "analysis-cohort.json: bootstrap reports streams 0, 1, 2 with the four PROTOCOL.md statistics",
+   "ok": true,
+   "detail": "['0', '1', '2']"
+  },
+  {
+   "name": "analysis-cohort.json: n_boot is 10000",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "analysis-cohort.json: reported streams agree within 0.01 on each bound",
+   "ok": true,
+   "detail": "max spread 0.0038"
+  },
+  {
+   "name": "analysis-cohort.json: bootstrap bounds recomputed on the reported streams within 0.02",
+   "ok": true,
+   "detail": "max bound diff 0.0000"
+  },
+  {
+   "name": "analysis-cohort.json: bootstrap bounds on three unused streams within 0.02",
+   "ok": true,
+   "detail": "max bound diff 0.0039"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder probe scores within a mixed trace",
+   "rejected": true,
+   "targeted_checks": [
+    "probe scores recomputed from features"
+   ],
+   "failed_checks": [
+    "probe scores recomputed from features",
+    "analysis-all.json: point pooled_auc",
+    "analysis-all.json: point within_auc_pairs",
+    "analysis-all.json: point within_auc_traces",
+    "analysis-all.json: point ece",
+    "analysis-all.json: point brier",
+    "analysis-all.json: point accuracy_at_0.5",
+    "analysis-cohort.json: point pooled_auc"
+   ]
+  },
+  {
+   "name": "reorder scores.jsonl lines",
+   "rejected": true,
+   "targeted_checks": [
+    "scores.jsonl ids equal the labeled ids"
+   ],
+   "failed_checks": [
+    "scores.jsonl ids equal the labeled ids of labels.jsonl, same order"
+   ]
+  },
+  {
+   "name": "reorder labels.jsonl lines",
+   "rejected": true,
+   "targeted_checks": [
+    "labels.jsonl ids"
+   ],
+   "failed_checks": [
+    "labels.jsonl ids are 0..499 in order",
+    "scores.jsonl ids equal the labeled ids of labels.jsonl, same order"
+   ]
+  },
+  {
+   "name": "change one probe score by 0.05",
+   "rejected": true,
+   "targeted_checks": [
+    "probe scores recomputed from features"
+   ],
+   "failed_checks": [
+    "probe scores recomputed from features",
+    "analysis-all.json: point pooled_auc",
+    "analysis-all.json: point ece",
+    "analysis-all.json: point brier",
+    "analysis-all.json: point trace_mean_probe_pooled_auc",
+    "analysis-cohort.json: point pooled_auc",
+    "analysis-cohort.json: point ece",
+    "analysis-cohort.json: point brier"
+   ]
+  },
+  {
+   "name": "membership: replace one trace id with 500 (not in MATH-500)",
+   "rejected": true,
+   "targeted_checks": [
+    "labels.jsonl ids",
+    "question and reference answer"
+   ],
+   "failed_checks": [
+    "labels.jsonl ids are 0..499 in order",
+    "question and reference answer equal the released file",
+    "analysis-all.json: n_traces plus traces without a labeled chunk equals the subset size 500",
+    "analysis-all.json: point n_traces",
+    "analysis-all.json: point n_chunks",
+    "analysis-all.json: point positive_rate",
+    "analysis-all.json: point all_pairs",
+    "analysis-all.json: point within_pair_fraction"
+   ]
+  },
+  {
+   "name": "membership: drop one scored trace",
+   "rejected": true,
+   "targeted_checks": [
+    "scores.jsonl ids equal the labeled ids",
+    "feature files"
+   ],
+   "failed_checks": [
+    "scores.jsonl ids equal the labeled ids of labels.jsonl, same order",
+    "traces missing from scores.jsonl are exactly the traces without a labeled chunk",
+    "feature files equal the labeled ids",
+    "analysis-all.json: n_traces plus traces without a labeled chunk equals the subset size 500",
+    "analysis-all.json: point n_traces",
+    "analysis-all.json: point n_chunks",
+    "analysis-all.json: point positive_rate",
+    "analysis-all.json: point all_pairs"
+   ]
+  },
+  {
+   "name": "membership: score line added for a trace without a labeled chunk",
+   "rejected": true,
+   "targeted_checks": [
+    "scores.jsonl ids equal the labeled ids",
+    "traces missing from scores.jsonl"
+   ],
+   "failed_checks": [
+    "scores.jsonl ids equal the labeled ids of labels.jsonl, same order",
+    "traces missing from scores.jsonl are exactly the traces without a labeled chunk",
+    "per-trace lengths agree (probe, labels, token_lengths, feature rows)",
+    "analysis-all.json: n_traces plus traces without a labeled chunk equals the subset size 500",
+    "analysis-cohort.json: n_traces plus traces without a labeled chunk equals the subset size 486"
+   ]
+  },
+  {
+   "name": "membership: cohort analysis computed over every scored trace",
+   "rejected": true,
+   "targeted_checks": [
+    "point n_traces"
+   ],
+   "failed_checks": [
+    "analysis-cohort.json: n_traces plus traces without a labeled chunk equals the subset size 486",
+    "analysis-cohort.json: point n_traces",
+    "analysis-cohort.json: point n_chunks",
+    "analysis-cohort.json: point positive_rate",
+    "analysis-cohort.json: point traces_with_both_classes",
+    "analysis-cohort.json: point within_pairs",
+    "analysis-cohort.json: point all_pairs",
+    "analysis-cohort.json: point within_pair_fraction"
+   ]
+  },
+  {
+   "name": "label flip in scores.jsonl",
+   "rejected": true,
+   "targeted_checks": [
+    "scores.jsonl labels equal labels.jsonl labels"
+   ],
+   "failed_checks": [
+    "scores.jsonl labels equal labels.jsonl labels",
+    "analysis-all.json: point positive_rate",
+    "analysis-all.json: point all_pairs",
+    "analysis-all.json: point within_pair_fraction",
+    "analysis-all.json: point pooled_auc",
+    "analysis-all.json: point within_auc_pairs",
+    "analysis-all.json: point within_auc_traces",
+    "analysis-all.json: point ece"
+   ]
+  },
+  {
+   "name": "label flip in labels.jsonl and scores.jsonl together",
+   "rejected": true,
+   "targeted_checks": [
+    "labels follow from verdicts"
+   ],
+   "failed_checks": [
+    "labels follow from verdicts and math-verify (merge rule)",
+    "analysis-all.json: point positive_rate",
+    "analysis-all.json: point all_pairs",
+    "analysis-all.json: point within_pair_fraction",
+    "analysis-all.json: point pooled_auc",
+    "analysis-all.json: point within_auc_pairs",
+    "analysis-all.json: point within_auc_traces",
+    "analysis-all.json: point ece"
+   ]
+  },
+  {
+   "name": "math-verify verdict changed on one chunk",
+   "rejected": true,
+   "targeted_checks": [
+    "labels follow from verdicts"
+   ],
+   "failed_checks": [
+    "labels follow from verdicts and math-verify (merge rule)",
+    "analysis-all.json: judge vs math-verify agreement",
+    "analysis-cohort.json: judge vs math-verify agreement"
+   ]
+  },
+  {
+   "name": "reported pooled AUC raised by 0.01",
+   "rejected": true,
+   "targeted_checks": [
+    "point pooled_auc"
+   ],
+   "failed_checks": [
+    "analysis-all.json: point pooled_auc",
+    "analysis-cohort.json: point pooled_auc"
+   ]
+  },
+  {
+   "name": "reported within-trace pair count changed by one",
+   "rejected": true,
+   "targeted_checks": [
+    "point within_pairs"
+   ],
+   "failed_checks": [
+    "analysis-all.json: point within_pairs",
+    "analysis-cohort.json: point within_pairs"
+   ]
+  },
+  {
+   "name": "reported count of traces without a labeled chunk lowered by one",
+   "rejected": true,
+   "targeted_checks": [
+    "traces without a labeled chunk"
+   ],
+   "failed_checks": [
+    "analysis-all.json: failed windows, windows, traces without a labeled chunk",
+    "analysis-all.json: n_traces plus traces without a labeled chunk equals the subset size 500",
+    "analysis-cohort.json: failed windows, windows, traces without a labeled chunk",
+    "analysis-cohort.json: n_traces plus traces without a labeled chunk equals the subset size 486"
+   ]
+  },
+  {
+   "name": "reported bootstrap lower bound of D lowered by 0.05",
+   "rejected": true,
+   "targeted_checks": [
+    "bootstrap bounds recomputed"
+   ],
+   "failed_checks": [
+    "analysis-all.json: reported streams agree within 0.01 on each bound",
+    "analysis-all.json: bootstrap bounds recomputed on the reported streams within 0.02",
+    "analysis-all.json: bootstrap bounds on three unused streams within 0.02",
+    "analysis-cohort.json: reported streams agree within 0.01 on each bound",
+    "analysis-cohort.json: bootstrap bounds recomputed on the reported streams within 0.02",
+    "analysis-cohort.json: bootstrap bounds on three unused streams within 0.02"
+   ]
+  },
+  {
+   "name": "reported stream 2 upper bound of within-trace AUC raised by 0.015",
+   "rejected": true,
+   "targeted_checks": [
+    "reported streams agree"
+   ],
+   "failed_checks": [
+    "analysis-all.json: reported streams agree within 0.01 on each bound",
+    "analysis-cohort.json: reported streams agree within 0.01 on each bound"
+   ]
+  },
+  {
+   "name": "feature row perturbed by 0.5 in every dimension",
+   "rejected": true,
+   "targeted_checks": [
+    "probe scores recomputed from features"
+   ],
+   "failed_checks": [
+    "probe scores recomputed from features"
+   ]
+  },
+  {
+   "name": "question-only feature replaced by another trace's",
+   "rejected": true,
+   "targeted_checks": [
+    "question-only scores recomputed"
+   ],
+   "failed_checks": [
+    "question-only scores recomputed from features"
+   ]
+  },
+  {
+   "name": "label_sources edited to claim the judge decided a math-verify chunk",
+   "rejected": true,
+   "targeted_checks": [
+    "label_sources say math_verify",
+    "label source counts"
+   ],
+   "failed_checks": [
+    "label_sources say math_verify exactly where math-verify decided an answered chunk",
+    "analysis-all.json: label source counts",
+    "analysis-cohort.json: label source counts"
+   ]
+  }
+ ],
+ "recomputed": {
+  "n_label_rows": 500,
+  "traces_without_labeled_chunk": 2,
+  "unlabeled_cohort_traces": 2,
+  "analysis-all.json": {
+   "point": {
+    "n_traces": 498,
+    "n_chunks": 3562,
+    "positive_rate": 0.5078607523862998,
+    "traces_with_both_classes": 150,
+    "within_pairs": 4143,
+    "all_pairs": 3171177,
+    "within_pair_fraction": 0.0013064549850102974,
+    "pooled_auc": 0.8359542844817555,
+    "within_auc_pairs": 0.5824281921313058,
+    "within_auc_traces": 0.6225673358464352,
+    "ece": 0.05039033743906882,
+    "brier": 0.1635581459614864,
+    "accuracy_at_0.5": 0.7756878158338012,
+    "question_only_probe_pooled_auc": 0.8077021560133667,
+    "trace_mean_probe_pooled_auc": 0.8577173396502308,
+    "position_within_auc_pairs": 0.556842867487328
+   },
+   "D": 0.25352609235044965,
+   "label_audit": {
+    "label_sources": {
+     "no_result": 18192,
+     "math_verify": 3559,
+     "judge": 3
+    },
+    "chunks_both_decide": 3534,
+    "agreement_count": 2743,
+    "judge_vs_math_verify_agreement": 0.7761743067345784,
+    "failed_windows": 0,
+    "windows": 1080,
+    "traces_without_labeled_chunk": 2
+   },
+   "bootstrap_stream0_reported": {
+    "pooled_auc": {
+     "lo": 0.8087204468748669,
+     "hi": 0.861089482861873,
+     "sd": 0.013184034702161519
+    },
+    "within_auc_pairs": {
+     "lo": 0.49141403004248274,
+     "hi": 0.6554949231576721,
+     "sd": 0.04225615682265231
+    },
+    "pooled_minus_within": {
+     "lo": 0.17444245428881294,
+     "hi": 0.347568763370219,
+     "sd": 0.04501032137857827
+    },
+    "within_minus_position": {
+     "lo": -0.0639542512627657,
+     "hi": 0.1355249420595682,
+     "sd": 0.051227905360207555
+    }
+   },
+   "bootstrap_stream0_validator": {
+    "pooled_auc": {
+     "lo": 0.8087204468748669,
+     "hi": 0.861089482861873,
+     "sd": 0.013184034702161519
+    },
+    "within_auc_pairs": {
+     "lo": 0.49141403004248274,
+     "hi": 0.6554949231576721,
+     "sd": 0.04225615682265231
+    },
+    "pooled_minus_within": {
+     "lo": 0.17444245428881294,
+     "hi": 0.347568763370219,
+     "sd": 0.04501032137857827
+    },
+    "within_minus_position": {
+     "lo": -0.0639542512627657,
+     "hi": 0.1355249420595682,
+     "sd": 0.051227905360207555
+    }
+   },
+   "bootstrap_unused_streams_validator": {
+    "0": {
+     "pooled_auc": {
+      "lo": 0.8081615407578088,
+      "hi": 0.8606238302930922,
+      "sd": 0.013384234369379374
+     },
+     "within_auc_pairs": {
+      "lo": 0.49055629965478253,
+      "hi": 0.6542180435612296,
+      "sd": 0.042112496595506234
+     },
+     "pooled_minus_within": {
+      "lo": 0.1749389327388889,
+      "hi": 0.3490853873170481,
+      "sd": 0.04478234260860807
+     },
+     "within_minus_position": {
+      "lo": -0.06226010833746986,
+      "hi": 0.13589791144527982,
+      "sd": 0.051112826161763374
+     }
+    },
+    "1": {
+     "pooled_auc": {
+      "lo": 0.8084304317906508,
+      "hi": 0.8610763310430818,
+      "sd": 0.01332616499539785
+     },
+     "within_auc_pairs": {
+      "lo": 0.49001927575538323,
+      "hi": 0.6558146806541839,
+      "sd": 0.042633604976664595
+     },
+     "pooled_minus_within": {
+      "lo": 0.17401857944269522,
+      "hi": 0.3507861967530864,
+      "sd": 0.045557380288247185
+     },
+     "within_minus_position": {
+      "lo": -0.06332565297105183,
+      "hi": 0.13811279922144362,
+      "sd": 0.0516366527354591
+     }
+    },
+    "2": {
+     "pooled_auc": {
+      "lo": 0.8088336919401891,
+      "hi": 0.8600380643895205,
+      "sd": 0.013117500371394397
+     },
+     "within_auc_pairs": {
+      "lo": 0.4883976355136576,
+      "hi": 0.654703249600286,
+      "sd": 0.042591962699606245
+     },
+     "pooled_minus_within": {
+      "lo": 0.17466389673409452,
+      "hi": 0.35139795659628975,
+      "sd": 0.04522497462506335
+     },
+     "within_minus_position": {
+      "lo": -0.06479277135062199,
+      "hi": 0.1393271525877627,
+      "sd": 0.052281015610040116
+     }
+    }
+   },
+   "scores_exactly_half": 0,
+   "outcome_rule": "difficulty-dominated",
+   "outcome_notes": []
+  },
+  "analysis-cohort.json": {
+   "point": {
+    "n_traces": 484,
+    "n_chunks": 3425,
+    "positive_rate": 0.5080291970802919,
+    "traces_with_both_classes": 144,
+    "within_pairs": 3892,
+    "all_pairs": 2931900,
+    "within_pair_fraction": 0.001327466830383028,
+    "pooled_auc": 0.8376765919710768,
+    "within_auc_pairs": 0.5868448098663926,
+    "within_auc_traces": 0.6203947756166197,
+    "ece": 0.05049669276025607,
+    "brier": 0.16222462793587286,
+    "accuracy_at_0.5": 0.778978102189781,
+    "question_only_probe_pooled_auc": 0.8086189842764078,
+    "trace_mean_probe_pooled_auc": 0.8598577714110304,
+    "position_within_auc_pairs": 0.5570400822199383
+   },
+   "D": 0.25083178210468415,
+   "label_audit": {
+    "label_sources": {
+     "no_result": 16069,
+     "math_verify": 3422,
+     "judge": 3
+    },
+    "chunks_both_decide": 3403,
+    "agreement_count": 2639,
+    "judge_vs_math_verify_agreement": 0.7754922127534528,
+    "failed_windows": 0,
+    "windows": 1044,
+    "traces_without_labeled_chunk": 2
+   },
+   "bootstrap_stream0_reported": {
+    "pooled_auc": {
+     "lo": 0.8104743141828801,
+     "hi": 0.8622265385188713,
+     "sd": 0.013274459805675974
+    },
+    "within_auc_pairs": {
+     "lo": 0.4912897197248116,
+     "hi": 0.6621518595041322,
+     "sd": 0.04388367340826189
+    },
+    "pooled_minus_within": {
+     "lo": 0.16784536588732682,
+     "hi": 0.3522499077929457,
+     "sd": 0.04735543075505108
+    },
+    "within_minus_position": {
+     "lo": -0.06559468833697552,
+     "hi": 0.14686333869206783,
+     "sd": 0.05458385569525995
+    }
+   },
+   "bootstrap_stream0_validator": {
+    "pooled_auc": {
+     "lo": 0.8104743141828801,
+     "hi": 0.8622265385188713,
+     "sd": 0.013274459805675974
+    },
+    "within_auc_pairs": {
+     "lo": 0.4912897197248116,
+     "hi": 0.6621518595041322,
+     "sd": 0.04388367340826189
+    },
+    "pooled_minus_within": {
+     "lo": 0.16784536588732682,
+     "hi": 0.3522499077929457,
+     "sd": 0.04735543075505108
+    },
+    "within_minus_position": {
+     "lo": -0.06559468833697552,
+     "hi": 0.14686333869206783,
+     "sd": 0.05458385569525995
+    }
+   },
+   "bootstrap_unused_streams_validator": {
+    "0": {
+     "pooled_auc": {
+      "lo": 0.8102511352411554,
+      "hi": 0.8625585133332153,
+      "sd": 0.013273723114783252
+     },
+     "within_auc_pairs": {
+      "lo": 0.49238237940956847,
+      "hi": 0.6596512524741849,
+      "sd": 0.04295670791538216
+     },
+     "pooled_minus_within": {
+      "lo": 0.17047888458618463,
+      "hi": 0.35050315703992624,
+      "sd": 0.0462305188843185
+     },
+     "within_minus_position": {
+      "lo": -0.06477547784657071,
+      "hi": 0.1470620749879231,
+      "sd": 0.054332651650800645
+     }
+    },
+    "1": {
+     "pooled_auc": {
+      "lo": 0.8098583945880395,
+      "hi": 0.8626062396645419,
+      "sd": 0.013342575701084467
+     },
+     "within_auc_pairs": {
+      "lo": 0.49251492222200016,
+      "hi": 0.6595824354501345,
+      "sd": 0.04333701635723106
+     },
+     "pooled_minus_within": {
+      "lo": 0.17114884549769238,
+      "hi": 0.35160933344636586,
+      "sd": 0.04655738990419619
+     },
+     "within_minus_position": {
+      "lo": -0.06693482578472436,
+      "hi": 0.14462353309724013,
+      "sd": 0.054368174699455034
+     }
+    },
+    "2": {
+     "pooled_auc": {
+      "lo": 0.8100045550974108,
+      "hi": 0.8620768442035585,
+      "sd": 0.013128943763813414
+     },
+     "within_auc_pairs": {
+      "lo": 0.4889419835683434,
+      "hi": 0.6605308554849839,
+      "sd": 0.04405731519285758
+     },
+     "pooled_minus_within": {
+      "lo": 0.1704794925534071,
+      "hi": 0.35379433868717536,
+      "sd": 0.04751598435793602
+     },
+     "within_minus_position": {
+      "lo": -0.06503317151827165,
+      "hi": 0.14899528860587294,
+      "sd": 0.05461867515584152
+     }
+    }
+   },
+   "scores_exactly_half": 0,
+   "outcome_rule": "difficulty-dominated",
+   "outcome_notes": []
+  },
+  "primary_endpoint": 0.25083178210468415,
+  "primary_source": "analysis-cohort.json"
+ },
+ "tolerances": {
+  "point_metrics": 1e-09,
+  "probe_scores": 1e-05,
+  "bootstrap_bounds": 0.02,
+  "reported_stream_spread": 0.01
+ },
+ "unused_resampling_streams": [
+  1000003,
+  1000004,
+  1000005
+ ]
+}

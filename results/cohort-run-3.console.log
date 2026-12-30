@@ -1,0 +1,3 @@
+step label failed; receipt kept
+exit 1 2026-12-09T14:40:02+0530
+./results/cohort-run-3.run-record.json

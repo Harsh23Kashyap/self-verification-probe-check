@@ -1,0 +1,23 @@
+{
+ "ran": true,
+ "run": "a9-judge2-1",
+ "command": "sh scripts/launch_amendment9_10.sh a9 a9-judge2-1 (label and score by the chain; analyze run by the orchestrator after the chain sh was stopped; see a9-judge2-1.run-record.relaunch-rc2-orchestrator.json)",
+ "queued": "2026-12-12T11:04:01+0530",
+ "started": "2026-12-12T11:15:46+05:30",
+ "finished": "2026-12-12T22:20:58+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/a9-judge2-1/amendment-9.json",
+  "results/a9-judge2-1/judge-calls.jsonl",
+  "results/a9-judge2-1/labels.jsonl",
+  "results/a9-judge2-1/progress.jsonl",
+  "results/a9-judge2-1/scores.jsonl"
+ ],
+ "receipts": 3,
+ "receipt_files": [
+  "analyze.attempt-1.json.gz",
+  "label.attempt-1.json.gz",
+  "score.attempt-1.json.gz"
+ ],
+ "amendment": "AMENDMENT-9.md"
+}

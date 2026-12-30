@@ -1,0 +1,11 @@
+{
+ "label": "amendment-7",
+ "sealed_at": "2026-12-12T06:47:52+0530",
+ "files": {
+  "AMENDMENT-7.md": "b2006fcf6cc2fe672329904e7e97db0ff456df447e0a7ddb7b7ac1f1647bdd2b",
+  "scripts/amend7_analysis.py": "4100c38df28cae0353804a3808f297efa75fa5c147d7a2ca9a4151701c94f7db",
+  "scripts/rerun_pad_subset.py": "efab343b74a53d29e79c5bb96b9b27e3c2ba0a608c54900e50b4e69bfadd6985",
+  "scripts/run_amendment7.py": "0404825f8f97fe7e6dbe8e893b851e53f0c87aa85d3cd23d810ee899aaeaa558",
+  "tests/test_amendment7.py": "3cf0f261028f5534e57af1fbe57a975ef79f536b771ae2bd3adde35a95153469"
+ }
+}

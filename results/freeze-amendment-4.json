@@ -1,0 +1,13 @@
+{
+ "label": "amendment-4",
+ "sealed_at": "2026-12-09T14:55:07+0530",
+ "files": {
+  "AMENDMENT-4.md": "76866f647a6145120b08e585965995fb1904871ab12bcde907bcec93ce5c1eeb",
+  "scripts/label_amend4.py": "0dab4cdd0ba228bbf0570a8ddd36e90679e3a9f7dc433f11fab74349bc7c9fc9",
+  "scripts/launch_amendment4.sh": "8d53322769d97e79dd3f661b0de922631c30458d35fb9ae16c99ac219d7e622c",
+  "scripts/run_amendment4.py": "47e7d387b323daa7640169a88db4b3c7941dc6ec653094558c0b4c24b0bad583",
+  "scripts/write_run_record.py": "56d9af07cc56bd539369d0cb598eace20fd8739af017ef04e56b44335aab314f",
+  "tests/test_amendment4.py": "c838732e745eaf95ccced69e18ac01101fbd8f0e194c0a7b4b31e80639f3b379",
+  "validate/clean_rerun_a4.sh": "03845b9d154d407ec09bf9739efe6d6f607037c270977a889d7d6c0c5d747a96"
+ }
+}

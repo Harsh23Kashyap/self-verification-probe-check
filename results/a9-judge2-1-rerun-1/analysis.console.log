@@ -1,0 +1,15 @@
+{
+ "mixed": {
+  "judge1": 144,
+  "judge2": 217,
+  "judge1_mixed_still_mixed": 101,
+  "judge2_only": 116,
+  "judge1_only": 43
+ },
+ "merge_points": {
+  "answered_by_both": 2129,
+  "label_agreement_where_both": 0.8661343353687178,
+  "answered_by_judge1_only": 1296,
+  "answered_by_judge2_only": 2625
+ }
+}

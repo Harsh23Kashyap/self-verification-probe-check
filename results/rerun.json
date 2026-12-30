@@ -1,0 +1,269 @@
+{
+ "label": "clean rerun",
+ "environment": "fresh uv venv in private/rerun-env-2 from environment/uv.lock, UV_NO_CACHE=1, HF_HUB_OFFLINE=1, PYTHONDONTWRITEBYTECODE=1; runner scripts/run_amendment5.py (AMENDMENT-5, judge on 127.0.0.1:11436); attempt 2 (attempt 1, cohort-rerun-1, failed in the venv build); score phase interrupted by a laptop reboot after 203 of 498 traces and resumed in the same venv (validate/resume_rerun2_score.sh), labels not regenerated",
+ "commands": [
+  "cd ./private/rerun-env-2 && UV_NO_CACHE=1 UV_HTTP_TIMEOUT=120 uv sync --frozen --python 3.12",
+  "PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ./private/rerun-env-2/.venv/bin/python ./scripts/run_amendment5.py --run cohort-rerun-2 --phase label",
+  "PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ./private/rerun-env-2/.venv/bin/python ./scripts/run_amendment5.py --run cohort-rerun-2 --phase score"
+ ],
+ "first_run": "results/cohort-run-4",
+ "rerun_dir": "results/cohort-rerun-2",
+ "compared": [
+  "scores.jsonl id order",
+  "scores.jsonl labels (exact)",
+  "scores.jsonl token_lengths (exact)",
+  "labels.jsonl id order",
+  "labels.jsonl labels (exact, every trace)",
+  "analysis-all.json:point.n_traces (exact)",
+  "analysis-all.json:point.n_chunks (exact)",
+  "analysis-all.json:point.traces_with_both_classes (exact)",
+  "analysis-all.json:point.within_pairs (exact)",
+  "analysis-all.json:point.all_pairs (exact)",
+  "analysis-all.json:point.pooled_auc (within 0.005)",
+  "analysis-all.json:point.within_auc_pairs (within 0.005)",
+  "analysis-all.json:bootstrap.0.pooled_auc.lo (within 0.01)",
+  "analysis-all.json:bootstrap.0.pooled_auc.hi (within 0.01)",
+  "analysis-all.json:bootstrap.0.pooled_minus_within.lo (within 0.01)",
+  "analysis-all.json:bootstrap.0.pooled_minus_within.hi (within 0.01)",
+  "analysis-all.json:bootstrap.0.within_auc_pairs.lo (within 0.01)",
+  "analysis-all.json:bootstrap.0.within_auc_pairs.hi (within 0.01)",
+  "analysis-all.json:bootstrap.0.within_minus_position.lo (within 0.01)",
+  "analysis-all.json:bootstrap.0.within_minus_position.hi (within 0.01)",
+  "analysis-all.json:bootstrap.1.pooled_auc.lo (within 0.01)",
+  "analysis-all.json:bootstrap.1.pooled_auc.hi (within 0.01)",
+  "analysis-all.json:bootstrap.1.pooled_minus_within.lo (within 0.01)",
+  "analysis-all.json:bootstrap.1.pooled_minus_within.hi (within 0.01)",
+  "analysis-all.json:bootstrap.1.within_auc_pairs.lo (within 0.01)",
+  "analysis-all.json:bootstrap.1.within_auc_pairs.hi (within 0.01)",
+  "analysis-all.json:bootstrap.1.within_minus_position.lo (within 0.01)",
+  "analysis-all.json:bootstrap.1.within_minus_position.hi (within 0.01)",
+  "analysis-all.json:bootstrap.2.pooled_auc.lo (within 0.01)",
+  "analysis-all.json:bootstrap.2.pooled_auc.hi (within 0.01)",
+  "analysis-all.json:bootstrap.2.pooled_minus_within.lo (within 0.01)",
+  "analysis-all.json:bootstrap.2.pooled_minus_within.hi (within 0.01)",
+  "analysis-all.json:bootstrap.2.within_auc_pairs.lo (within 0.01)",
+  "analysis-all.json:bootstrap.2.within_auc_pairs.hi (within 0.01)",
+  "analysis-all.json:bootstrap.2.within_minus_position.lo (within 0.01)",
+  "analysis-all.json:bootstrap.2.within_minus_position.hi (within 0.01)",
+  "analysis-cohort.json:point.n_traces (exact)",
+  "analysis-cohort.json:point.n_chunks (exact)",
+  "analysis-cohort.json:point.traces_with_both_classes (exact)",
+  "analysis-cohort.json:point.within_pairs (exact)",
+  "analysis-cohort.json:point.all_pairs (exact)",
+  "analysis-cohort.json:point.pooled_auc (within 0.005)",
+  "analysis-cohort.json:point.within_auc_pairs (within 0.005)",
+  "analysis-cohort.json:bootstrap.0.pooled_auc.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.0.pooled_auc.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.0.pooled_minus_within.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.0.pooled_minus_within.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.0.within_auc_pairs.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.0.within_auc_pairs.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.0.within_minus_position.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.0.within_minus_position.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.1.pooled_auc.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.1.pooled_auc.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.1.pooled_minus_within.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.1.pooled_minus_within.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.1.within_auc_pairs.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.1.within_auc_pairs.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.1.within_minus_position.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.1.within_minus_position.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.2.pooled_auc.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.2.pooled_auc.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.2.pooled_minus_within.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.2.pooled_minus_within.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.2.within_auc_pairs.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.2.within_auc_pairs.hi (within 0.01)",
+  "analysis-cohort.json:bootstrap.2.within_minus_position.lo (within 0.01)",
+  "analysis-cohort.json:bootstrap.2.within_minus_position.hi (within 0.01)"
+ ],
+ "excluded_fields": [
+  "seconds",
+  "receipts/*",
+  "progress.jsonl seconds",
+  "console logs",
+  "labels.jsonl judge_seconds and raw_replies"
+ ],
+ "tolerances": {
+  "labels": "exact",
+  "pooled_and_within_auc": 0.005,
+  "bootstrap_bounds": 0.01,
+  "D_if_labels_differ": 0.02
+ },
+ "info": {
+  "label_agreement_rate": 1.0,
+  "chunks_compared": 3562,
+  "max_abs_probe_score_diff": 0.0,
+  "labels_exact": true,
+  "amendment_5_label_split": {
+   "descriptive": true,
+   "note": "AMENDMENT-5 added check; no interval, no rule",
+   "ids 0 to 338 (first run: shared server 11434; rerun: dedicated 11436)": {
+    "traces": 339,
+    "traces_identical_labels": 339,
+    "chunks": 2512,
+    "chunks_agree": 2512,
+    "raw_chunks": 14605,
+    "raw_verdicts_agree": 14605,
+    "traces_missing_in_rerun": 0,
+    "chunk_agreement_rate": 1.0,
+    "raw_verdict_agreement_rate": 1.0
+   },
+   "ids 339 to 499 (both runs: dedicated server 11436)": {
+    "traces": 161,
+    "traces_identical_labels": 161,
+    "chunks": 1050,
+    "chunks_agree": 1050,
+    "raw_chunks": 7149,
+    "raw_verdicts_agree": 7149,
+    "traces_missing_in_rerun": 0,
+    "chunk_agreement_rate": 1.0,
+    "raw_verdict_agreement_rate": 1.0
+   }
+  }
+ },
+ "matched": true,
+ "differences": [],
+ "amendment_6": {
+  "record": "results/amendment-6-rerun.json",
+  "scope": "AMENDMENT-6 extras phase (no model): scripts/amend6_analysis.py --stage extras",
+  "matched": true,
+  "n_compared": 118,
+  "max_abs_difference": 0.0,
+  "differences": [],
+  "note": "Same code, same stored inputs and the same resampling streams 0 to 2, so equal bootstrap bounds follow from equal inputs and are not extra evidence. The pad arm itself (results/pad-arm-1) was still in its mixed phase (63 of 144 traces) at this stage; its clean rerun is unrun.",
+  "pad_arm_rerun": "unrun"
+ },
+ "amendment_7": {
+  "scope": "AMENDMENT-7: (a) sealed 20-trace re-extraction of the pad arm (seed 2917, 154 chunks) in a fresh venv, exact score comparison with 0.005 AUC tolerance as fallback; (b) the corrected full analysis rerun on the stored pad-arm-1 scores",
+  "status": "finished: chain validate/clean_rerun_a7.sh started 12 Dec 07:18:06 IST, venv built 08:31, analysis rerun exit 0 at 08:59, subset re-extraction admitted by prt heavy about 09:27 and exited 0 at about 10:02; the chain's own comparison step then exited 1 (compare_rerun_a6.py treated the text field endpoints_of as a number); after a fix that compares text fields exactly, the comparison was rerun by hand at 10:15 IST",
+  "launcher_log": "results/amendment-7-rerun.launcher.log",
+  "console_log": "results/amendment-7-rerun.console.log",
+  "records_when_done": [
+   "results/pad-subset-rerun-1/compare.json",
+   "results/amendment-7-rerun.json",
+   "results/pad-subset-rerun-1-validation.json (validate/validate_pad_subset_rerun.py)"
+  ],
+  "matched": "analysis: exact (0 differences in 125 fields); subset re-extraction: within tolerance, not exact (1 of 20 traces bit-equal)",
+  "full_reextraction": "the full 12.2 h re-extraction of the pad arm (44,091 s over the two extract steps) was not repeated",
+  "subset": {
+   "compare": "results/pad-subset-rerun-1/compare.json",
+   "traces": 20,
+   "chunks": 154,
+   "all_structure_equal": true,
+   "traces_probe_exact": 1,
+   "probe_max_abs_diff": 0.015226930379867554,
+   "features_max_abs_diff": 1.25,
+   "reference_aucs": {
+    "pooled_auc": 0.6999830307144069,
+    "within_auc_pairs": 0.5073891625615764
+   },
+   "rerun_aucs": {
+    "pooled_auc": 0.6984557950110301,
+    "within_auc_pairs": 0.5049261083743842
+   },
+   "auc_max_abs_diff": 0.0024630541871921707,
+   "verdict": "within tolerance, not exact (AMENDMENT-7: if the scores are not bit-equal, the two AUCs must agree within 0.005)",
+   "validation": "results/pad-subset-rerun-1-validation.json (validate/validate_pad_subset_rerun.py: 96 of 96 checks, 4 of 4 planted corruptions rejected)",
+   "diagnosis": "results/pad-subset-rerun-1-diagnosis.json: PadExtractor builds its pad-token cache per process in blocks of 1,024 from the current cache length, so the block split depends on the traces processed before; first differing block [8192, 8690] in the first run against [8192, 8384] in the rerun; the replayed split predicts bit-equality on 154 of 154 chunks correctly (51 equal, all with at most 8066 pads; 103 differ, all with at least 8279 pads)"
+  },
+  "analysis": {
+   "record": "results/amendment-7-rerun.json",
+   "n_compared": 125,
+   "matched": true,
+   "max_abs_difference": 0.0
+  }
+ },
+ "amendment_9": {
+  "record": "results/amendment-9-rerun.json",
+  "scope": "a9 analysis rerun from the stored labels, scores and features (no judge call, no extraction): scripts/amend9_analysis.py",
+  "environment": "fresh uv venv in private/rerun-env-a9 from environment/uv.lock, UV_NO_CACHE=1, offline flags, python -B; analysis step run by validate/finish_rerun_a9_a10.sh after the first chain was stopped while queued",
+  "commands": [
+   "cd ./private/rerun-env-a9 && UV_NO_CACHE=1 uv sync --frozen --python 3.12",
+   "cd . && PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ./private/rerun-env-a9/.venv/bin/python -B scripts/amend9_analysis.py --run ./results/a9-judge2-1-rerun-1 --out ./results/a9-judge2-1-rerun-1/amendment-9.json"
+  ],
+  "rerun_dir": "results/a9-judge2-1-rerun-1",
+  "status": "finished 13 Dec: validate/clean_rerun_a9_a10.sh built the fresh venv (10:21 to about 10:23 IST), then waited for the only non-shared model slot, held by another package's judge job; the chain was stopped at about 10:31 with nothing run, and validate/finish_rerun_a9_a10.sh ran the same analysis command in the same venv through prt heavy with PRT_HEAVY_GB=2 (light lane), then compare_rerun_a6.py; analysis exit 0, compare exit 0",
+  "matched": true,
+  "n_compared": 255,
+  "max_abs_difference": 0.0,
+  "differences": [],
+  "note": "Judge calls and feature extraction are not repeated by design (AMENDMENT-9 and -10 seal the labels, scores and features of the first run); this reruns every analysis from the stored files in a fresh environment."
+ },
+ "amendment_10": {
+  "record": "results/amendment-10-rerun.json",
+  "scope": "a10 analysis rerun from the stored labels, scores and features (no judge call, no extraction): scripts/amend10_train_eval.py",
+  "environment": "fresh uv venv in private/rerun-env-a10 from environment/uv.lock, UV_NO_CACHE=1, offline flags, python -B; analysis step run by validate/finish_rerun_a9_a10.sh after the first chain was stopped while queued",
+  "commands": [
+   "cd ./private/rerun-env-a10 && UV_NO_CACHE=1 uv sync --frozen --python 3.12",
+   "cd . && PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ./private/rerun-env-a10/.venv/bin/python -B scripts/amend10_train_eval.py --run ./results/a10-retrain-1-rerun-1 --out ./results/a10-retrain-1-rerun-1/amendment-10.json"
+  ],
+  "rerun_dir": "results/a10-retrain-1-rerun-1",
+  "status": "finished 13 Dec: validate/clean_rerun_a9_a10.sh built the fresh venv (10:21 to about 10:23 IST), then waited for the only non-shared model slot, held by another package's judge job; the chain was stopped at about 10:31 with nothing run, and validate/finish_rerun_a9_a10.sh ran the same analysis command in the same venv through prt heavy with PRT_HEAVY_GB=2 (light lane), then compare_rerun_a6.py; analysis exit 0, compare exit 0",
+  "matched": true,
+  "n_compared": 298,
+  "max_abs_difference": 0.0,
+  "differences": [],
+  "note": "Judge calls and feature extraction are not repeated by design (AMENDMENT-9 and -10 seal the labels, scores and features of the first run); this reruns every analysis from the stored files in a fresh environment. The five seed probes were retrained on CPU in the fresh venv; all five safetensors files are byte-identical to the first run's (sha256 equal)."
+ },
+ "amendment_8": {
+  "record": "results/amendment-8-rerun.json",
+  "scope": "AMENDMENT-8 early-exit replay on the stored cohort-run-4 and pad-arm-1 scores (no model): scripts/run_amendment8.py",
+  "environment": "fresh uv venv in private/rerun-env-a8 from environment/uv.lock, UV_NO_CACHE=1, HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1, PYTHONDONTWRITEBYTECODE=1, python -B",
+  "commands": [
+   "cd ./private/rerun-env-a8 && UV_NO_CACHE=1 uv sync --frozen --python 3.12",
+   "cd . && PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ./private/rerun-env-a8/.venv/bin/python -B scripts/run_amendment8.py --run a8-early-exit-rerun-1"
+  ],
+  "rerun_dir": "results/a8-early-exit-rerun-1",
+  "run_record": "results/a8-early-exit-rerun-1.run-record.json",
+  "status": "finished: chain validate/clean_rerun_a8.sh, 13 Dec 10:22:42 to 10:23:18 IST, run exit 0, compare exit 0",
+  "matched": true,
+  "n_compared": 806,
+  "max_abs_difference": 0.0,
+  "differences": [],
+  "note": "Same sealed code, the same stored score files and the same resampling streams 0 to 2, so equal outputs follow from equal inputs and a deterministic program; this shows the replay is reproducible in a fresh environment, not that its intervals are right. The second implementation (results/amendment-8-validation.json, own stream) checks that."
+ },
+ "amendment_11": {
+  "record": "results/amendment-11-rerun.json",
+  "scope": "AMENDMENT-11: stored retrained probes scored on both judges' stored labels and features (no model): scripts/amend11_across_judges.py",
+  "environment": "fresh uv venv in private/rerun-env-a11 from environment/uv.lock, UV_NO_CACHE=1, HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1, PYTHONDONTWRITEBYTECODE=1, python -B",
+  "commands": [
+   "cd ./private/rerun-env-a11 && UV_NO_CACHE=1 uv sync --frozen --python 3.12",
+   "cd . && PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ./private/rerun-env-a11/.venv/bin/python -B scripts/run_amendment11_12.py --arm a11 --run a11-judges-rerun-1"
+  ],
+  "matched": true,
+  "compared_fields": 1149,
+  "max_abs_difference": 0.0,
+  "differences": [],
+  "kind": "downstream rerun from stored labels, features and probes"
+ },
+ "ruling1": {
+  "record": "results/ruling1-rerun.json",
+  "scope": "Ruling 1 diagnostics on stored files (tokenizer only, no model): scripts/ruling1_diagnostics.py",
+  "environment": "fresh uv venv in private/rerun-env-a11 from environment/uv.lock, UV_NO_CACHE=1, HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1, PYTHONDONTWRITEBYTECODE=1, python -B",
+  "commands": [
+   "cd ./private/rerun-env-a11 && UV_NO_CACHE=1 uv sync --frozen --python 3.12",
+   "cd . && PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ./private/rerun-env-a11/.venv/bin/python -B scripts/run_amendment11_12.py --arm r1 --run r1-diagnostics-rerun-1"
+  ],
+  "matched": true,
+  "compared_fields": 132,
+  "max_abs_difference": 0.0,
+  "differences": [],
+  "kind": "downstream rerun from stored labels, features and probes"
+ },
+ "amendment_12": {
+  "record": "results/amendment-12-rerun.json",
+  "scope": "AMENDMENT-12: five question-only probes retrained from stored question vectors (CPU) and scored: scripts/amend12_question_probe.py",
+  "environment": "fresh uv venv in private/rerun-env-a11 from environment/uv.lock, UV_NO_CACHE=1, HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1, PYTHONDONTWRITEBYTECODE=1, python -B",
+  "commands": [
+   "cd ./private/rerun-env-a11 && UV_NO_CACHE=1 uv sync --frozen --python 3.12",
+   "cd . && PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ./private/rerun-env-a11/.venv/bin/python -B scripts/run_amendment11_12.py --arm a12 --run a12-question-probe-rerun-1"
+  ],
+  "matched": true,
+  "compared_fields": 228,
+  "max_abs_difference": 0.0,
+  "differences": [],
+  "kind": "downstream rerun from stored labels, features and probes",
+  "question_probes_byte_identical": 5
+ }
+}

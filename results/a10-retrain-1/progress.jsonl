@@ -1,0 +1,3 @@
+{"step": "label", "attempt": 1, "returncode": 0, "timed_out": false, "seconds": 43338.4, "finished": "2026-12-13T08:24:55+0530"}
+{"step": "score", "attempt": 1, "returncode": 0, "timed_out": false, "seconds": 6003.7, "finished": "2026-12-13T10:04:59+0530"}
+{"step": "analyze", "attempt": 1, "returncode": 0, "timed_out": false, "seconds": 24.6, "finished": "2026-12-13T10:05:24+0530"}

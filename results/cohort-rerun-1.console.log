@@ -1,0 +1,12 @@
+Using CPython 3.12.13
+Creating virtual environment at: .venv
+  × Failed to download `scikit-learn==1.7.2`
+  ├─▶ Request failed after 3 retries in 43.4s
+  ├─▶ Failed to fetch:
+  │   `https://files.pythonhosted.org/packages/43/5d/779320063e88af9c4a7c2cf463ff11c21ac9c8bd730c4a294b0000b666c9/scikit_learn-1.7.2-cp312-cp312-macosx_12_0_arm64.whl`
+  ├─▶ error sending request for url
+  │   (https://files.pythonhosted.org/packages/43/5d/779320063e88af9c4a7c2cf463ff11c21ac9c8bd730c4a294b0000b666c9/scikit_learn-1.7.2-cp312-cp312-macosx_12_0_arm64.whl)
+  ├─▶ client error (Connect)
+  ╰─▶ operation timed out
+
+hint: `scikit-learn` (v1.7.2) was included because `probe-within-trace` (v0.1.0) depends on `scikit-learn`venv build failed

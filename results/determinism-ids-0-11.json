@@ -1,0 +1,23 @@
+{
+ "label": "actual local execution",
+ "check": "AMENDMENT-1 descriptive label-determinism check, ids 0 to 11",
+ "first": "results/cohort-run-1/labels.jsonl",
+ "second": "results/cohort-run-4/labels.jsonl (ids 0 to 11 copied from cohort-run-3)",
+ "sha256": {
+  "results/cohort-run-1/labels.jsonl": "7848f2bb0ec016546c3ec59bdc600b23ccd02cbccf04d98246d97d70920ddb94",
+  "results/cohort-run-4/labels.jsonl": "068007d3cf6dfea6723c569c9d7dc41a52ddb77f1da42f6e4ccdd002bf77d361"
+ },
+ "descriptive": true,
+ "result": {
+  "traces": 12,
+  "traces_identical_labels": 12,
+  "chunks": 108,
+  "chunks_agree": 108,
+  "raw_chunks": 2162,
+  "raw_verdicts_agree": 2162,
+  "traces_missing_in_rerun": 0,
+  "chunk_agreement_rate": 1.0,
+  "raw_verdict_agreement_rate": 1.0
+ },
+ "written_by": "validate/compare_rerun.py label_split, stage 10 and 11, 10 Dec 2026"
+}

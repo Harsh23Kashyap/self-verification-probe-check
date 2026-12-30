@@ -1,0 +1,34 @@
+./results/r1-diagnostics-1.run-record.json
+{
+ "released_final_right": {
+  "all": 411,
+  "of": 500,
+  "cohort": 398,
+  "cohort_of": 486
+ },
+ "R1-a": {
+  "traces": 484,
+  "cells": {
+   "last_right__final_right": {
+    "traces": 343,
+    "mixed": 88
+   },
+   "last_wrong__final_right": {
+    "traces": 53,
+    "mixed": 24
+   },
+   "last_wrong__final_wrong": {
+    "traces": 79,
+    "mixed": 29
+   },
+   "last_right__final_wrong": {
+    "traces": 9,
+    "mixed": 3
+   }
+  },
+  "last_chunk_right": 352,
+  "final_right": 396,
+  "agree": 422,
+  "disagree": 62
+ }
+}

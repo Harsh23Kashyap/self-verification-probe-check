@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en" data-type="product" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Within-trace check: a self-verification probe re-tested</title>
+<meta name="description" content="An independent re-test of the released correctness probe from Reasoning Models Know When They're Right, on its released MATH-500 traces, with a trace bench.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Within-trace check of a self-verification probe">
+<meta property="og:description" content="The released probe re-run on its released MATH-500 traces, then tested inside each trace.">
+<meta property="og:image" content="%SITE_URL%share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="%SITE_URL%">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f0f4f6">
+<meta name="site-kind" content="tech">
+<meta name="page-type" content="product">
+<link rel="stylesheet" href="/kit/system.css">
+<link rel="stylesheet" href="/kit/motion/motion.css">
+<link rel="stylesheet" href="/kit/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f0f4f6; --p-surface: #e1e7ea; --p-ink: #1b2224; --p-muted: #535d61;
+  --p-accent: #178590; --p-accent-ink: #f8fbfc; --p-action: #2ba0ad; --p-action-ink: #0f1517;
+  --p-inv-bg: #1b2224; --p-inv-surface: #272e30; --p-inv-ink: #f0f4f6; --p-inv-muted: #9da6aa;
+  --p-inv-accent: #62bac5; --p-inv-accent-ink: #0f1517; --p-inv-action: #2ba0ad; --p-inv-action-ink: #0f1517;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-text: "Instrument Sans Variable", "Instrument Sans", Georgia, serif;
+  --display-weight: 400;
+  --display-tracking: -0.012em;
+  --display-tracking-xl: -0.016em;
+  --ly-scale: 1.12;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --p-bg: #0f1517; --p-surface: #1b2224; --p-ink: #f0f4f6; --p-muted: #9da6aa;
+    --p-accent: #62bac5; --p-accent-ink: #0f1517; --p-action: #62bac5; --p-action-ink: #0f1517;
+    --p-inv-bg: #1b2224; --p-inv-surface: #272e30; --p-inv-ink: #f0f4f6; --p-inv-muted: #9da6aa;
+    --p-inv-accent: #62bac5; --p-inv-accent-ink: #0f1517; --p-inv-action: #62bac5; --p-inv-action-ink: #0f1517;
+  }
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="/kit/motion/motion.js">
+<link rel="modulepreload" href="/kit/system.js">
+<link rel="modulepreload" href="/kit/ui/ui.js">
+<link rel="modulepreload" href="/kit/layout/layout.js">
+<link rel="modulepreload" href="/kit/moments/moments.js">
+<link rel="modulepreload" href="/kit/moments/lib.js">
+<link rel="modulepreload" href="/kit/moments/word-highlight/moment.js">
+</head>
+<body>
+<!-- type: product, site-kind tech (a research study with its own instrument)
+     deal: hero centred (dealt again from photo: no photograph exists), nav nav-mega, close close-type,
+     footer footer-dark, rhythm surface-pairs, buttons solid, mark wordmark, grounds none
+     moments: word-highlight in #setup -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top">Within-trace check</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#paper">Paper</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#study">Study <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">The paper</p>
+              <a href="#paper">What it tested<span>Probe, chunks, early exit</span></a>
+              <a href="#reproduction">Partial replay<span>Its number on released traces</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Our study</p>
+              <a href="#study">Within-trace test<span>Same probe, pairs inside one trace</span></a>
+              <a href="#methods">Methods and limits<span>Labels, features, what was not run</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Checks of the result</p>
+              <a href="#judge">Two judges<span>Six probes, labels made twice</span></a>
+              <a href="#question-probe">Question-only probe<span>Trained the same way, pooled AUC</span></a>
+              <a href="#early-exit">Early-exit replay<span>The paper's rule on stored scores</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#bench">
+              <div class="panel menu-ladder" aria-hidden="true"><svg viewBox="0 0 240 120"><g fill="#2ba0ad"><circle cx="30" cy="84" r="5"/><circle cx="70" cy="66" r="5"/><circle cx="110" cy="50" r="5"/><circle cx="150" cy="40" r="5"/><circle cx="190" cy="26" r="5"/></g><g fill="none" stroke="#9a6c21" stroke-width="2.5"><circle cx="30" cy="70" r="5"/><circle cx="70" cy="80" r="5"/><circle cx="110" cy="36" r="5"/><circle cx="150" cy="58" r="5"/><circle cx="190" cy="44" r="5"/></g></svg></div>
+              <span class="t-card">Trace bench</span>
+              <span class="t-small muted">Open one trace and export its card</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#bench">Bench</a></div>
+      <div class="nav__item"><a class="nav__link" href="#methods">Methods</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#bench">Inspect a trace</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__c">
+        <a class="pill" href="#reproduction"><span>Released probe, 500 released traces</span><span class="muted">See the replay</span></a>
+        <h1 id="hero-h">Self-verification probe, re-tested</h1>
+        <p class="hero__lead" data-enter-media>The paper's probe reads a reasoning model's hidden states to predict whether each intermediate answer is right. We re-ran it on the released traces, then tested it inside each trace.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#bench">Inspect a trace</a><a class="btn btn--secondary" href="#paper">Read the method</a></div>
+      </div>
+      <div class="hero__window" id="hero-window">
+        <!--HERO_GROUND-->
+        <div class="ly-piece d-win ui ui-window">
+          <div class="d-win__bar"><span class="d-win__dots" aria-hidden="true"><i></i><i></i><i></i></span><span><b id="hw-title">Saved trace</b></span><span class="sp"></span><span>DeepSeek-R1-Distill-Qwen-1.5B, released probe</span></div>
+          <div class="d-win__body hw">
+            <div class="hw__q">
+              <p class="t-label muted">Question</p>
+              <p class="hw__question" id="hw-question"></p>
+              <p class="t-label muted">Reference answer</p>
+              <p class="hw__ref" id="hw-ref"></p>
+            </div>
+            <div class="hw__rows">
+              <p id="status" class="hw__status" role="status" aria-live="polite" aria-busy="true">Loading the saved traces</p>
+              <div id="error" class="hw__error" hidden>
+                <p>The saved traces could not be loaded. Check the connection and press Retry.</p>
+                <button id="retry" class="btn btn--secondary" type="button">Retry</button>
+              </div>
+              <ol class="hw__chunks" id="hw-chunks" aria-label="Chunks of the saved trace"></ol>
+              <p class="hw__foot" id="hw-foot">Pooled ROC-AUC on 498 scored traces: 0.836, 95% interval 0.809 to 0.861. Chance is 0.5.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="paper" aria-labelledby="paper-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="paper-h">What the paper tested. <span class="muted">A probe reads each step.</span></h2>
+      </div>
+      <div class="grid grid--top fill paper-split">
+        <div class="span-5 stack-6">
+          <ol class="steps">
+            <li><h3><span class="steps__n">1</span> Chunks of the trace</h3><p>Each chunk ends where the model states an intermediate answer.</p></li>
+            <li><h3><span class="steps__n">2</span> Hidden state at each chunk end</h3><p>The probe takes the model's last-layer state at the chunk's final token.</p></li>
+            <li><h3><span class="steps__n">3</span> Probe score per chunk</h3><p>A small trained probe outputs the chance that the answer is right.</p></li>
+          </ol>
+          <p class="measure">For DeepSeek-R1-Distill-Qwen-1.5B on MATH-500, the paper reports a ROC-AUC of about 0.908 in Figure 2, with ECE 0.04 and Brier 0.12 in Table 1, and uses the scores to stop reasoning early.</p>
+        </div>
+        <figure class="frame frame--fill diagram span-6 start-7">
+          <div class="chart-scroll" role="region" tabindex="0" aria-label="Method diagram, scrolls sideways on small screens"><svg viewBox="0 0 560 360" role="img" aria-label="Diagram: a reasoning trace split into three chunks, the hidden state at the end of each chunk, and the probe turning each state into a score">
+            <g font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">
+              <text x="24" y="40">Reasoning trace</text>
+              <text x="24" y="196">Hidden state at the chunk end</text>
+              <text x="24" y="300">Probe score</text>
+            </g>
+            <g fill="#e1e7ea" stroke="#1b2224" stroke-opacity="0.3">
+              <rect x="24" y="56" width="150" height="72" rx="8"/><rect x="190" y="56" width="150" height="72" rx="8"/><rect x="356" y="56" width="180" height="72" rx="8"/>
+            </g>
+            <g stroke="#1b2224" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round">
+              <path d="M40 78h110M40 94h90M40 110h70"/><path d="M206 78h118M206 94h96M206 110h60"/><path d="M372 78h146M372 94h120M372 110h88"/>
+            </g>
+            <g fill="#2ba0ad"><circle cx="160" cy="110" r="6"/><circle cx="326" cy="110" r="6"/><circle cx="522" cy="110" r="6"/></g>
+            <g stroke="#2ba0ad" stroke-width="2" fill="none"><path d="M160 116v52"/><path d="M326 116v52"/><path d="M522 116v52"/></g>
+            <g fill="#f0f4f6" stroke="#1b2224" stroke-opacity="0.5">
+              <rect x="132" y="210" width="56" height="40" rx="6"/><rect x="298" y="210" width="56" height="40" rx="6"/><rect x="494" y="210" width="56" height="40" rx="6"/>
+            </g>
+            <g fill="#1b2224" fill-opacity="0.55">
+              <rect x="140" y="222" width="6" height="16"/><rect x="150" y="218" width="6" height="20"/><rect x="160" y="226" width="6" height="12"/><rect x="170" y="216" width="6" height="22"/>
+              <rect x="306" y="220" width="6" height="18"/><rect x="316" y="226" width="6" height="12"/><rect x="326" y="214" width="6" height="24"/><rect x="336" y="222" width="6" height="16"/>
+              <rect x="502" y="216" width="6" height="22"/><rect x="512" y="222" width="6" height="16"/><rect x="522" y="218" width="6" height="20"/><rect x="532" y="228" width="6" height="10"/>
+            </g>
+            <g stroke="#1b2224" stroke-opacity="0.4" stroke-width="2" fill="none"><path d="M160 250v26"/><path d="M326 250v26"/><path d="M522 250v26"/></g>
+            <g fill="#e1e7ea"><rect x="132" y="284" width="56" height="10" rx="5"/><rect x="298" y="284" width="56" height="10" rx="5"/><rect x="494" y="284" width="56" height="10" rx="5"/></g>
+            <g fill="#2ba0ad"><rect x="132" y="284" width="14" height="10" rx="5"/><rect x="298" y="284" width="44" height="10" rx="5"/><rect x="494" y="284" width="38" height="10" rx="5"/></g>
+          </svg></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="reproduction" aria-labelledby="repro-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="repro-h">Partial replay on 500 released traces</h2>
+        <p>Released traces and released probe, with labels re-made by a local judge and math-verify, and hidden states re-extracted from bfloat16 weights on a laptop GPU.</p>
+      </div>
+      <div class="grid grid--top fill">
+        
+        <dl class="rows rows--facts span-5">
+          <div><dt>Interval, last real token</dt><dd>0.809 to 0.861 (95%)</dd></div>
+          <div><dt>Verdict, last real token</dt><dd>Does not reproduce Figure 2's 0.908; Table 11's 0.84 is inside</dd></div>
+          <div><dt>Tolerance, set in advance</dt><dd>At least 0.828, which cannot tell 0.84 from 0.908</dd></div>
+          <div><dt>Calibration, ours and paper</dt><dd>ECE 0.050 and 0.04, Brier 0.164 and 0.12</dd></div>
+          <div><dt>Right chunks in the test set</dt><dd>0.508 ours, about 0.556 paper (Table 9)</dd></div>
+          <div class="wide-only"><dt>Chunks per trace, paper and ours</dt><dd>8.26 and 7.15, about 13% fewer here</dd></div>
+          <div><dt>Ours, rebuilt padded layout of the script</dt><dd>0.795, 0.762 to 0.823; 0.84 and 0.908 outside</dd></div>
+        </dl>
+        <figure class="frame frame--fill rail span-6 start-7">
+          <div class="chart-scroll" role="region" tabindex="0" aria-label="Reproduction chart, scrolls sideways on small screens"><svg viewBox="0 0 640 440" role="img" aria-label="ROC-AUC axis from 0.5 to 1: our pooled AUC 0.836 with its interval 0.809 to 0.861 at the last real token; 0.795 from 0.762 to 0.823 at the rebuilt padded layout of the released script; the paper's Table 11 value 0.84 inside the first interval, and the paper's Figure 2 value of about 0.908 outside both">
+            <g font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">
+              <text x="40" y="412">0.5</text><text x="328" y="412">0.75</text><text x="604" y="412">1.0</text>
+              <text x="40" y="40">ROC-AUC, DeepSeek-R1-Distill-Qwen-1.5B on MATH-500</text>
+            </g>
+            <path d="M48 384H616" stroke="#1b2224" stroke-opacity="0.35"/>
+            <g stroke="#1b2224" stroke-opacity="0.35"><path d="M48 378v12M332 378v12M616 378v12"/></g>
+            <g stroke="#1b2224" stroke-opacity="0.12" stroke-dasharray="3 5"><path d="M332 72V376"/></g>
+            <g font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">
+              <text x="40" y="88">Ours, last real token, 498 traces</text>
+              <text x="40" y="164">Ours, rebuilt padded layout</text>
+              <text x="40" y="240">Paper, Table 11</text>
+              <text x="40" y="316">Paper, Figure 2</text>
+            </g>
+            <path d="M399 112H458" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="430" cy="112" r="8" fill="#2ba0ad"/>
+            <text x="472" y="117" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.836</text>
+            <path d="M345.6 188H414.9" stroke="#2ba0ad" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="383.1" cy="188" r="7" fill="#e1e7ea" stroke="#2ba0ad" stroke-width="2.5"/>
+            <text x="430" y="193" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.795</text>
+            <circle cx="434" cy="264" r="7" fill="none" stroke="#1b2224" stroke-width="2.5"/>
+            <text x="452" y="269" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.84</text>
+            <circle cx="512" cy="340" r="7" fill="none" stroke="#9a6c21" stroke-width="2.5"/>
+            <text x="530" y="345" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.908</text>
+          </svg></div>
+          <svg class="chart-phone" viewBox="0 0 300 270" role="img" aria-label="ROC-AUC axis from 0.5 to 1: our pooled AUC 0.836 with its interval 0.809 to 0.861 at the last real token; 0.795 from 0.762 to 0.823 at the rebuilt padded layout of the released script; the paper's Table 11 value 0.84 inside the first interval, and the paper's Figure 2 value of about 0.908 outside both">
+            <g font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">
+              <text x="0" y="20">ROC-AUC on MATH-500,</text>
+              <text x="0" y="40">DeepSeek-R1-Distill-Qwen-1.5B</text>
+              <text x="0" y="264">0.5</text><text x="150" y="264" text-anchor="middle">0.75</text><text x="300" y="264" text-anchor="end">1.0</text>
+            </g>
+            <path d="M12 242H288" stroke="#1b2224" stroke-opacity="0.35"/>
+            <g stroke="#1b2224" stroke-opacity="0.35"><path d="M12 236v12M150 236v12M288 236v12"/></g>
+            <g stroke="#1b2224" stroke-opacity="0.12" stroke-dasharray="3 5"><path d="M150 52V234"/></g>
+            <g font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">
+              <text x="0" y="66">Ours, last real token</text>
+              <text x="0" y="112">Ours, padded layout</text>
+              <text x="0" y="158">Paper, Table 11</text>
+              <text x="0" y="204">Paper, Figure 2</text>
+            </g>
+            <path d="M182.6 84H211.3" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="197.5" cy="84" r="8" fill="#2ba0ad"/>
+            <text x="220" y="89" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.836</text>
+            <path d="M156.6 130H190.3" stroke="#2ba0ad" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="174.8" cy="130" r="6" fill="#e1e7ea" stroke="#2ba0ad" stroke-width="2"/>
+            <text x="204" y="135" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.795</text>
+            <circle cx="199.7" cy="176" r="7" fill="none" stroke="#1b2224" stroke-width="2.5"/>
+            <text x="214" y="181" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.84</text>
+            <circle cx="237.2" cy="222" r="7" fill="none" stroke="#9a6c21" stroke-width="2.5"/>
+            <text x="252" y="227" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.908</text>
+          </svg>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface statement" id="setup" data-moment="word-highlight" aria-label="Two ways to pair chunks">
+    <div class="wrap">
+      <div class="mo-wh__text" role="group">The paper pools every chunk from every problem. We ask a narrower question: inside <strong>one</strong> trace, does the probe score a right step above a wrong one?</div>
+      <p class="t-small statement__foot">The pooled test mixes pairs from different problems, so an easy problem's chunks can outrank a hard problem's. Early exit needs the narrow ranking only in traces that hold both a right and a wrong step.</p>
+    </div>
+  </section>
+
+  <section class="section g2" id="study" aria-labelledby="study-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="study-h">Within-trace test of six probes. <span class="muted">First judge, the same chunks.</span></h2>
+          <p>484 cohort traces, 3,425 chunks; 144 traces hold a right and a wrong chunk.</p>
+        </div>
+        <div class="grid grid--top fill">
+          <div class="span-5 stack-4">
+            <p class="t-stat">0.283</p>
+            <p>Five probes retrained with the authors' recipe on our labels and features (seeds 0 to 4) score 0.283 higher pooled than per pair within a trace; every seed's 95% interval of the gap excludes 0.</p>
+            <p>A trace's mean score cannot rank chunks inside it, yet it scores 0.860 pooled (0.828 to 0.887), 0.022 above the released probe's chunk scores (paired 0.011 to 0.033).</p>
+            <div class="arms-wrap" role="region" tabindex="0" aria-label="The released probe and the five retrained probes side by side">
+              <table class="arms">
+                <thead><tr><th scope="col">AUC</th><th scope="col">Released, 95% interval</th><th scope="col">Retrained, seed range</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Within trace, per pair</th><td>0.587 <span>0.491 to 0.662</span></td><td>0.578 <span>0.563 to 0.590</span></td></tr>
+                  <tr><th scope="row">Within trace, per trace</th><td>0.620 <span>0.562 to 0.678</span></td><td>0.625 <span>0.620 to 0.634</span></td></tr>
+                  <tr><th scope="row">Pooled</th><td>0.838 <span>0.810 to 0.862</span></td><td>0.861 <span>sd 0.003</span></td></tr>
+                  <tr><th scope="row">Pooled minus within</th><td>0.251 <span>0.168 to 0.352</span></td><td>0.283 <span>0.271 to 0.300</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="t-small arms__diff">Lower bounds per pair: 0.507 to 0.520 retrained, 0.491 released. Per trace: 0.564 to 0.576 retrained, 0.562 released.</p>
+          </div>
+          <figure class="frame rail span-6 start-7">
+            <!--chart:rail--><div class="chart-scroll" role="region" tabindex="0" aria-label="Interval chart of six probes, scrolls sideways on small screens"><svg viewBox="0 0 640 510" role="img" aria-label="Intervals on one axis from 0.4 to 1.0; filled marks are the released probe at the last real token, rings the rebuilt padded layout, ticks the five retrained probes: trace-mean score, pooled, 0.860 from 0.828 to 0.887, a score that cannot rank chunks inside a trace; pooled ROC-AUC on 484 traces 0.838 from 0.810 to 0.862, padded 0.796 from 0.763 to 0.825, retrained 0.861 on average; pooled on the 144 mixed traces 0.741 from 0.699 to 0.781; within-trace AUC with each trace weighted once 0.620 from 0.562 to 0.678, padded 0.624 from 0.568 to 0.680, retrained 0.620 to 0.634; within-trace AUC per pair 0.587 from 0.491 to 0.662, which includes chance 0.5, padded 0.573 from 0.5004 to 0.645, retrained 0.563 to 0.590"><text x="40.0" y="32.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">ROC-AUC with 95% problem-cluster intervals</text><circle cx="49" cy="57" r="6" fill="#1b2224"/><text x="60.0" y="62.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">released probe</text><circle cx="199" cy="57" r="6" fill="#e1e7ea" stroke="#1b2224" stroke-width="2"/><text x="210.0" y="62.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">rebuilt padded layout</text><path d="M395 50V64" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><text x="406.0" y="62.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">five retrained probes</text><path d="M48 480H616" stroke="#1b2224" stroke-opacity="0.35"/><path d="M142.7 104V124" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 158V178" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 178V198" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 198V218" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 252V272" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 306V326" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 326V346" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 346V366" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 400V420" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 420V440" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 440V460" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M142.7 458V478" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><text x="40.0" y="504.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">0.4</text><text x="142.7" y="504.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">chance 0.5</text><text x="320.0" y="504.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">0.7</text><text x="604.0" y="504.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">1.0</text><g class="lbl"><text x="40.0" y="96.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Trace-mean score, pooled</text><text x="40.0" y="150.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Pooled, 484 traces</text><text x="40.0" y="244.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Pooled, 144 mixed traces</text><text x="40.0" y="298.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Within trace, per trace</text><text x="40.0" y="392.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Within trace, per pair</text></g><path d="M453.2 114H509.0" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="483.5" cy="114" r="8" fill="#2ba0ad"/><text x="525.0" y="119.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.860</text><path d="M436.1 168H485.4" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="462.6" cy="168" r="8" fill="#2ba0ad"/><text x="501.4" y="173.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.838</text><path d="M391.6 188H450.3" stroke="#2ba0ad" stroke-width="3" stroke-linecap="round"/><circle cx="422.9" cy="188" r="7" fill="#e1e7ea" stroke="#2ba0ad" stroke-width="2.5"/><text x="466.3" y="193.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.796</text><path d="M480.2 208H486.2" stroke="#2ba0ad" stroke-width="2" stroke-opacity="0.6"/><path d="M484.3 201V215" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M486.1 201V215" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M486.2 201V215" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M480.2 201V215" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M485.2 201V215" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><text x="500.2" y="213.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.861 mean</text><path d="M331.1 262H408.7" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="370.8" cy="262" r="8" fill="#2ba0ad"/><text x="424.7" y="267.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.741</text><path d="M201.4 316H311.2" stroke="#9a6c21" stroke-width="6" stroke-linecap="round"/><circle cx="256.3" cy="316" r="8" fill="#9a6c21"/><text x="327.2" y="321.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.620</text><path d="M207.0 336H313.1" stroke="#9a6c21" stroke-width="3" stroke-linecap="round"/><circle cx="260.1" cy="336" r="7" fill="#e1e7ea" stroke="#9a6c21" stroke-width="2.5"/><text x="329.1" y="341.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.624</text><path d="M256.4 356H269.3" stroke="#9a6c21" stroke-width="2" stroke-opacity="0.6"/><path d="M256.4 349V363" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M259.9 349V363" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M259.1 349V363" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M259.0 349V363" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M269.3 349V363" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><text x="283.3" y="361.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.625 mean</text><path d="M134.1 410H296.0" stroke="#9a6c21" stroke-width="6" stroke-linecap="round"/><circle cx="225.0" cy="410" r="8" fill="#9a6c21"/><text x="312.0" y="415.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.587</text><path d="M143.0 430H279.9" stroke="#9a6c21" stroke-width="3" stroke-linecap="round"/><circle cx="211.8" cy="430" r="7" fill="#e1e7ea" stroke="#9a6c21" stroke-width="2.5"/><text x="295.9" y="435.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.573</text><path d="M202.5 450H228.3" stroke="#9a6c21" stroke-width="2" stroke-opacity="0.6"/><path d="M224.2 443V457" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M202.5 443V457" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M205.2 443V457" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M221.2 443V457" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M228.3 443V457" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><text x="242.3" y="455.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.578 mean</text></svg></div><svg class="chart-phone" viewBox="0 0 300 498" role="img" aria-label="Intervals on one axis from 0.4 to 1.0; filled marks are the released probe at the last real token, rings the rebuilt padded layout, ticks the five retrained probes: trace-mean score, pooled, 0.860 from 0.828 to 0.887, a score that cannot rank chunks inside a trace; pooled ROC-AUC on 484 traces 0.838 from 0.810 to 0.862, padded 0.796 from 0.763 to 0.825, retrained 0.861 on average; pooled on the 144 mixed traces 0.741 from 0.699 to 0.781; within-trace AUC with each trace weighted once 0.620 from 0.562 to 0.678, padded 0.624 from 0.568 to 0.680, retrained 0.620 to 0.634; within-trace AUC per pair 0.587 from 0.491 to 0.662, which includes chance 0.5, padded 0.573 from 0.5004 to 0.645, retrained 0.563 to 0.590"><text x="0.0" y="16.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">ROC-AUC, 95% problem-cluster intervals</text><circle cx="5" cy="37" r="5" fill="#1b2224"/><text x="16.0" y="42.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">released</text><circle cx="107" cy="37" r="5" fill="#e1e7ea" stroke="#1b2224" stroke-width="2"/><text x="118.0" y="42.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">padded</text><path d="M201 30V44" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><text x="212.0" y="42.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">retrained</text><path d="M12 458H288" stroke="#1b2224" stroke-opacity="0.35"/><path d="M58.0 73V91" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 115V133" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 147V165" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 179V197" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 221V239" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 263V281" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 295V313" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 327V345" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 369V387" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 401V419" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 433V451" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 439V457" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><text x="0.0" y="476.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">0.4</text><text x="58.0" y="476.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">0.5</text><text x="150.0" y="476.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">0.7</text><text x="300.0" y="476.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="end">1.0</text><text x="58.0" y="494.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">chance</text><g class="lbl"><text x="0.0" y="70.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Trace mean, pooled</text><text x="300.0" y="70.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.860, 0.828 to 0.887</text><text x="0.0" y="112.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Pooled, 484 traces</text><text x="300.0" y="112.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.838, 0.810 to 0.862</text><text x="0.0" y="144.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">padded</text><text x="300.0" y="144.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.796, 0.763 to 0.825</text><text x="0.0" y="176.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">retrained</text><text x="300.0" y="176.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.861 mean, sd 0.003</text><text x="0.0" y="218.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Pooled, 144 mixed</text><text x="300.0" y="218.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.741, 0.699 to 0.781</text><text x="0.0" y="260.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Within, per trace</text><text x="300.0" y="260.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.620, 0.562 to 0.678</text><text x="0.0" y="292.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">padded</text><text x="300.0" y="292.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.624, 0.568 to 0.680</text><text x="0.0" y="324.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">retrained</text><text x="300.0" y="324.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.625, seeds 0.620 to 0.634</text><text x="0.0" y="366.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Within, per pair</text><text x="300.0" y="366.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.587, 0.491 to 0.662</text><text x="0.0" y="398.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">padded</text><text x="300.0" y="398.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.573, 0.5004 to 0.645</text><text x="0.0" y="430.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">retrained</text><text x="300.0" y="430.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.578, seeds 0.563 to 0.590</text></g><path d="M208.9 82H236.0" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="223.6" cy="82" r="7" fill="#2ba0ad"/><path d="M200.6 124H224.5" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="213.5" cy="124" r="7" fill="#2ba0ad"/><path d="M179.0 156H207.5" stroke="#2ba0ad" stroke-width="3" stroke-linecap="round"/><circle cx="194.2" cy="156" r="6" fill="#e1e7ea" stroke="#2ba0ad" stroke-width="2"/><path d="M222.0 188H224.9" stroke="#2ba0ad" stroke-width="2" stroke-opacity="0.6"/><path d="M224.0 182V194" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M224.9 182V194" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M224.9 182V194" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M222.0 182V194" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M224.4 182V194" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M149.5 230H187.3" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="168.9" cy="230" r="7" fill="#2ba0ad"/><path d="M86.5 272H139.9" stroke="#9a6c21" stroke-width="6" stroke-linecap="round"/><circle cx="113.2" cy="272" r="7" fill="#9a6c21"/><path d="M89.3 304H140.8" stroke="#9a6c21" stroke-width="3" stroke-linecap="round"/><circle cx="115.0" cy="304" r="6" fill="#e1e7ea" stroke="#9a6c21" stroke-width="2"/><path d="M113.3 336H119.5" stroke="#9a6c21" stroke-width="2" stroke-opacity="0.6"/><path d="M113.3 330V342" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M115.0 330V342" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M114.6 330V342" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M114.5 330V342" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M119.5 330V342" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M53.9 378H132.5" stroke="#9a6c21" stroke-width="6" stroke-linecap="round"/><circle cx="98.0" cy="378" r="7" fill="#9a6c21"/><path d="M58.2 410H124.7" stroke="#9a6c21" stroke-width="3" stroke-linecap="round"/><circle cx="91.6" cy="410" r="6" fill="#e1e7ea" stroke="#9a6c21" stroke-width="2"/><path d="M87.1 442H99.6" stroke="#9a6c21" stroke-width="2" stroke-opacity="0.6"/><path d="M97.6 436V448" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M87.1 436V448" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M88.4 436V448" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M96.2 436V448" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/><path d="M99.6 436V448" stroke="#9a6c21" stroke-width="2.5" stroke-linecap="round"/></svg><!--/chart:rail-->
+          </figure>
+        </div>
+      </div>
+      <div class="group">
+        <div class="ladder-head">
+          <h3>Trace ladder of the 144 mixed traces</h3>
+          <p class="t-small muted">One column per trace, sorted by its mean probe score. Filled dots are right chunks, rings are wrong ones.</p>
+        </div>
+        <figure class="frame ladder fill" id="ladder" role="img" aria-label="Trace ladder: 144 columns rising from left to right, with right and wrong chunks mixed inside each column">
+          <p class="ladder__status t-small muted" data-ladder-status>Loading the saved traces</p>
+        </figure>
+        <h3 class="controls-head">Released-probe controls on 484 cohort traces, 95% intervals</h3>
+        <dl class="rows rows--facts rows--inline">
+          <div><dt>Question-end read, pooled</dt><dd>0.809, 0.770 to 0.842</dd></div>
+          <div><dt>Question end minus chunks</dt><dd>-0.029, -0.064 to 0.003</dd></div>
+          <div><dt>Chunk position, within trace</dt><dd>0.557, descriptive</dd></div>
+          <div><dt>Probe minus chunk position</dt><dd>-0.066 to 0.147</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="judge" aria-labelledby="judge-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="judge-h">Six probes under two judges. <span class="muted">Same features, labels made twice.</span></h2>
+        <p>gemma2 9B instruct at 4-bit, another model family, labeled the cohort again with the same prompt, merge rule and math-verify.</p>
+      </div>
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-4">
+          <p class="t-stat">0.194 to 0.300</p>
+          <p>For the five retrained probes under both judges, pooled minus pair-weighted within-trace AUC runs from 0.194 to 0.300 (mean 0.283 under the first judge, 0.204 under the second). By the rule sealed before this scoring, both within-trace weightings stay above 0.5 throughout: lowest lower bounds 0.507 per pair, 0.565 per trace.</p>
+          <div class="arms-wrap" role="region" tabindex="0" aria-label="The released probe under each judge and the retrained probes under both">
+            <table class="arms">
+              <thead><tr><th scope="col">AUC</th><th scope="col">Released, first</th><th scope="col">Released, second</th><th scope="col">Retrained, both</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Within trace, per pair</th><td>0.587</td><td>0.679 <span>0.626 to 0.729</span></td><td>0.563 <span>to 0.672</span></td></tr>
+                <tr><th scope="row">Within trace, per trace</th><td>0.620</td><td>0.683 <span>0.644 to 0.722</span></td><td>0.620 <span>to 0.721</span></td></tr>
+                <tr><th scope="row">Pooled minus within</th><td>0.251</td><td>0.158 <span>0.103 to 0.216</span></td><td>0.194 <span>to 0.300</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="t-small judge-phone">Only 101 of the 144 mixed traces stay mixed; the second judge finds 217, 116 of them new.</p>
+          <p class="t-small arms__diff">Both judges share the prompt, merge rule and math-verify; this is not an independent labeling. Second minus first judge, paired: no retrained pooled interval excludes 0; per pair 4 of 5 seeds do (seed 0: 0.062, -0.005 to 0.137).</p>
+        </div>
+        <figure class="frame rail span-6 start-7">
+          <!--chart:judge--><div class="chart-scroll" role="region" tabindex="0" aria-label="Chart of the two judges, scrolls sideways on small screens"><svg viewBox="0 0 560 438" role="img" aria-label="Two bars to scale: under the first judge 144 traces hold a right and a wrong chunk, under the second judge 217; 101 of them are mixed under both and 116 only under the second. Below, AUC under each judge on one axis from 0.4 to 1.0. Released probe: within trace per pair 0.587 under the first judge and 0.679 from 0.626 to 0.729 under the second; per trace 0.620 and 0.683 from 0.644 to 0.722; pooled 0.838 and 0.837. Five retrained probes under both judges, ten cells: per pair 0.563 to 0.672, per trace 0.620 to 0.721, pooled 0.857 to 0.867. Chance is 0.5"><text x="24.0" y="18.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">Traces with a right and a wrong chunk</text><text x="24.0" y="50.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">First judge</text><rect x="24" y="60" width="208.5" height="20" rx="4" fill="#2ba0ad"/><rect x="235.5" y="61" width="84.8" height="18" rx="4" fill="#e1e7ea" stroke="#9a6c21" stroke-width="2"/><text x="331.3" y="76.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">144</text><text x="24.0" y="106.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Second judge</text><rect x="24" y="116" width="208.5" height="20" rx="4" fill="#2ba0ad"/><rect x="235.5" y="117" width="235.5" height="18" rx="4" fill="#e1e7ea" stroke="#9a6c21" stroke-width="2"/><text x="482.0" y="132.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">217</text><text x="24.0" y="152.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">101 mixed under both</text><text x="472.0" y="152.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224" text-anchor="end">116 only under the second</text><text x="24.0" y="192.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">AUC under each judge</text><circle cx="29" cy="215" r="5" fill="#e1e7ea" stroke="#1b2224" stroke-width="2"/><text x="40.0" y="220.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">released, first judge</text><circle cx="205" cy="215" r="5" fill="#1b2224"/><text x="216.0" y="220.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">released, second</text><path d="M365 208V222" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><text x="376.0" y="220.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">retrained, both</text><path d="M179.5 262H246.8" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="214.0" cy="262" r="7" fill="#2ba0ad"/><circle cx="154.1" cy="262" r="6" fill="#e1e7ea" stroke="#1b2224" stroke-width="2.5"/><path d="M138.6 282H210.0" stroke="#1b2224" stroke-width="2" stroke-opacity="0.6"/><path d="M153.6 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M194.1 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M138.6 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M191.0 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M140.5 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M209.8 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M151.6 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M203.8 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M156.4 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M210.0 276V288" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><text x="260.8" y="267.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.679</text><text x="224.0" y="287.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">0.563 to 0.672</text><path d="M191.6 318H242.1" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="217.2" cy="318" r="7" fill="#2ba0ad"/><circle cx="176.0" cy="318" r="6" fill="#e1e7ea" stroke="#1b2224" stroke-width="2.5"/><path d="M175.9 338H241.9" stroke="#1b2224" stroke-width="2" stroke-opacity="0.6"/><path d="M175.9 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M234.9 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M178.2 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M206.3 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M177.7 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M217.2 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M177.6 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M225.0 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M184.7 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M241.9 332V344" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><text x="256.1" y="323.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.683</text><text x="255.9" y="343.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">0.620 to 0.721</text><circle cx="317.2" cy="374" r="7" fill="#2ba0ad"/><circle cx="317.9" cy="374" r="6" fill="#e1e7ea" stroke="#1b2224" stroke-width="2.5"/><path d="M330.3 394H337.2" stroke="#1b2224" stroke-width="2" stroke-opacity="0.6"/><path d="M333.1 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M335.0 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M334.3 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M335.1 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M334.4 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M337.2 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M330.3 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M332.4 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M333.7 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M337.0 388V400" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><text x="331.9" y="379.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.838 and 0.837</text><text x="351.2" y="399.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">0.857 to 0.867</text><path d="M32 408H424" stroke="#1b2224" stroke-opacity="0.35"/><path d="M97.3 256V268" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M97.3 276V288" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M97.3 312V324" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M97.3 332V344" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M97.3 368V380" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M97.3 388V400" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M97.3 394V406" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><text x="32.0" y="428.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">0.4</text><text x="97.3" y="428.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">chance 0.5</text><text x="228.0" y="428.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">0.7</text><text x="424.0" y="428.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">1.0</text><g class="lbl"><text x="24.0" y="244.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Within trace, per pair</text><text x="24.0" y="300.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Within trace, per trace</text><text x="24.0" y="356.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Pooled</text></g></svg></div><svg class="chart-phone" viewBox="0 0 300 378" role="img" aria-label="Two bars to scale: under the first judge 144 traces hold a right and a wrong chunk, under the second judge 217; 101 of them are mixed under both and 116 only under the second. Below, AUC under each judge on one axis from 0.4 to 1.0. Released probe: within trace per pair 0.587 under the first judge and 0.679 from 0.626 to 0.729 under the second; per trace 0.620 and 0.683 from 0.644 to 0.722; pooled 0.838 and 0.837. Five retrained probes under both judges, ten cells: per pair 0.563 to 0.672, per trace 0.620 to 0.721, pooled 0.857 to 0.867. Chance is 0.5"><text x="0.0" y="18.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">AUC under each judge</text><circle cx="5" cy="41" r="5" fill="#e1e7ea" stroke="#1b2224" stroke-width="2"/><text x="16.0" y="46.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">first</text><circle cx="75" cy="41" r="5" fill="#1b2224"/><text x="86.0" y="46.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">second, released</text><path d="M211 34V48" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><text x="222.0" y="46.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">retrained</text><path d="M115.8 100H163.2" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="140.1" cy="100" r="7" fill="#2ba0ad"/><circle cx="97.9" cy="100" r="6" fill="#e1e7ea" stroke="#1b2224" stroke-width="2.5"/><path d="M87.1 120H137.3" stroke="#1b2224" stroke-width="2" stroke-opacity="0.6"/><path d="M97.6 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M126.1 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M87.1 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M123.9 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M88.4 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M137.2 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M96.2 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M132.9 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M99.6 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M137.3 114V126" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M124.4 190H159.9" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="142.4" cy="190" r="7" fill="#2ba0ad"/><circle cx="113.4" cy="190" r="6" fill="#e1e7ea" stroke="#1b2224" stroke-width="2.5"/><path d="M113.3 210H159.8" stroke="#1b2224" stroke-width="2" stroke-opacity="0.6"/><path d="M113.3 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M154.9 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M115.0 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M134.7 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M114.6 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M142.4 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M114.5 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M147.9 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M119.5 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M159.8 204V216" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><circle cx="212.8" cy="280" r="7" fill="#2ba0ad"/><circle cx="213.3" cy="280" r="6" fill="#e1e7ea" stroke="#1b2224" stroke-width="2.5"/><path d="M222.0 300H226.9" stroke="#1b2224" stroke-width="2" stroke-opacity="0.6"/><path d="M224.0 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M225.3 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M224.9 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M225.4 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M224.9 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M226.9 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M222.0 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M223.5 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M224.4 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M226.7 294V306" stroke="#1b2224" stroke-width="2.5" stroke-linecap="round"/><path d="M12 348H288" stroke="#1b2224" stroke-opacity="0.35"/><path d="M58.0 94V106" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 114V126" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 184V196" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 204V216" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 274V286" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 294V306" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M58.0 334V346" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><text x="12.0" y="368.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">0.4</text><text x="58.0" y="368.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">0.5</text><text x="150.0" y="368.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">0.7</text><text x="288.0" y="368.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="end">1.0</text><g class="lbl"><text x="0.0" y="82.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Within trace, per pair</text><text x="300.0" y="140.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.587 and 0.679, 0.626 to 0.729</text><text x="300.0" y="158.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="end">retrained 0.563 to 0.672</text><text x="0.0" y="172.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Within trace, per trace</text><text x="300.0" y="230.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.620 and 0.683, 0.644 to 0.722</text><text x="300.0" y="248.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="end">retrained 0.620 to 0.721</text><text x="0.0" y="262.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Pooled</text><text x="300.0" y="320.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.838 and 0.837</text><text x="300.0" y="338.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="end">retrained 0.857 to 0.867</text></g></svg><!--/chart:judge-->
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="question-probe" aria-labelledby="qprobe-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="qprobe-h">A question-only probe, trained the same way. <span class="muted">Pooled AUC under each judge.</span></h2>
+        <p>Same recipe, 798 training and 200 validation traces and five seeds; the probe sees only the hidden state at the end of the question.</p>
+      </div>
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-4">
+          <p class="t-stat">0.033</p>
+          <p>On the 3,425 cohort chunks the chunk probe reaches a pooled AUC of 0.861 against 0.828 for the question-only probe: higher by 0.033 (95% paired interval 0.008 to 0.061), on the same side for every seed (0.032 to 0.035).</p>
+          <p>The rule sealed before training reads this as higher, but neither equivalent within 0.02 nor better by more than 0.02, since the lower bound of 0.008 sits between 0 and 0.02. Under the second judge the difference is 0.064 (0.039 to 0.092), reported beside the primary.</p>
+          <dl class="rows rows--facts">
+            <div><dt>Released probe, chunks minus its question-end read</dt><dd>0.029, -0.003 to 0.064</dd></div>
+            <div><dt>Retrained probes, same comparison</dt><dd>0.083 to 0.206, every interval above 0</dd></div>
+          </dl>
+          <p class="t-small arms__diff">The last two rows read one probe at two points and were computed after the seal, with no reading rule.</p>
+        </div>
+        <figure class="frame rail span-6 start-7">
+          <!--chart:qprobe--><div class="chart-scroll" role="region" tabindex="0" aria-label="Chart of the chunk probe against the question-only probe, scrolls sideways on small screens"><svg viewBox="0 0 560 428" role="img" aria-label="Top: pooled AUC on the 3,425 cohort chunks for the five chunk probes, 0.861 on average, and the five question-only probes trained with the same recipe, 0.828 on average, under the first judge. Bottom: chunk minus question-only probe, seed mean with a 95% paired problem-cluster interval, on an axis with the sealed margin of 0.02 either side of 0 shaded: first judge 0.033 from 0.008 to 0.061; second judge 0.064 from 0.039 to 0.092"><text x="24.0" y="18.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">Pooled AUC, first judge, five seeds each</text><text x="24.0" y="54.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Chunk probe</text><text x="536.0" y="54.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224" text-anchor="end">0.861 mean</text><path d="M312.5 76H344.1" stroke="#2ba0ad" stroke-width="2" stroke-opacity="0.6"/><path d="M333.9 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M343.2 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M344.1 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M312.5 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M338.6 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><text x="24.0" y="118.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Question-only probe</text><text x="536.0" y="118.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224" text-anchor="end">0.828 mean</text><path d="M154.9 140H175.3" stroke="#2ba0ad" stroke-width="2" stroke-opacity="0.6"/><path d="M175.3 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M169.6 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M170.8 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M154.9 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M174.1 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M32 164H528" stroke="#1b2224" stroke-opacity="0.35"/><text x="32.0" y="184.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">0.8</text><text x="280.0" y="184.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">0.85</text><text x="528.0" y="184.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">0.9</text><text x="24.0" y="234.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">Chunk minus question-only, paired 95%</text><rect x="102.9" y="258" width="141.7" height="140" fill="#f0f4f6"/><text x="173.7" y="392.0" font-family="Instrument Sans, sans-serif" font-size="13" fill="#535d61" text-anchor="middle">sealed margin</text><path d="M200.4 298H389.9" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="291.9" cy="298" r="7" fill="#2ba0ad"/><path d="M311.7 362H498.8" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="400.5" cy="362" r="7" fill="#2ba0ad"/><path d="M32 398H528" stroke="#1b2224" stroke-opacity="0.35"/><path d="M173.7 292V316" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M173.7 356V380" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><text x="102.9" y="418.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">-0.02</text><text x="173.7" y="418.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">0</text><text x="244.6" y="418.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">0.02</text><text x="528.0" y="418.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="end">chunk higher</text><g><text x="24.0" y="274.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">First judge, sealed primary</text><text x="536.0" y="274.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224" text-anchor="end">0.033, 0.008 to 0.061</text><text x="24.0" y="338.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Second judge</text><text x="536.0" y="338.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224" text-anchor="end">0.064, 0.039 to 0.092</text></g></svg></div><svg class="chart-phone" viewBox="0 0 300 414" role="img" aria-label="Top: pooled AUC on the 3,425 cohort chunks for the five chunk probes, 0.861 on average, and the five question-only probes trained with the same recipe, 0.828 on average, under the first judge. Bottom: chunk minus question-only probe, seed mean with a 95% paired problem-cluster interval, on an axis with the sealed margin of 0.02 either side of 0 shaded: first judge 0.033 from 0.008 to 0.061; second judge 0.064 from 0.039 to 0.092"><text x="0.0" y="18.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">Pooled AUC, first judge, five seeds each</text><text x="0.0" y="54.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Chunk probe</text><text x="300.0" y="54.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.861 mean</text><path d="M168.1 76H185.7" stroke="#2ba0ad" stroke-width="2" stroke-opacity="0.6"/><path d="M180.0 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M185.2 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M185.7 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M168.1 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M182.6 68V84" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><text x="0.0" y="118.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Question-only probe</text><text x="300.0" y="118.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.828 mean</text><path d="M80.4 140H91.8" stroke="#2ba0ad" stroke-width="2" stroke-opacity="0.6"/><path d="M91.8 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M88.6 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M89.2 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M80.4 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M91.1 132V148" stroke="#2ba0ad" stroke-width="2.5" stroke-linecap="round"/><path d="M12 164H288" stroke="#1b2224" stroke-opacity="0.35"/><text x="12.0" y="184.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">0.8</text><text x="150.0" y="184.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">0.85</text><text x="288.0" y="184.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">0.9</text><text x="0.0" y="220.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">Chunk minus question-only, paired 95%</text><rect x="51.4" y="244" width="78.9" height="140" fill="#f0f4f6"/><text x="90.9" y="378.0" font-family="Instrument Sans, sans-serif" font-size="12" fill="#535d61" text-anchor="middle">sealed margin</text><path d="M105.7 284H211.1" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="156.6" cy="284" r="7" fill="#2ba0ad"/><path d="M167.6 348H271.7" stroke="#2ba0ad" stroke-width="6" stroke-linecap="round"/><circle cx="217.1" cy="348" r="7" fill="#2ba0ad"/><path d="M12 384H288" stroke="#1b2224" stroke-opacity="0.35"/><path d="M90.9 278V302" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M90.9 342V366" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><text x="51.4" y="404.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">-0.02</text><text x="90.9" y="404.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">0</text><text x="130.3" y="404.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="middle">0.02</text><text x="288.0" y="404.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61" text-anchor="end">chunk higher</text><g><text x="0.0" y="260.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">First judge</text><text x="300.0" y="260.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.033, 0.008 to 0.061</text><text x="0.0" y="324.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">Second judge</text><text x="300.0" y="324.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224" text-anchor="end">0.064, 0.039 to 0.092</text></g></svg><!--/chart:qprobe-->
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="early-exit" aria-labelledby="exit-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="exit-h">Early-exit replay on the stored scores. <span class="muted">Released probe, first judge.</span></h2>
+        <p>The paper's rule stops at the first chunk whose probe score exceeds 0.85. We ran it on 484 traces against rules that cannot rank chunks inside a trace.</p>
+      </div>
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-4">
+          <p class="t-stat">0.152 saved</p>
+          <p>Up to the last labeled chunk the rule saves 0.152 (0.124 to 0.185) of the tokens at accuracy 0.715 (0.674 to 0.754). Against a rule fed only the question-end score, at the same saving, no difference is detected, and the interval does not meet the sealed plus or minus 0.02 equivalence.</p>
+          <p>To the end of generation (12% of tokens come after the last labeled chunk) it saves 0.201 (0.166 to 0.241) at accuracy 0.733 against 0.818 with no exit: -0.085 (-0.114 to -0.058), partly from mixing chunk labels with final answers. On R1-Distill-Llama-8B the paper reports about 24% fewer tokens at no loss of accuracy.</p>
+          <dl class="rows rows--facts">
+            <div><dt>Probe minus question-only rule</dt><dd>-0.002, -0.025 to 0.020</dd></div>
+            <div><dt>Probe minus fixed chunk count</dt><dd>-0.001, -0.029 to 0.025</dd></div>
+          </dl>
+          <p class="t-small arms__diff">No exit: 0.727 by the last chunk (352 of 484), 0.818 by the final answer (396); 53 traces end wrong with a right answer, 9 the other way (post hoc).</p>
+        </div>
+        <figure class="frame rail span-6 start-7">
+          <!--chart:exit--><div class="chart-scroll" role="region" tabindex="0" aria-label="Early-exit chart, scrolls sideways on small screens"><svg viewBox="0 0 560 414" role="img" aria-label="A bar for all tokens up to the last labeled chunk, with the share the probe's rule saves at threshold 0.85 marked at its end: 0.152, interval 0.124 to 0.185; a second bar for all tokens to the end of generation: 0.201 saved, 0.166 to 0.241. Below, accuracy differences at the same saving on an axis centred on 0: probe minus question-only rule -0.002 from -0.025 to 0.020; probe minus fixed chunk count -0.001 from -0.029 to 0.025"><g class="lbl"><text x="24.0" y="264.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Probe minus question-only rule</text><text x="536.0" y="264.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224" text-anchor="end">-0.002, -0.025 to 0.020</text><text x="24.0" y="330.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">Probe minus fixed chunk count</text><text x="536.0" y="330.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224" text-anchor="end">-0.001, -0.029 to 0.025</text></g><text x="24.0" y="18.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">Tokens up to the last labeled chunk, threshold 0.85</text><rect x="24" y="44" width="431.2" height="28" rx="4" fill="#e1e7ea" stroke="#1b2224" stroke-opacity="0.35"/><rect x="458.2" y="44" width="77.8" height="28" rx="4" fill="#2ba0ad"/><path d="M441.2 84H472.7M441.2 78V90M472.7 78V90" stroke="#1b2224" stroke-width="2"/><text x="36.0" y="63.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">tokens read</text><text x="24.0" y="90.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.152 saved, 0.124 to 0.185</text><text x="24.0" y="122.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">Tokens to the end of generation, threshold 0.85</text><rect x="24" y="148" width="406.2" height="28" rx="4" fill="#e1e7ea" stroke="#1b2224" stroke-opacity="0.35"/><rect x="433.2" y="148" width="102.8" height="28" rx="4" fill="#2ba0ad"/><path d="M412.6 188H450.8M412.6 182V194M450.8 182V194" stroke="#1b2224" stroke-width="2"/><text x="24.0" y="194.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#1b2224">0.201 saved, 0.166 to 0.241</text><text x="24.0" y="228.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">Accuracy difference at the same saving</text><path d="M126.3 284H404.0" stroke="#9a6c21" stroke-width="6" stroke-linecap="round"/><circle cx="267.2" cy="284" r="7" fill="#9a6c21"/><path d="M102.7 350H432.4" stroke="#9a6c21" stroke-width="6" stroke-linecap="round"/><circle cx="271.7" cy="350" r="7" fill="#9a6c21"/><path d="M32 384H528" stroke="#1b2224" stroke-opacity="0.35"/><path d="M280.0 272V296" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M280.0 338V362" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><path d="M280.0 362V386" stroke="#1b2224" stroke-opacity="0.5" stroke-dasharray="4 5"/><text x="280.0" y="404.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="middle">0</text><text x="32.0" y="404.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61">rule better</text><text x="528.0" y="404.0" font-family="Instrument Sans, sans-serif" font-size="15" fill="#535d61" text-anchor="end">probe better</text></svg></div><svg class="chart-phone" viewBox="0 0 300 202" role="img" aria-label="A bar for all tokens up to the last labeled chunk, with the share the probe's rule saves at threshold 0.85: 0.152, interval 0.124 to 0.185; a second bar for all tokens to the end of generation: 0.201 saved, 0.166 to 0.241"><text x="0.0" y="18.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">Tokens to the last labeled chunk</text><rect x="0" y="44" width="251.4" height="28" rx="4" fill="#e1e7ea" stroke="#1b2224" stroke-opacity="0.35"/><rect x="254.4" y="44" width="45.6" height="28" rx="4" fill="#2ba0ad"/><path d="M244.5 84H262.9M244.5 78V90M262.9 78V90" stroke="#1b2224" stroke-width="2"/><text x="12.0" y="63.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">tokens read</text><text x="0.0" y="90.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">0.152 saved, 0.124 to 0.185</text><text x="0.0" y="122.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#535d61">Tokens to the end of generation</text><rect x="0" y="148" width="236.7" height="28" rx="4" fill="#e1e7ea" stroke="#1b2224" stroke-opacity="0.35"/><rect x="239.7" y="148" width="60.3" height="28" rx="4" fill="#2ba0ad"/><path d="M227.7 188H250.1M227.7 182V194M250.1 182V194" stroke="#1b2224" stroke-width="2"/><text x="0.0" y="194.0" font-family="Instrument Sans, sans-serif" font-size="14" fill="#1b2224">0.201 saved, 0.166 to 0.241</text></svg><!--/chart:exit-->
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2" id="bench" aria-labelledby="bench-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="bench-h">Trace bench. <span class="muted">Open any of the 484 scored traces.</span></h2>
+        </div>
+        <div class="bench ui ui-bench" id="app" aria-busy="true">
+          <div class="bench__controls">
+            <fieldset class="seg">
+              <legend class="t-label">Traces</legend>
+              <label><input type="radio" name="filter" value="mixed" checked> Both classes (144)</label>
+              <label><input type="radio" name="filter" value="all"> All scored (484)</label>
+            </fieldset>
+            <div class="field bench__pick">
+              <label for="trace-select" class="t-label">Trace</label>
+              <select id="trace-select" disabled><option>Loading</option></select>
+            </div>
+            <div class="bench__step">
+              <button class="btn btn--secondary" type="button" id="prev" disabled>Previous trace</button>
+              <button class="btn btn--secondary" type="button" id="next" disabled>Next trace</button>
+            </div>
+          </div>
+          <p class="bench__question" id="bench-question"></p>
+          <div class="scroll-region bench__table" role="region" aria-label="Chunks of the selected trace" tabindex="0">
+            <table>
+              <thead><tr><th scope="col" class="num">Chunk</th><th scope="col" class="num">Ends at token</th><th scope="col">Intermediate answer</th><th scope="col">Label</th><th scope="col" class="num">Probe score</th></tr></thead>
+              <tbody id="chunk-rows"></tbody>
+            </table>
+          </div>
+          <p class="t-small muted" id="redaction-note"></p>
+        </div>
+      </div>
+      <div class="group">
+        <div class="grid grid--top bench__lower ui ui-bench">
+          <div class="span-5 stack-4">
+            <h3>Compare the two orders in this trace</h3>
+            <div class="strip" id="strip" role="img" aria-label="Probe score of each chunk in the selected trace, in chunk order"></div>
+            <div class="compare" id="compare"></div>
+            <div class="play">
+              <button class="btn btn--secondary" type="button" id="play">Play the trace</button>
+              <button class="btn btn--secondary" type="button" id="pause">Pause</button>
+              <button class="btn btn--secondary" type="button" id="step">Step one chunk</button>
+              <p class="t-small muted" id="playstate" aria-live="polite">Ready</p>
+            </div>
+          </div>
+          <div class="span-6 start-7 stack-4">
+            <h3>Export the trace card and its probe scores</h3>
+            <p>The card holds this trace's chunks, both within-trace scores, the data hash and the claim ids; the bundled checker recomputes every score from the saved data.</p>
+            <button class="btn btn--secondary" type="button" id="export" disabled>Download the trace card</button>
+            <p class="t-small muted export-check">Check it with <code>python3 tools/check_export.py &lt;file&gt;</code> from the site folder.</p>
+            <pre class="card-preview" id="card-preview" role="region" tabindex="0" aria-label="Start of the trace card"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="methods" aria-labelledby="methods-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="methods-h">Methods, limits and sources of the study</h2></div>
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <p class="t-label muted">Counts, paper and ours</p>
+          <dl class="rows rows--facts ledger">
+            <div><dt>Paper's test set</dt><dd>495 problems, 4,089 chunks, 8.26 a trace</dd></div>
+            <div><dt>Released traces we labeled</dt><dd>500 traces, 3,562 chunks, 7.15 a trace</dd></div>
+            <div><dt>Scored in the replay</dt><dd>498 traces</dd></div>
+            <div><dt>Within-trace cohort</dt><dd>484 traces, 3,425 chunks</dd></div>
+            <div><dt>Traces with both classes</dt><dd>144, giving 3,892 pairs</dd></div>
+            <div><dt>Judge agrees with math-verify</dt><dd>2,639 of 3,403 chunks</dd></div>
+            <div class="ledger__wide"><dt>Raw judge verdicts, merged</dt><dd>21,754 into 3,562 chunks</dd></div>
+            <div><dt>Clean rerun, same label</dt><dd>3,562 of 3,562 chunks</dd></div>
+            <div class="ledger__wide"><dt>Second implementations, newest</dt><dd>402, 105 and 110 checks</dd></div>
+          </dl>
+          <p class="t-small muted ledger-note">Every number on this page is read from the study's claims file, and each claim points to the result file it came from. The trace card's checker recomputes its scores from the saved data.</p>
+        </div>
+        <div class="span-6 start-7 disclosures">
+          <details><summary><svg class="sum-icon lucide lucide-file-text" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>The partial replay</summary><p>Released-output replay: the paper's released MATH-500 traces and its released MATH-train probe, scored on hidden states we re-extracted from bfloat16 weights on a laptop GPU. Labels were re-made with a local judge and math-verify, because the authors' Gemini labels and hidden states are not released. It is a released-probe replay that approximately matches Table 11 (0.836 against 0.84) and does not reproduce Figure 2's 0.908; the rebuilt padded layout of the released script gives 0.795. The tolerance written before the run, at least 0.828, cannot tell 0.84 from 0.908.</p><p>Brier scores depend on the share of right chunks, so ours and the paper's are not directly comparable. In the paper, Tables 11 to 15 print the same in-distribution diagonal for all five models (MATH 0.84 and 0.03), while Table 1 gives MATH ECE values from 0.03 to 0.13 across them, so the 0.84 may not be specific to this model.</p></details>
+          <details><summary><svg class="sum-icon lucide lucide-flask-conical" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg>The extension</summary><p>Actual local execution under a locally hash-sealed protocol and its amendments. Some control intervals and the padded arm's reading rules were sealed after their point values were known, and the two newest paired intervals were computed after them with no sealed rule. The scoring under both judges and the question-only probe were sealed before they ran; the diagnostics beside them are post hoc. The within-trace AUC pairs only a right and a wrong chunk from the same trace, ties counted one half. Intervals come from problem-cluster resamples; resampling streams 1 and 2 give within-trace intervals of 0.493 to 0.658 and 0.493 to 0.660.</p><p>Hypothesis H1 needed the lower bound of the pair-weighted within-trace interval above 0.5; that bound is 0.491, so H1 is not supported. The trace-weighted lower bound is 0.562, so this is not evidence that the within-trace signal is zero. The interval is wide because pairs crowd into a few traces: 3,892 pairs over 144 traces, a median of 8 and at most 609 a trace, 59% of them in the busiest tenth. The pair weights amount to 22.3 effective traces (design effect 6.46) against 139.9 in the pre-seal simulation's generator, so the half-width is 0.086 against the simulated 0.036. A second implementation recomputed the controls and intervals from the stored scores and labels (89 of 89 checks passed); the judge's 21,754 raw verdicts merge into 3,562 labeled chunks. The gap D meets outcome rule b of the protocol, but because within-trace pairs are 0.13% of all right-versus-wrong pairs, D restates the two AUCs and adds no third result.</p></details>
+          <details><summary><svg class="sum-icon lucide lucide-app-window" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 4v4"/><path d="M2 8h20"/><path d="M6 4v4"/></svg>The application</summary><p>The bench reads the saved per-chunk scores and labels; it runs no model. Its trace card is checked by <code>tools/check_export.py</code>, which recomputes both within-trace scores from the saved data.</p></details>
+          <details><summary><svg class="sum-icon lucide lucide-triangle-exclamation-point" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>Methods and limits</summary><p>One model, one dataset, one released probe and one sampled trace per problem, so what the pooled number gains over the within-trace one is between-trace (trace-constant) signal, and these data cannot say what makes it up. The paper's early-exit figure uses a larger model; its rule was replayed here on this model's stored scores only, up to the last labeled chunk. Within-trace evidence comes from 144 of 484 traces.</p><p>The judge's segmentation decides which traces are mixed. It gives 7.15 chunks per trace against the paper's 8.26, about 13% fewer, the clearest sign that it differs from the authors', and a second judge moves it far: only 101 of the 144 mixed traces stay mixed. A rule relabel labels only 650 of 3,425 chunks and leaves 20 mixed traces, too few to score. Label noise is not bounded by either judge.</p></details>
+          <details><summary><svg class="sum-icon lucide lucide-repeat" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>Retrained probes, second judge and reruns</summary><p>The bar item of more seeds than the paper is met: five fresh probe trainings, seeds 0 to 4. The three resampling streams are bootstrap streams, not model seeds, and the judge runs at temperature 0. Read at the end of the question, the retrained probes give a pooled AUC of 0.725 on average but 0.657 to 0.779 across seeds, against 0.809 for the released probe (point values, descriptive).</p><p>The first second implementation of the retraining failed 1 of 200 checks: training trace 411 has one chunk with neither a math-verify decision nor a judge verdict, which the sealed code leaves unlabeled. Corrected, it passed 201 of 201 checks with 6 of 6 planted corruptions rejected; a downstream rerun of training and analysis from the stored labels and features matched on 298 of 298 fields with byte-identical probes.</p><p>Second implementations recomputed the scoring under both judges (402 of 402 checks, 7 of 7 planted corruptions rejected), the question-only probe comparison (105 of 105, 8 of 8) and the post hoc diagnostics (110 of 110, 7 of 7). Downstream reruns in a fresh environment, from the stored labels, features and probes, matched on 1,149, 228 and 132 fields with a largest difference of 0.0, and the five question-only probes retrained byte-identical.</p><p>The second-judge arm ran to exit 0. Its run record was written outside the launcher after the launcher's chain shell had been stopped while the score phase kept running; a relaunch was refused with exit 2 because its label phase had already finished, and that exit-2 record is kept aside unedited. One of 1,044 second-judge windows failed.</p></details><details><summary><svg class="sum-icon lucide lucide-layers" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg>Two feature layouts</summary><div class="arms-wrap" role="region" tabindex="0" aria-label="Both feature layouts side by side"><table class="arms"><thead><tr><th scope="col">Released probe</th><th scope="col">Last real token</th><th scope="col">Rebuilt padded layout</th></tr></thead><tbody><tr><th scope="row">Within trace, per pair</th><td>0.587 <span>0.491 to 0.662</span></td><td>0.573 <span>0.5004 to 0.645</span></td></tr><tr><th scope="row">Within trace, per trace</th><td>0.620 <span>0.562 to 0.678</span></td><td>0.624 <span>0.568 to 0.680</span></td></tr><tr><th scope="row">Pooled</th><td>0.838 <span>0.810 to 0.862</span></td><td>0.796 <span>0.763 to 0.825</span></td></tr><tr><th scope="row">Pooled minus within</th><td>0.251 <span>0.168 to 0.352</span></td><td>0.223 <span>0.148 to 0.299</span></td></tr></tbody></table></div><p>Padded minus last real token, paired, 95% intervals: per pair -0.014 (-0.069 to 0.054), per trace 0.004 (-0.053 to 0.062), pooled -0.042 (-0.061 to -0.024).</p><p>Features in the main arm are read at each prompt's last real token. The second arm rebuilds one reading of the batch layout in the released get_representation.sh: batches of 64 prompts, left padding, no attention mask, the state read at the last position (the README's example uses batches of 16, so this is not shown to be the layout behind the released probe). On the 484 cohort traces its pair-weighted within-trace AUC is 0.573 (95% interval 0.5004 to 0.645). The arm's sealed reading rule 1 is triggered first, because that lower bound is above 0.5; the trigger is fragile, since the second implementation's own resampling stream gives 0.5012 and the bound touches chance, so it is not read as a change between layouts. Paired on the same resamples, padded minus last real token is -0.014 (-0.069 to 0.054) per pair and 0.004 (-0.053 to 0.062) per trace, so no difference is detected, and -0.042 (-0.061 to -0.024) pooled. A second implementation recomputed every padded number from the raw scores (129 of 129 checks). In a clean rerun from a fresh environment, the analysis matched on 125 of 125 fields, and a sealed random 20 of the 144 mixed traces were extracted again: 1 of 20 gave bit-equal scores, the largest chunk score difference was 0.015, and both AUCs agree within 0.0025, inside the 0.005 tolerance, so the result is within tolerance, not exact. The differences come from the extractor's cache of pad tokens, whose block split depends on which traces ran earlier in the same process. The full 12.2-hour re-extraction was not repeated.</p></details>
+          <details><summary><svg class="sum-icon lucide lucide-list-checks" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></svg>Evidence</summary><div class="claim-list" role="region" tabindex="0" aria-label="Claims with their evidence"><ul id="claim-list"></ul></div></details>
+          <details><summary><svg class="sum-icon lucide lucide-book-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg>Sources and licences</summary><ul>
+            <li>Paper: Zhang, Chen, Pan, Zhao, Panda, Li and He, "Reasoning Models Know When They're Right: Probing Hidden States for Self-Verification", COLM 2025, <a class="link" href="https://arxiv.org/abs/2504.05419v1">arXiv 2504.05419</a>.</li>
+            <li>Model: <a class="link" href="https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B">DeepSeek-R1-Distill-Qwen-1.5B</a>, MIT licence.</li>
+            <li>Questions: MATH-500, a subset of the MATH test set (Hendrycks et al.), MIT licence.</li>
+            <li>The authors' code and released files carry no licence, so none of their code is copied here.</li>
+            <li>Page kit: tasteskill (MIT). Icons: Lucide (ISC). Typefaces: Instrument Serif and Instrument Sans (SIL Open Font License).</li>
+          </ul></details>
+          <details><summary><svg class="sum-icon lucide lucide-eye-off" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></svg>Redaction of model text</summary><p id="redaction-detail">Intermediate answers shown on the bench are model output.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Open a trace on the bench</h2>
+        <p>Pick any of the 484 scored traces and export its card.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="#bench">Inspect a trace<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top">Within-trace check</a>
+          <p class="footer__lede">A re-test of a released self-verification probe on its released traces.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Paper</h3><ul><li><a href="#paper">Method</a></li><li><a href="#reproduction">Replay</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Study</h3><ul><li><a href="#study">Within trace</a></li><li><a href="#bench">Bench</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Sources</h3><ul><li><a href="#methods">Methods</a></li><li><a href="https://arxiv.org/abs/2504.05419v1">arXiv</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Data</h3><ul><li><a href="data.json">Saved traces</a></li><li><a href="#bench">Trace card</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <p>The viewer uses a saved projection. The historical checkpoint byte pin could not be recovered. A separately released probe was converted with all four tensor values preserved. The original pin and study results remain unchanged.</p>
+        <p>Built by Harsh Kashyap with Claude Code assistance.</p>
+        <p>An independent study of "Reasoning Models Know When They're Right" (Zhang et al., COLM 2025); not affiliated with or endorsed by its authors.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!--HERO_TRACE-->
+<script type="module" src="/src/main.ts"></script>
+<script type="module" src="/kit/system.js"></script>
+<script type="module" src="/kit/motion/motion.js"></script>
+<script type="module" src="/kit/layout/layout.js"></script>
+</body>
+</html>

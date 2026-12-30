@@ -1,0 +1,18 @@
+{
+ "ran": true,
+ "run": "a12-question-probe-1",
+ "command": "cd $PKG/../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- $PKG/environment/.venv/bin/python $PKG/scripts/run_amendment11_12.py --arm a12 --run a12-question-probe-1",
+ "queued": "2026-12-13T13:21:31+0530",
+ "started": "2026-12-13T13:21:31+05:30",
+ "finished": "2026-12-13T13:23:31+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/a12-question-probe-1/amendment-12.json",
+  "results/a12-question-probe-1/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "a12.json.gz"
+ ],
+ "amendment": "AMENDMENT-12.md"
+}

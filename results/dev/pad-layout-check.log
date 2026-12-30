@@ -1,0 +1,11 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+./src/probe.py:14: RuntimeWarning: divide by zero encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: overflow encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: invalid value encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+{"id": 28, "prompts": 8, "batch_tokens": 1860, "token_lengths": [496, 776, 869, 1450, 1552, 1676, 1798, 1860], "pads": [1364, 1084, 991, 410, 308, 184, 62, 0], "max_abs_state_diff": 0.5, "state_scale": 94.0, "cosine_min": 0.9999527931213379, "max_abs_prob_diff": 0.0017600059509277344, "seconds_batched": 13.56, "seconds_cached": 14.1}
+{"id": 367, "prompts": 9, "batch_tokens": 1977, "token_lengths": [421, 629, 792, 1020, 1161, 1408, 1523, 1878, 1977], "pads": [1556, 1348, 1185, 957, 816, 569, 454, 99, 0], "max_abs_state_diff": 1.0, "state_scale": 88.5, "cosine_min": 0.999945342540741, "max_abs_prob_diff": 0.002323746681213379, "seconds_batched": 15.26, "seconds_cached": 13.19}
+{"id": 337, "prompts": 7, "batch_tokens": 2722, "token_lengths": [623, 1295, 1546, 1785, 1967, 2085, 2722], "pads": [2099, 1427, 1176, 937, 755, 637, 0], "max_abs_state_diff": 0.5, "state_scale": 104.5, "cosine_min": 0.9999588131904602, "max_abs_prob_diff": 0.012973964214324951, "seconds_batched": 16.96, "seconds_cached": 13.01}
+{"id": 94, "chunk": 32, "prompt_tokens": 16324, "pads": 8000, "seconds_pad_cache": 6.22, "seconds_prompt": 37.37, "prompt_tokens_per_second": 436.8}

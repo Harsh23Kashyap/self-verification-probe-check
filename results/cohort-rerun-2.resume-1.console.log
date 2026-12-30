@@ -1,0 +1,5 @@
+score phase resume 2026-12-10T23:32:04+0530; scores.jsonl lines before:      203
+{"run": "cohort-rerun-2", "phase": "score", "outputs": ["analysis-all.json", "analysis-cohort.json", "features", "labels.jsonl", "progress.jsonl", "receipts", "scores.jsonl"]}
+exit 0 2026-12-11T00:43:19+0530
+{"matched": true, "differences": 0, "compared": 67}
+compare exit 0 2026-12-11T00:43:19+0530

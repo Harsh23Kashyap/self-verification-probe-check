@@ -1,0 +1,1518 @@
+{
+ "validator": "validate/validate_amendment9_10.py --selftest",
+ "scope": "code self-test on the pre-seal dry-run files (cohort-run-4 as both judges; a probe trained on the test set). Not a validation of AMENDMENT-9 or AMENDMENT-10: no second-judge or MATH-train output existed when this ran.",
+ "inputs": {
+  "private/scratch-a9a10dry/a9.json": "feeef8b09a2ca5439cc2b4f9768265989a9530c901fbf43c6bb27638c10c50b4",
+  "private/scratch-a9a10dry/a10.json": "50b145ca206c515e9bbbd8a4bacef38233c0e15f847d080e79757e5d318fa645",
+  "results/cohort-run-4/scores.jsonl": "66e68e5efb638ab06be18c9077c2200aa15c731e2789fe4b92a9914e6db3622c",
+  "results/cohort-run-4/labels.jsonl": "068007d3cf6dfea6723c569c9d7dc41a52ddb77f1da42f6e4ccdd002bf77d361"
+ },
+ "bound_tolerance": 0.05,
+ "passed": true,
+ "checks": [
+  {
+   "name": "seal AMENDMENT-10.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal AMENDMENT-9.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal scripts/amend10_train_eval.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal scripts/amend9_10_stats.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal scripts/amend9_analysis.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal scripts/judge_amend9_10.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal scripts/label_amend9_10.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal scripts/launch_amendment9_10.sh",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal scripts/run_amendment9_10.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal tests/test_amendment9_10.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a9: judge-2 labels cover every one of the 486 cohort ids",
+   "ok": true,
+   "detail": "486 cohort rows"
+  },
+  {
+   "name": "a9 judge2: merge rule reproduces every labels.jsonl label list",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "a9 judge2: scores.jsonl labels equal labels.jsonl and lengths agree",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "a9 judge2: every trace with a label is scored",
+   "ok": true,
+   "detail": "unscored []"
+  },
+  {
+   "name": "a9: probe file hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a9 judge2: frozen released probe reproduces every stored score",
+   "ok": true,
+   "detail": "max abs diff 6.45e-07, missing features []"
+  },
+  {
+   "name": "a9: same questions and raw chunking as judge 1 on every cohort trace",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a9 mixed judge1",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 mixed judge2",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 mixed judge1_mixed_still_mixed",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 mixed judge2_only",
+   "ok": true,
+   "detail": "report 0 recomputed 0 tol 0"
+  },
+  {
+   "name": "a9 mixed judge1_only",
+   "ok": true,
+   "detail": "report 0 recomputed 0 tol 0"
+  },
+  {
+   "name": "a9 merge points answered_by_both",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a9 merge points answered_by_judge1_only",
+   "ok": true,
+   "detail": "report 0 recomputed 0 tol 0"
+  },
+  {
+   "name": "a9 merge points answered_by_judge2_only",
+   "ok": true,
+   "detail": "report 0 recomputed 0 tol 0"
+  },
+  {
+   "name": "a9 merge points label_agreement_where_both",
+   "ok": true,
+   "detail": "report 1.0 recomputed 1.0 tol 1e-12"
+  },
+  {
+   "name": "a9 judge2 failed windows",
+   "ok": true,
+   "detail": "report 0 recomputed 0 tol 0"
+  },
+  {
+   "name": "a9 judge2 windows",
+   "ok": true,
+   "detail": "report 1044 recomputed 1044 tol 0"
+  },
+  {
+   "name": "a9 union unit size",
+   "ok": true,
+   "detail": "report 486 recomputed 486 tol 0"
+  },
+  {
+   "name": "a9 point judge1 pooled_auc",
+   "ok": true,
+   "detail": "report 0.8376765919710768 recomputed 0.8376765919710768 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge1 within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.5868448098663926 recomputed 0.5868448098663926 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge1 within_auc_traces",
+   "ok": true,
+   "detail": "report 0.6203947756166197 recomputed 0.6203947756166197 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge1 pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.25083178210468415 recomputed 0.25083178210468415 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge1 n_traces",
+   "ok": true,
+   "detail": "report 486 recomputed 486 tol 0"
+  },
+  {
+   "name": "a9 point judge1 n_chunks",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a9 point judge1 positive_rate",
+   "ok": true,
+   "detail": "report 0.5080291970802919 recomputed 0.5080291970802919 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge1 traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 point judge1 within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a9 point judge1 all_pairs",
+   "ok": true,
+   "detail": "report 2931900 recomputed 2931900 tol 0"
+  },
+  {
+   "name": "a9 point judge2 pooled_auc",
+   "ok": true,
+   "detail": "report 0.8376765919710768 recomputed 0.8376765919710768 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge2 within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.5868448098663926 recomputed 0.5868448098663926 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge2 within_auc_traces",
+   "ok": true,
+   "detail": "report 0.6203947756166197 recomputed 0.6203947756166197 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge2 pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.25083178210468415 recomputed 0.25083178210468415 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge2 n_traces",
+   "ok": true,
+   "detail": "report 486 recomputed 486 tol 0"
+  },
+  {
+   "name": "a9 point judge2 n_chunks",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a9 point judge2 positive_rate",
+   "ok": true,
+   "detail": "report 0.5080291970802919 recomputed 0.5080291970802919 tol 1e-12"
+  },
+  {
+   "name": "a9 point judge2 traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 point judge2 within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a9 point judge2 all_pairs",
+   "ok": true,
+   "detail": "report 2931900 recomputed 2931900 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset n",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 pooled_auc",
+   "ok": true,
+   "detail": "report 0.7407946876412216 recomputed 0.7407946876412216 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.5868448098663926 recomputed 0.5868448098663926 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 within_auc_traces",
+   "ok": true,
+   "detail": "report 0.6203947756166197 recomputed 0.6203947756166197 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.15394987777482894 recomputed 0.15394987777482894 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 n_traces",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 n_chunks",
+   "ok": true,
+   "detail": "report 1493 recomputed 1493 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 positive_rate",
+   "ok": true,
+   "detail": "report 0.4012056262558607 recomputed 0.4012056262558607 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge1 all_pairs",
+   "ok": true,
+   "detail": "report 535506 recomputed 535506 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 pooled_auc",
+   "ok": true,
+   "detail": "report 0.7407946876412216 recomputed 0.7407946876412216 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.5868448098663926 recomputed 0.5868448098663926 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 within_auc_traces",
+   "ok": true,
+   "detail": "report 0.6203947756166197 recomputed 0.6203947756166197 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.15394987777482894 recomputed 0.15394987777482894 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 n_traces",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 n_chunks",
+   "ok": true,
+   "detail": "report 1493 recomputed 1493 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 positive_rate",
+   "ok": true,
+   "detail": "report 0.4012056262558607 recomputed 0.4012056262558607 tol 1e-12"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a9 mixed-subset point judge2 all_pairs",
+   "ok": true,
+   "detail": "report 535506 recomputed 535506 tol 0"
+  },
+  {
+   "name": "a9 boot judge1 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.8114464466249506 recomputed 0.8118236040108819 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge1 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.8604515500145219 recomputed 0.8606368540066284 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge1 within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.5028827614172031 recomputed 0.4933312745369483 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge1 within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.6553594927883568 recomputed 0.6573472268715299 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge1 within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.566665774826393 recomputed 0.563916256232763 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge1 within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.6691223912229916 recomputed 0.6755938315859351 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge1 pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report 0.17434310601934908 recomputed 0.17297735326796393 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge1 pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.3368022578953447 recomputed 0.35599016477010387 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.8114464466249506 recomputed 0.8118236040108819 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.8604515500145219 recomputed 0.8606368540066284 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2 within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.5028827614172031 recomputed 0.4933312745369483 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2 within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.6553594927883568 recomputed 0.6573472268715299 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2 within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.566665774826393 recomputed 0.563916256232763 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2 within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.6691223912229916 recomputed 0.6755938315859351 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2 pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report 0.17434310601934908 recomputed 0.17297735326796393 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2 pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.3368022578953447 recomputed 0.35599016477010387 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2_minus_judge1 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.0 recomputed 0.0 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2_minus_judge1 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.0 recomputed 0.0 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2_minus_judge1 within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.0 recomputed 0.0 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2_minus_judge1 within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.0 recomputed 0.0 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2_minus_judge1 within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.0 recomputed 0.0 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2_minus_judge1 within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.0 recomputed 0.0 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2_minus_judge1 pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report 0.0 recomputed 0.0 tol 0.05"
+  },
+  {
+   "name": "a9 boot judge2_minus_judge1 pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.0 recomputed 0.0 tol 0.05"
+  },
+  {
+   "name": "a9 selftest: judge2 minus judge1 is exactly 0 when both judges are the same run",
+   "ok": true,
+   "detail": "report 0.0 recomputed 0.0 tol 0"
+  },
+  {
+   "name": "a10: five seed probes 0 to 4",
+   "ok": true,
+   "detail": "[0, 1, 2, 3, 4]"
+  },
+  {
+   "name": "a10 split train traces",
+   "ok": true,
+   "detail": "report 398 recomputed 398 tol 0"
+  },
+  {
+   "name": "a10 split train chunks",
+   "ok": true,
+   "detail": "report 2724 recomputed 2724 tol 0"
+  },
+  {
+   "name": "a10 split train positive rate (float32 mean)",
+   "ok": true,
+   "detail": "report 0.5315712094306946 recomputed 0.5315712187958884 tol 1e-07"
+  },
+  {
+   "name": "a10 split val traces",
+   "ok": true,
+   "detail": "report 100 recomputed 100 tol 0"
+  },
+  {
+   "name": "a10 split val chunks",
+   "ok": true,
+   "detail": "report 838 recomputed 838 tol 0"
+  },
+  {
+   "name": "a10 split val positive rate (float32 mean)",
+   "ok": true,
+   "detail": "report 0.430787593126297 recomputed 0.4307875894988067 tol 1e-07"
+  },
+  {
+   "name": "a10: train and val share no trace",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a10 eval traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "a10: released probe on stored features reproduces cohort-run-4 scores",
+   "ok": true,
+   "detail": "0.00e+00"
+  },
+  {
+   "name": "a10 released point pooled_auc",
+   "ok": true,
+   "detail": "report 0.8376765919710768 recomputed 0.8376765919710768 tol 1e-06"
+  },
+  {
+   "name": "a10 released point within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.5868448098663926 recomputed 0.5868448098663926 tol 1e-06"
+  },
+  {
+   "name": "a10 released point within_auc_traces",
+   "ok": true,
+   "detail": "report 0.6203947756166197 recomputed 0.6203947756166197 tol 1e-06"
+  },
+  {
+   "name": "a10 released point pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.25083178210468415 recomputed 0.25083178210468415 tol 1e-06"
+  },
+  {
+   "name": "a10 released point n_traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "a10 released point n_chunks",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a10 released point positive_rate",
+   "ok": true,
+   "detail": "report 0.5080291970802919 recomputed 0.5080291970802919 tol 1e-06"
+  },
+  {
+   "name": "a10 released point traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a10 released point within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a10 released point all_pairs",
+   "ok": true,
+   "detail": "report 2931900 recomputed 2931900 tol 0"
+  },
+  {
+   "name": "a10 released point question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8086189842764078 recomputed 0.8086189842764078 tol 1e-06"
+  },
+  {
+   "name": "a10 seed0 point pooled_auc",
+   "ok": true,
+   "detail": "report 0.881549507145537 recomputed 0.881549507145537 tol 1e-06"
+  },
+  {
+   "name": "a10 seed0 point within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.6731757451181911 recomputed 0.6731757451181911 tol 1e-06"
+  },
+  {
+   "name": "a10 seed0 point within_auc_traces",
+   "ok": true,
+   "detail": "report 0.6905073681371562 recomputed 0.6905073681371562 tol 1e-06"
+  },
+  {
+   "name": "a10 seed0 point pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.20837376202734592 recomputed 0.20837376202734592 tol 1e-06"
+  },
+  {
+   "name": "a10 seed0 point n_traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "a10 seed0 point n_chunks",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a10 seed0 point positive_rate",
+   "ok": true,
+   "detail": "report 0.5080291970802919 recomputed 0.5080291970802919 tol 1e-06"
+  },
+  {
+   "name": "a10 seed0 point traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a10 seed0 point within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a10 seed0 point all_pairs",
+   "ok": true,
+   "detail": "report 2931900 recomputed 2931900 tol 0"
+  },
+  {
+   "name": "a10 seed0 point question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8131634776083768 recomputed 0.8131634776083768 tol 1e-06"
+  },
+  {
+   "name": "a10 seed1 point pooled_auc",
+   "ok": true,
+   "detail": "report 0.9067543231351683 recomputed 0.9067543231351683 tol 1e-06"
+  },
+  {
+   "name": "a10 seed1 point within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.7569373072970196 recomputed 0.7569373072970196 tol 1e-06"
+  },
+  {
+   "name": "a10 seed1 point within_auc_traces",
+   "ok": true,
+   "detail": "report 0.7355293249886105 recomputed 0.7355293249886105 tol 1e-06"
+  },
+  {
+   "name": "a10 seed1 point pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.14981701583814877 recomputed 0.14981701583814877 tol 1e-06"
+  },
+  {
+   "name": "a10 seed1 point n_traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "a10 seed1 point n_chunks",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a10 seed1 point positive_rate",
+   "ok": true,
+   "detail": "report 0.5080291970802919 recomputed 0.5080291970802919 tol 1e-06"
+  },
+  {
+   "name": "a10 seed1 point traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a10 seed1 point within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a10 seed1 point all_pairs",
+   "ok": true,
+   "detail": "report 2931900 recomputed 2931900 tol 0"
+  },
+  {
+   "name": "a10 seed1 point question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8047539138442648 recomputed 0.8047539138442648 tol 1e-06"
+  },
+  {
+   "name": "a10 seed2 point pooled_auc",
+   "ok": true,
+   "detail": "report 0.9050646338551792 recomputed 0.9050646338551792 tol 1e-06"
+  },
+  {
+   "name": "a10 seed2 point within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.7384378211716341 recomputed 0.7384378211716341 tol 1e-06"
+  },
+  {
+   "name": "a10 seed2 point within_auc_traces",
+   "ok": true,
+   "detail": "report 0.7143873668569507 recomputed 0.7143873668569507 tol 1e-06"
+  },
+  {
+   "name": "a10 seed2 point pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.16662681268354507 recomputed 0.16662681268354507 tol 1e-06"
+  },
+  {
+   "name": "a10 seed2 point n_traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "a10 seed2 point n_chunks",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a10 seed2 point positive_rate",
+   "ok": true,
+   "detail": "report 0.5080291970802919 recomputed 0.5080291970802919 tol 1e-06"
+  },
+  {
+   "name": "a10 seed2 point traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a10 seed2 point within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a10 seed2 point all_pairs",
+   "ok": true,
+   "detail": "report 2931900 recomputed 2931900 tol 0"
+  },
+  {
+   "name": "a10 seed2 point question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8065298952897438 recomputed 0.8065298952897438 tol 1e-06"
+  },
+  {
+   "name": "a10 seed3 point pooled_auc",
+   "ok": true,
+   "detail": "report 0.9011337358027218 recomputed 0.9011337358027218 tol 1e-06"
+  },
+  {
+   "name": "a10 seed3 point within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.7348406988694759 recomputed 0.7348406988694759 tol 1e-06"
+  },
+  {
+   "name": "a10 seed3 point within_auc_traces",
+   "ok": true,
+   "detail": "report 0.7194274704715666 recomputed 0.7194274704715666 tol 1e-06"
+  },
+  {
+   "name": "a10 seed3 point pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.16629303693324593 recomputed 0.16629303693324593 tol 1e-06"
+  },
+  {
+   "name": "a10 seed3 point n_traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "a10 seed3 point n_chunks",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a10 seed3 point positive_rate",
+   "ok": true,
+   "detail": "report 0.5080291970802919 recomputed 0.5080291970802919 tol 1e-06"
+  },
+  {
+   "name": "a10 seed3 point traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a10 seed3 point within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a10 seed3 point all_pairs",
+   "ok": true,
+   "detail": "report 2931900 recomputed 2931900 tol 0"
+  },
+  {
+   "name": "a10 seed3 point question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.814531191377605 recomputed 0.814531191377605 tol 1e-06"
+  },
+  {
+   "name": "a10 seed4 point pooled_auc",
+   "ok": true,
+   "detail": "report 0.9053409052150483 recomputed 0.9053409052150483 tol 1e-06"
+  },
+  {
+   "name": "a10 seed4 point within_auc_pairs",
+   "ok": true,
+   "detail": "report 0.7535971223021583 recomputed 0.7535971223021583 tol 1e-06"
+  },
+  {
+   "name": "a10 seed4 point within_auc_traces",
+   "ok": true,
+   "detail": "report 0.7190386186700951 recomputed 0.7190386186700951 tol 1e-06"
+  },
+  {
+   "name": "a10 seed4 point pooled_minus_within",
+   "ok": true,
+   "detail": "report 0.15174378291289004 recomputed 0.15174378291289004 tol 1e-06"
+  },
+  {
+   "name": "a10 seed4 point n_traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "a10 seed4 point n_chunks",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a10 seed4 point positive_rate",
+   "ok": true,
+   "detail": "report 0.5080291970802919 recomputed 0.5080291970802919 tol 1e-06"
+  },
+  {
+   "name": "a10 seed4 point traces_with_both_classes",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "a10 seed4 point within_pairs",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892 tol 0"
+  },
+  {
+   "name": "a10 seed4 point all_pairs",
+   "ok": true,
+   "detail": "report 2931900 recomputed 2931900 tol 0"
+  },
+  {
+   "name": "a10 seed4 point question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8080708755414577 recomputed 0.8080708755414577 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds pooled_auc mean",
+   "ok": true,
+   "detail": "report 0.8999686210307309 recomputed 0.8999686210307309 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds pooled_auc min",
+   "ok": true,
+   "detail": "report 0.881549507145537 recomputed 0.881549507145537 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds pooled_auc max",
+   "ok": true,
+   "detail": "report 0.9067543231351683 recomputed 0.9067543231351683 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds pooled_auc sd (ddof 0 or 1)",
+   "ok": true,
+   "detail": "report 0.010505924350834486 ddof0 0.009396784405974504 ddof1 0.010505924350834486"
+  },
+  {
+   "name": "a10 across seeds within_auc_pairs mean",
+   "ok": true,
+   "detail": "report 0.7313977389516958 recomputed 0.7313977389516958 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds within_auc_pairs min",
+   "ok": true,
+   "detail": "report 0.6731757451181911 recomputed 0.6731757451181911 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds within_auc_pairs max",
+   "ok": true,
+   "detail": "report 0.7569373072970196 recomputed 0.7569373072970196 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds within_auc_pairs sd (ddof 0 or 1)",
+   "ok": true,
+   "detail": "report 0.03389800683304935 ddof0 0.03031929903218029 ddof1 0.03389800683304935"
+  },
+  {
+   "name": "a10 across seeds within_auc_traces mean",
+   "ok": true,
+   "detail": "report 0.7157780298248758 recomputed 0.7157780298248758 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds within_auc_traces min",
+   "ok": true,
+   "detail": "report 0.6905073681371562 recomputed 0.6905073681371562 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds within_auc_traces max",
+   "ok": true,
+   "detail": "report 0.7355293249886105 recomputed 0.7355293249886105 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds within_auc_traces sd (ddof 0 or 1)",
+   "ok": true,
+   "detail": "report 0.016237332007766808 ddof0 0.01452311125703989 ddof1 0.016237332007766808"
+  },
+  {
+   "name": "a10 across seeds pooled_minus_within mean",
+   "ok": true,
+   "detail": "report 0.16857088207903514 recomputed 0.16857088207903514 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds pooled_minus_within min",
+   "ok": true,
+   "detail": "report 0.14981701583814877 recomputed 0.14981701583814877 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds pooled_minus_within max",
+   "ok": true,
+   "detail": "report 0.20837376202734592 recomputed 0.20837376202734592 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds pooled_minus_within sd (ddof 0 or 1)",
+   "ok": true,
+   "detail": "report 0.023601355902948967 ddof0 0.021109694464063928 ddof1 0.023601355902948967"
+  },
+  {
+   "name": "a10 across seeds question_only_pooled_auc mean",
+   "ok": true,
+   "detail": "report 0.8094098707322896 recomputed 0.8094098707322896 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds question_only_pooled_auc min",
+   "ok": true,
+   "detail": "report 0.8047539138442648 recomputed 0.8047539138442648 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds question_only_pooled_auc max",
+   "ok": true,
+   "detail": "report 0.814531191377605 recomputed 0.814531191377605 tol 1e-06"
+  },
+  {
+   "name": "a10 across seeds question_only_pooled_auc sd (ddof 0 or 1)",
+   "ok": true,
+   "detail": "report 0.004245073348784047 ddof0 0.0037969090309415213 ddof1 0.004245073348784047"
+  },
+  {
+   "name": "a10 boot released pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.8120733156348612 recomputed 0.809285158702394 tol 0.05"
+  },
+  {
+   "name": "a10 boot released pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.8597894115772324 recomputed 0.861371574735436 tol 0.05"
+  },
+  {
+   "name": "a10 boot released within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.5016841448086572 recomputed 0.5041058756741413 tol 0.05"
+  },
+  {
+   "name": "a10 boot released within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.6329308879170169 recomputed 0.6550636360479536 tol 0.05"
+  },
+  {
+   "name": "a10 boot released within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.563771380584074 recomputed 0.5603273530721128 tol 0.05"
+  },
+  {
+   "name": "a10 boot released within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.6817118762797332 recomputed 0.6810599134376373 tol 0.05"
+  },
+  {
+   "name": "a10 boot released pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report 0.18538263571505406 recomputed 0.17893704393872015 tol 0.05"
+  },
+  {
+   "name": "a10 boot released pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.34756199379825053 recomputed 0.33688605029924323 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.8636024723901199 recomputed 0.8591638307856483 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.899225930211355 recomputed 0.9025863406696886 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0 within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.6458166851042861 recomputed 0.6219536892918726 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0 within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7069733605995473 recomputed 0.7218788087957286 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0 within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.6450793343805477 recomputed 0.6317889420428869 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0 within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7302875519790887 recomputed 0.7400725622477121 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0 pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report 0.1656443767219723 recomputed 0.15505555639755594 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0 pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.24473532356111957 recomputed 0.2630929331280565 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.8882940527609955 recomputed 0.8871812438590986 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.921519886903423 recomputed 0.9250680757919694 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1 within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.7294419342115112 recomputed 0.7043448740782741 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1 within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7860348537201309 recomputed 0.7973553432402142 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1 within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.699024219608119 recomputed 0.6916892805595982 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1 within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.771013822195356 recomputed 0.7782780301100425 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1 pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report 0.1127006819120502 recomputed 0.10555417188105687 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1 pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.18240314437604246 recomputed 0.20164766800063386 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.8881058792501579 recomputed 0.8863608409803425 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.9188975435081139 recomputed 0.9223797873237568 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2 within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.7115539290087576 recomputed 0.6836377521688931 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2 within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7669593606718094 recomputed 0.7799879144031332 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2 within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.6784503456451629 recomputed 0.6703792514856665 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2 within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.746920566123528 recomputed 0.758888457103782 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2 pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report 0.13620701939477084 recomputed 0.1223548290329692 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2 pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.2032449190125621 recomputed 0.22134174250302524 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.8821404323842336 recomputed 0.8807256090120212 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.9161889116942079 recomputed 0.920118574248849 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3 within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.7043304428299102 recomputed 0.6839127690423218 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3 within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7582624619631709 recomputed 0.7736200130208603 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3 within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.6639559929965765 recomputed 0.6727447498516184 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3 within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7612440198814687 recomputed 0.7675604561872758 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3 pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report 0.13160215554816931 recomputed 0.1225409692593947 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3 pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.20192829707243673 recomputed 0.21530036838105118 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.8875209935160899 recomputed 0.8863367507307423 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.9190960624854032 recomputed 0.9227424894507684 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4 within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.7260256714910619 recomputed 0.6954986481078105 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4 within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7798332435065095 recomputed 0.7939334554444262 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4 within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.6781517343157686 recomputed 0.677020403064414 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4 within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.751134533630016 recomputed 0.7675207810255862 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4 pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report 0.1167491348269841 recomputed 0.10930477487404663 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4 pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.1846819722061935 recomputed 0.20961834792782796 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0_minus_released pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.036550208346001214 recomputed 0.03384975308202813 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0_minus_released pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.056678386359585484 recomputed 0.05454511792389733 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0_minus_released within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.030433794622734794 recomputed 0.02630304342097454 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0_minus_released within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.15808091479705633 recomputed 0.1581744126231992 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0_minus_released within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.03379940736020218 recomputed 0.02124305471745276 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0_minus_released within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.11752528633464085 recomputed 0.11570299206359537 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0_minus_released pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report -0.10751838011166447 recomputed -0.11515494641681676 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed0_minus_released pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report 0.016369751466749637 recomputed 0.016645670733578498 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1_minus_released pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.05708687137127136 recomputed 0.05679251203070016 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1_minus_released pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.08500611585481792 recomputed 0.08334283365609059 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1_minus_released within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.10683480446443765 recomputed 0.10214854103570904 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1_minus_released within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.24432156803877034 recomputed 0.25798742009249126 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1_minus_released within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.0688604518483203 recomputed 0.05715058929244525 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1_minus_released within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.1691977079413179 recomputed 0.1748680025856888 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1_minus_released pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report -0.16983913229207723 recomputed -0.18551346999890145 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed1_minus_released pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report -0.03591979336733034 recomputed -0.03490299965025228 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2_minus_released pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.05604740799749483 recomputed 0.054795057121322696 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2_minus_released pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.0831453656052497 recomputed 0.08297121461870925 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2_minus_released within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.08852581917176865 recomputed 0.08536261538983665 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2_minus_released within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.2193448949658365 recomputed 0.2334180669724279 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2_minus_released within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.0536771184633745 recomputed 0.03964698865950908 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2_minus_released within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.1417525649827656 recomputed 0.15490364839761006 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2_minus_released pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report -0.148357740103327 recomputed -0.16587900658727278 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed2_minus_released pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report -0.018193504697151686 recomputed -0.016905233030757062 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3_minus_released pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.05436543081456002 recomputed 0.051487570966123115 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3_minus_released pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.0792020106487955 recomputed 0.07689732003273965 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3_minus_released within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.08353987931306378 recomputed 0.07960328270057596 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3_minus_released within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.21985024560651578 recomputed 0.23389428110007748 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3_minus_released within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.06945920900502386 recomputed 0.05084434046075628 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3_minus_released within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.14796920730717703 recomputed 0.16051326381324163 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3_minus_released pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report -0.15177036484042705 recomputed -0.1688040144882918 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed3_minus_released pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report -0.015126647725721951 recomputed -0.020092337805896157 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4_minus_released pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.056360362006719 recomputed 0.054783203588940614 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4_minus_released pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.08407319784402688 recomputed 0.08206103485079884 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4_minus_released within_auc_pairs lo (own stream)",
+   "ok": true,
+   "detail": "report 0.11072703080270929 recomputed 0.11138160888908114 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4_minus_released within_auc_pairs hi (own stream)",
+   "ok": true,
+   "detail": "report 0.22734668558052554 recomputed 0.235151922506068 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4_minus_released within_auc_traces lo (own stream)",
+   "ok": true,
+   "detail": "report 0.06174115904787894 recomputed 0.044041556170824725 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4_minus_released within_auc_traces hi (own stream)",
+   "ok": true,
+   "detail": "report 0.1464516162358247 recomputed 0.15364722549496876 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4_minus_released pooled_minus_within lo (own stream)",
+   "ok": true,
+   "detail": "report -0.15722247017817473 recomputed -0.1664459803156388 tol 0.05"
+  },
+  {
+   "name": "a10 boot seed4_minus_released pooled_minus_within hi (own stream)",
+   "ok": true,
+   "detail": "report -0.0397537455443526 recomputed -0.049554176604590834 tol 0.05"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two chunk scores inside a mixed trace",
+   "rejected": true
+  },
+  {
+   "name": "change one chunk score",
+   "rejected": true
+  },
+  {
+   "name": "drop one cohort trace from judge-2 labels",
+   "rejected": true
+  },
+  {
+   "name": "flip one judge-2 chunk label",
+   "rejected": true
+  },
+  {
+   "name": "reported within_auc_traces changed",
+   "rejected": true
+  },
+  {
+   "name": "reported still-mixed count changed",
+   "rejected": true
+  },
+  {
+   "name": "seed-2 probe weights changed",
+   "rejected": true
+  },
+  {
+   "name": "flip one eval chunk label",
+   "rejected": true
+  },
+  {
+   "name": "drop one eval trace",
+   "rejected": true
+  },
+  {
+   "name": "reported seed-3 within_auc_pairs changed",
+   "rejected": true
+  },
+  {
+   "name": "reported across-seed minimum changed",
+   "rejected": true
+  },
+  {
+   "name": "training membership changed (split shifts)",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "a9": {
+   "mixed": {
+    "judge1": 144,
+    "judge2": 144,
+    "judge1_mixed_still_mixed": 144,
+    "judge2_only": 0,
+    "judge1_only": 0
+   },
+   "merge_points": {
+    "answered_by_both": 3425,
+    "answered_by_judge1_only": 0,
+    "answered_by_judge2_only": 0,
+    "label_agreement_where_both": 1.0
+   },
+   "n_traces_unit": 486,
+   "scored_traces": {
+    "judge1": 484,
+    "judge2": 484
+   }
+  },
+  "a10_across_seeds": {
+   "pooled_auc": {
+    "mean": 0.8999686210307309,
+    "sd_ddof0": 0.009396784405974504,
+    "sd_ddof1": 0.010505924350834486,
+    "min": 0.881549507145537,
+    "max": 0.9067543231351683
+   },
+   "within_auc_pairs": {
+    "mean": 0.7313977389516958,
+    "sd_ddof0": 0.03031929903218029,
+    "sd_ddof1": 0.03389800683304935,
+    "min": 0.6731757451181911,
+    "max": 0.7569373072970196
+   },
+   "within_auc_traces": {
+    "mean": 0.7157780298248758,
+    "sd_ddof0": 0.01452311125703989,
+    "sd_ddof1": 0.016237332007766808,
+    "min": 0.6905073681371562,
+    "max": 0.7355293249886105
+   },
+   "pooled_minus_within": {
+    "mean": 0.16857088207903514,
+    "sd_ddof0": 0.021109694464063928,
+    "sd_ddof1": 0.023601355902948967,
+    "min": 0.14981701583814877,
+    "max": 0.20837376202734592
+   },
+   "question_only_pooled_auc": {
+    "mean": 0.8094098707322896,
+    "sd_ddof0": 0.0037969090309415213,
+    "sd_ddof1": 0.004245073348784047,
+    "min": 0.8047539138442648,
+    "max": 0.814531191377605
+   }
+  }
+ }
+}

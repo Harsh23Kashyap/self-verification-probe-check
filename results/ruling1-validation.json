@@ -1,0 +1,773 @@
+{
+ "validator": "validate/validate_amendment11_12.py --arm r1",
+ "scope": "Ruling 1 diagnostics R1-a, R1-b observed side, R1-c, R1-d (whole generation rebuilt here by suffix tokenization); R1-b simulation side not recomputed",
+ "inputs": {
+  "results/r1-diagnostics-1/ruling1-diagnostics.json": "7e8a668d30ffe2e74a249d2182c363cc320f70e2dd50cc9853ccbaeb12121659",
+  "results/cohort-run-4/scores.jsonl": "66e68e5efb638ab06be18c9077c2200aa15c731e2789fe4b92a9914e6db3622c",
+  "results/cohort-run-4/labels.jsonl": "068007d3cf6dfea6723c569c9d7dc41a52ddb77f1da42f6e4ccdd002bf77d361",
+  "results/a9-judge2-1/scores.jsonl": "b8b34787137daa7a01f15d19f23a0015f398db9c6802edbced5e1c5da1657629",
+  "results/a10-retrain-1/probes/seed-0.safetensors": "80ef781228ebd1ba99db8681751f54a062c62208dab30cb52d99e8195e892dfd",
+  "results/a10-retrain-1/probes/seed-1.safetensors": "09eca658cfd487706908453e7599cc0a1f3735e73c8702440e5abc4b0d874bb9",
+  "results/a10-retrain-1/probes/seed-2.safetensors": "a8ae37e4e2e0873df3c5ee20e78ba44d1371c2e54fe9a873e28ebfdfebc0a07d",
+  "results/a10-retrain-1/probes/seed-3.safetensors": "cebfdcdaf0ac78ccb122cbe3b1151ca436a16fa3f1f0c1e18acef06b77c9b3ae",
+  "results/a10-retrain-1/probes/seed-4.safetensors": "ecd4479798d5931b571b3ebab94d74da77d7afe9c6a8fb37dff9d00073c586ae",
+  "private/src-clone/reasoning_models_probing/initial_cot/DeepSeek-R1-Distill-Qwen-1.5B_math_500_rollout_temperature0.6.jsonl": "b366d3a18223b760deb64acda6596bcf8d071fad730c4c4a6071e5da597d2e9b"
+ },
+ "resampling_stream": "numpy default_rng(1112), 10000 resamples",
+ "bound_tolerance": 0.01,
+ "passed": true,
+ "checks": [
+  {
+   "name": "seal results/freeze-amendment-11.json AMENDMENT-11.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-11.json scripts/amend11_across_judges.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-11.json scripts/ruling1_diagnostics.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-11.json scripts/run_amendment11_12.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-11.json tests/test_amendment11_12.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json AMENDMENT-12.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json scripts/amend10_train_eval.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json scripts/amend12_question_probe.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json scripts/run_amendment11_12.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json tests/test_amendment11_12.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "r1 released trace file hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "r1 released final right, all",
+   "ok": true,
+   "detail": "report 411 recomputed 411 tol 0"
+  },
+  {
+   "name": "r1 released final right, of",
+   "ok": true,
+   "detail": "report 500 recomputed 500 tol 0"
+  },
+  {
+   "name": "r1 released final right, cohort",
+   "ok": true,
+   "detail": "report 398 recomputed 398 tol 0"
+  },
+  {
+   "name": "r1-a traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "r1-a cell last_right__final_right",
+   "ok": true,
+   "detail": "mine {'traces': 343, 'mixed': 88} report {'traces': 343, 'mixed': 88}"
+  },
+  {
+   "name": "r1-a cell last_wrong__final_right",
+   "ok": true,
+   "detail": "mine {'traces': 53, 'mixed': 24} report {'traces': 53, 'mixed': 24}"
+  },
+  {
+   "name": "r1-a cell last_wrong__final_wrong",
+   "ok": true,
+   "detail": "mine {'traces': 79, 'mixed': 29} report {'traces': 79, 'mixed': 29}"
+  },
+  {
+   "name": "r1-a cell last_right__final_wrong",
+   "ok": true,
+   "detail": "mine {'traces': 9, 'mixed': 3} report {'traces': 9, 'mixed': 3}"
+  },
+  {
+   "name": "r1-a last_chunk_right",
+   "ok": true,
+   "detail": "report 352 recomputed 352 tol 0"
+  },
+  {
+   "name": "r1-a final_right",
+   "ok": true,
+   "detail": "report 396 recomputed 396 tol 0"
+  },
+  {
+   "name": "r1-a agree",
+   "ok": true,
+   "detail": "report 422 recomputed 422 tol 0"
+  },
+  {
+   "name": "r1-a disagree",
+   "ok": true,
+   "detail": "report 62 recomputed 62 tol 0"
+  },
+  {
+   "name": "r1-b observed mixed_traces",
+   "ok": true,
+   "detail": "report 144 recomputed 144 tol 0"
+  },
+  {
+   "name": "r1-b observed pair_weighted_auc",
+   "ok": true,
+   "detail": "report 0.5868448098663926 recomputed 0.5868448098663926 tol 1e-09"
+  },
+  {
+   "name": "r1-b observed linearised_halfwidth",
+   "ok": true,
+   "detail": "report 0.08584883129043293 recomputed 0.08584883129043293 tol 1e-09"
+  },
+  {
+   "name": "r1-b observed kish_effective_traces",
+   "ok": true,
+   "detail": "report 22.277286899229367 recomputed 22.277286899229367 tol 1e-09"
+  },
+  {
+   "name": "r1-b observed design_effect",
+   "ok": true,
+   "detail": "report 6.46398282929962 recomputed 6.46398282929962 tol 1e-09"
+  },
+  {
+   "name": "r1-b observed pair_weighted_sd_of_trace_auc",
+   "ok": true,
+   "detail": "report 0.20673283716964627 recomputed 0.20673283716964627 tol 1e-09"
+  },
+  {
+   "name": "r1-b observed unweighted_sd_of_trace_auc",
+   "ok": true,
+   "detail": "report 0.3524950275046454 recomputed 0.3524950275046454 tol 1e-09"
+  },
+  {
+   "name": "r1-b pairs total",
+   "ok": true,
+   "detail": "report 3892 recomputed 3892.0 tol 1e-09"
+  },
+  {
+   "name": "r1-b pairs mean",
+   "ok": true,
+   "detail": "report 27.02777777777778 recomputed 27.02777777777778 tol 1e-09"
+  },
+  {
+   "name": "r1-b pairs min",
+   "ok": true,
+   "detail": "report 1 recomputed 1.0 tol 1e-09"
+  },
+  {
+   "name": "r1-b pairs q25",
+   "ok": true,
+   "detail": "report 3.0 recomputed 3.0 tol 1e-09"
+  },
+  {
+   "name": "r1-b pairs median",
+   "ok": true,
+   "detail": "report 8.0 recomputed 8.0 tol 1e-09"
+  },
+  {
+   "name": "r1-b pairs q75",
+   "ok": true,
+   "detail": "report 23.25 recomputed 23.25 tol 1e-09"
+  },
+  {
+   "name": "r1-b pairs max",
+   "ok": true,
+   "detail": "report 609 recomputed 609.0 tol 1e-09"
+  },
+  {
+   "name": "r1-b pairs share_of_pairs_in_top_10pct_traces",
+   "ok": true,
+   "detail": "report 0.59224049331963 recomputed 0.59224049331963 tol 1e-09"
+  },
+  {
+   "name": "r1-c released chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8376765919710768 recomputed 0.8376765919710768 tol 1e-06"
+  },
+  {
+   "name": "r1-c released question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8086189842764078 recomputed 0.8086189842764078 tol 1e-06"
+  },
+  {
+   "name": "r1-c released chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.02905760769466903 recomputed 0.02905760769466903 tol 1e-06"
+  },
+  {
+   "name": "r1-c released excludes_0 follows its interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "r1-c seed0 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8608646270336642 recomputed 0.8608646270336642 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed0 question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.7152999761246973 recomputed 0.7152999761246973 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed0 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.14556465090896686 recomputed 0.14556465090896686 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed0 excludes_0 follows its interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "r1-c seed1 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8627362802278385 recomputed 0.8627362802278385 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed1 question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.7373290357788465 recomputed 0.7373290357788465 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed1 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.1254072444489921 recomputed 0.1254072444489921 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed1 excludes_0 follows its interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "r1-c seed2 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8629243835055765 recomputed 0.8629243835055765 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed2 question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.6573733756267267 recomputed 0.6573733756267267 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed2 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.20555100787884983 recomputed 0.20555100787884983 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed2 excludes_0 follows its interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "r1-c seed3 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8565445615471197 recomputed 0.8565445615471197 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed3 question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.7373235785667996 recomputed 0.7373235785667996 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed3 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.11922098298032002 recomputed 0.11922098298032002 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed3 excludes_0 follows its interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "r1-c seed4 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8618111122480303 recomputed 0.8618111122480303 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed4 question_only_pooled_auc",
+   "ok": true,
+   "detail": "report 0.7785920392919268 recomputed 0.7785920392919268 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed4 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.08321907295610353 recomputed 0.08321907295610353 tol 1e-06"
+  },
+  {
+   "name": "r1-c seed4 excludes_0 follows its interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "r1-c released pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report -0.003128241877717002 recomputed -0.0029145584219402772 tol 0.01"
+  },
+  {
+   "name": "r1-c released pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.06412663140215419 recomputed 0.0628717395567182 tol 0.01"
+  },
+  {
+   "name": "r1-c seed0 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.09105404798303438 recomputed 0.09159980952844723 tol 0.01"
+  },
+  {
+   "name": "r1-c seed0 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.20427962447553172 recomputed 0.20529763801509993 tol 0.01"
+  },
+  {
+   "name": "r1-c seed1 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.07691022895837292 recomputed 0.07647440172765049 tol 0.01"
+  },
+  {
+   "name": "r1-c seed1 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.17758786049541325 recomputed 0.1796517391365964 tol 0.01"
+  },
+  {
+   "name": "r1-c seed2 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.14965475308798948 recomputed 0.14921833612078123 tol 0.01"
+  },
+  {
+   "name": "r1-c seed2 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.26221337137740197 recomputed 0.26312209333713577 tol 0.01"
+  },
+  {
+   "name": "r1-c seed3 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.0681935926398154 recomputed 0.07024120877708792 tol 0.01"
+  },
+  {
+   "name": "r1-c seed3 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.17326185081376566 recomputed 0.1729521712483216 tol 0.01"
+  },
+  {
+   "name": "r1-c seed4 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.04434505056035805 recomputed 0.04407947249407635 tol 0.01"
+  },
+  {
+   "name": "r1-c seed4 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.12606517799549957 recomputed 0.12630012062138046 tol 0.01"
+  },
+  {
+   "name": "r1-d traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "r1-d tokens_last_labeled_chunk",
+   "ok": true,
+   "detail": "report 2389323 recomputed 2389323 tol 0"
+  },
+  {
+   "name": "r1-d tokens_whole_generation within 0.5% (suffix tokenized separately here; tolerance set after a scratch run)",
+   "ok": true,
+   "detail": "mine 2711318 report 2720016 relative 0.0032"
+  },
+  {
+   "name": "r1-d share after last labeled chunk (tolerance 0.005, as above)",
+   "ok": true,
+   "detail": "report 0.12157759366121379 recomputed 0.11875958482184679 tol 0.005"
+  },
+  {
+   "name": "r1-d no-exit accuracy from final answers",
+   "ok": true,
+   "detail": "report 0.8181818181818182 recomputed 0.8181818181818182 tol 1e-12"
+  },
+  {
+   "name": "r1-d 0.8 traces_stopped",
+   "ok": true,
+   "detail": "report 374 recomputed 374 tol 0"
+  },
+  {
+   "name": "r1-d 0.8 accuracy",
+   "ok": true,
+   "detail": "report 0.731404958677686 recomputed 0.731404958677686 tol 1e-12"
+  },
+  {
+   "name": "r1-d 0.8 accuracy_minus_no_exit",
+   "ok": true,
+   "detail": "report -0.08677685950413228 recomputed -0.08677685950413228 tol 1e-12"
+  },
+  {
+   "name": "r1-d 0.8 saving (own whole-generation count)",
+   "ok": true,
+   "detail": "report 0.2300089411238757 recomputed 0.2296886606440115 tol 0.002"
+  },
+  {
+   "name": "r1-d 0.8 accuracy lo (own stream)",
+   "ok": true,
+   "detail": "report 0.6921487603305785 recomputed 0.6900826446280992 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.8 accuracy hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7706611570247934 recomputed 0.7706611570247934 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.8 saving lo (own stream)",
+   "ok": true,
+   "detail": "report 0.1927039344037383 recomputed 0.19196349837220733 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.8 saving hi (own stream)",
+   "ok": true,
+   "detail": "report 0.27307521934764856 recomputed 0.2716528146203596 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.8 accuracy_minus_no_exit lo (own stream)",
+   "ok": true,
+   "detail": "report -0.11776859504132231 recomputed -0.11776859504132231 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.8 accuracy_minus_no_exit hi (own stream)",
+   "ok": true,
+   "detail": "report -0.05785123966942152 recomputed -0.05785123966942152 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.85 traces_stopped",
+   "ok": true,
+   "detail": "report 351 recomputed 351 tol 0"
+  },
+  {
+   "name": "r1-d 0.85 accuracy",
+   "ok": true,
+   "detail": "report 0.7334710743801653 recomputed 0.7334710743801653 tol 1e-12"
+  },
+  {
+   "name": "r1-d 0.85 accuracy_minus_no_exit",
+   "ok": true,
+   "detail": "report -0.08471074380165289 recomputed -0.08471074380165289 tol 1e-12"
+  },
+  {
+   "name": "r1-d 0.85 saving (own whole-generation count)",
+   "ok": true,
+   "detail": "report 0.20087749483826567 recomputed 0.20045712085413814 tol 0.002"
+  },
+  {
+   "name": "r1-d 0.85 accuracy lo (own stream)",
+   "ok": true,
+   "detail": "report 0.6942148760330579 recomputed 0.6921487603305785 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.85 accuracy hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7727272727272727 recomputed 0.7727272727272727 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.85 saving lo (own stream)",
+   "ok": true,
+   "detail": "report 0.16632849977827388 recomputed 0.1657545477086785 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.85 saving hi (own stream)",
+   "ok": true,
+   "detail": "report 0.24108178286084297 recomputed 0.24013782986933369 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.85 accuracy_minus_no_exit lo (own stream)",
+   "ok": true,
+   "detail": "report -0.11363636363636365 recomputed -0.11363636363636365 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.85 accuracy_minus_no_exit hi (own stream)",
+   "ok": true,
+   "detail": "report -0.057851239669421406 recomputed -0.05578512396694224 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.9 traces_stopped",
+   "ok": true,
+   "detail": "report 297 recomputed 297 tol 0"
+  },
+  {
+   "name": "r1-d 0.9 accuracy",
+   "ok": true,
+   "detail": "report 0.7541322314049587 recomputed 0.7541322314049587 tol 1e-12"
+  },
+  {
+   "name": "r1-d 0.9 accuracy_minus_no_exit",
+   "ok": true,
+   "detail": "report -0.06404958677685957 recomputed -0.06404958677685957 tol 1e-12"
+  },
+  {
+   "name": "r1-d 0.9 saving (own whole-generation count)",
+   "ok": true,
+   "detail": "report 0.14824949559120237 recomputed 0.14803390823208495 tol 0.002"
+  },
+  {
+   "name": "r1-d 0.9 accuracy lo (own stream)",
+   "ok": true,
+   "detail": "report 0.7148760330578512 recomputed 0.7148760330578512 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.9 accuracy hi (own stream)",
+   "ok": true,
+   "detail": "report 0.7913223140495868 recomputed 0.7913223140495868 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.9 saving lo (own stream)",
+   "ok": true,
+   "detail": "report 0.12258161513210089 recomputed 0.12227470863466856 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.9 saving hi (own stream)",
+   "ok": true,
+   "detail": "report 0.17839087996823927 recomputed 0.17721760876521647 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.9 accuracy_minus_no_exit lo (own stream)",
+   "ok": true,
+   "detail": "report -0.08884297520661155 recomputed -0.08884297520661155 tol 0.01"
+  },
+  {
+   "name": "r1-d 0.9 accuracy_minus_no_exit hi (own stream)",
+   "ok": true,
+   "detail": "report -0.04132231404958675 recomputed -0.04132231404958675 tol 0.01"
+  },
+  {
+   "name": "r1-d last merged chunk located in every released completion",
+   "ok": true,
+   "detail": "0 not located []"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two chunks inside a mixed trace",
+   "rejected": true
+  },
+  {
+   "name": "change chunk scores of one trace",
+   "rejected": true
+  },
+  {
+   "name": "drop one evaluation trace (membership change)",
+   "rejected": true
+  },
+  {
+   "name": "flip one sealed-judge chunk label",
+   "rejected": true
+  },
+  {
+   "name": "one released final answer flipped",
+   "rejected": true
+  },
+  {
+   "name": "reported Kish effective traces changed",
+   "rejected": true
+  },
+  {
+   "name": "seed-2 probe weights changed (noise on the hidden layer)",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "R1-a": {
+   "last_right__final_right": {
+    "traces": 343,
+    "mixed": 88
+   },
+   "last_wrong__final_right": {
+    "traces": 53,
+    "mixed": 24
+   },
+   "last_wrong__final_wrong": {
+    "traces": 79,
+    "mixed": 29
+   },
+   "last_right__final_wrong": {
+    "traces": 9,
+    "mixed": 3
+   }
+  },
+  "R1-b": {
+   "mixed_traces": 144.0,
+   "pair_weighted_auc": 0.5868448098663926,
+   "linearised_halfwidth": 0.08584883129043293,
+   "kish_effective_traces": 22.277286899229367,
+   "design_effect": 6.46398282929962,
+   "pair_weighted_sd_of_trace_auc": 0.20673283716964627,
+   "unweighted_sd_of_trace_auc": 0.3524950275046454
+  },
+  "R1-c": {
+   "released": {
+    "chunk_pooled_auc": 0.8376765919710768,
+    "question_only_pooled_auc": 0.8086189842764078,
+    "chunk_minus_question": 0.02905760769466903,
+    "interval_stream_1112": {
+     "lo": -0.0029145584219402772,
+     "hi": 0.0628717395567182,
+     "n_finite": 10000
+    }
+   },
+   "seed0": {
+    "chunk_pooled_auc": 0.8608646270336642,
+    "question_only_pooled_auc": 0.7152999761246973,
+    "chunk_minus_question": 0.14556465090896686,
+    "interval_stream_1112": {
+     "lo": 0.09159980952844723,
+     "hi": 0.20529763801509993,
+     "n_finite": 10000
+    }
+   },
+   "seed1": {
+    "chunk_pooled_auc": 0.8627362802278385,
+    "question_only_pooled_auc": 0.7373290357788465,
+    "chunk_minus_question": 0.1254072444489921,
+    "interval_stream_1112": {
+     "lo": 0.07647440172765049,
+     "hi": 0.1796517391365964,
+     "n_finite": 10000
+    }
+   },
+   "seed2": {
+    "chunk_pooled_auc": 0.8629243835055765,
+    "question_only_pooled_auc": 0.6573733756267267,
+    "chunk_minus_question": 0.20555100787884983,
+    "interval_stream_1112": {
+     "lo": 0.14921833612078123,
+     "hi": 0.26312209333713577,
+     "n_finite": 10000
+    }
+   },
+   "seed3": {
+    "chunk_pooled_auc": 0.8565445615471197,
+    "question_only_pooled_auc": 0.7373235785667996,
+    "chunk_minus_question": 0.11922098298032002,
+    "interval_stream_1112": {
+     "lo": 0.07024120877708792,
+     "hi": 0.1729521712483216,
+     "n_finite": 10000
+    }
+   },
+   "seed4": {
+    "chunk_pooled_auc": 0.8618111122480303,
+    "question_only_pooled_auc": 0.7785920392919268,
+    "chunk_minus_question": 0.08321907295610353,
+    "interval_stream_1112": {
+     "lo": 0.04407947249407635,
+     "hi": 0.12630012062138046,
+     "n_finite": 10000
+    }
+   }
+  },
+  "R1-d": {
+   "tokens_whole_generation": 2711318,
+   "thresholds": {
+    "0.8": {
+     "point": {
+      "accuracy": 0.731404958677686,
+      "saving": 0.2296886606440115,
+      "accuracy_minus_no_exit": -0.08677685950413228,
+      "traces_stopped": 374.0
+     },
+     "intervals_stream_1112": {
+      "accuracy": {
+       "lo": 0.6900826446280992,
+       "hi": 0.7706611570247934,
+       "n_finite": 10000
+      },
+      "saving": {
+       "lo": 0.19196349837220733,
+       "hi": 0.2716528146203596,
+       "n_finite": 10000
+      },
+      "accuracy_minus_no_exit": {
+       "lo": -0.11776859504132231,
+       "hi": -0.05785123966942152,
+       "n_finite": 10000
+      }
+     }
+    },
+    "0.85": {
+     "point": {
+      "accuracy": 0.7334710743801653,
+      "saving": 0.20045712085413814,
+      "accuracy_minus_no_exit": -0.08471074380165289,
+      "traces_stopped": 351.0
+     },
+     "intervals_stream_1112": {
+      "accuracy": {
+       "lo": 0.6921487603305785,
+       "hi": 0.7727272727272727,
+       "n_finite": 10000
+      },
+      "saving": {
+       "lo": 0.1657545477086785,
+       "hi": 0.24013782986933369,
+       "n_finite": 10000
+      },
+      "accuracy_minus_no_exit": {
+       "lo": -0.11363636363636365,
+       "hi": -0.05578512396694224,
+       "n_finite": 10000
+      }
+     }
+    },
+    "0.9": {
+     "point": {
+      "accuracy": 0.7541322314049587,
+      "saving": 0.14803390823208495,
+      "accuracy_minus_no_exit": -0.06404958677685957,
+      "traces_stopped": 297.0
+     },
+     "intervals_stream_1112": {
+      "accuracy": {
+       "lo": 0.7148760330578512,
+       "hi": 0.7913223140495868,
+       "n_finite": 10000
+      },
+      "saving": {
+       "lo": 0.12227470863466856,
+       "hi": 0.17721760876521647,
+       "n_finite": 10000
+      },
+      "accuracy_minus_no_exit": {
+       "lo": -0.08884297520661155,
+       "hi": -0.04132231404958675,
+       "n_finite": 10000
+      }
+     }
+    }
+   }
+  }
+ },
+ "whole_generation_unlocated_traces": []
+}

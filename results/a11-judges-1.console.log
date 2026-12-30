@@ -1,0 +1,43 @@
+./results/a11-judges-1.run-record.json
+{
+ "pooled_auc": {
+  "retrained_min": 0.8565445615471197,
+  "retrained_max": 0.8670742594286518,
+  "retrained_lowest_lower_bound": 0.8281910585471935,
+  "retrained_highest_upper_bound": 0.8909879008843065,
+  "judge1_mean": 0.860976192912446,
+  "judge2_mean": 0.8642547157918191,
+  "released_j1": 0.8376765919710768,
+  "released_j2": 0.8365127730966788
+ },
+ "within_auc_pairs": {
+  "retrained_min": 0.5632065775950668,
+  "retrained_max": 0.6724964739069111,
+  "retrained_lowest_lower_bound": 0.506895019079313,
+  "retrained_highest_upper_bound": 0.7364559964560663,
+  "judge1_mean": 0.5777492291880781,
+  "judge2_mean": 0.6597743300423131,
+  "released_j1": 0.5868448098663926,
+  "released_j2": 0.6785613540197462
+ },
+ "within_auc_traces": {
+  "retrained_min": 0.6201899431547425,
+  "retrained_max": 0.7213333288806474,
+  "retrained_lowest_lower_bound": 0.564611878631458,
+  "retrained_highest_upper_bound": 0.7596645987223644,
+  "judge1_mean": 0.6247452570861166,
+  "judge2_mean": 0.6955210419342495,
+  "released_j1": 0.6203947756166197,
+  "released_j2": 0.683469255088216
+ },
+ "pooled_minus_within": {
+  "retrained_min": 0.1942854306162618,
+  "retrained_max": 0.2995297026327718,
+  "retrained_lowest_lower_bound": 0.1361133766406672,
+  "retrained_highest_upper_bound": 0.3561965007669695,
+  "judge1_mean": 0.28322696372436773,
+  "judge2_mean": 0.20448038574950603,
+  "released_j1": 0.25083178210468415,
+  "released_j2": 0.15795141907693266
+ }
+}

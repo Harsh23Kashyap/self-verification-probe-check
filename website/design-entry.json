@@ -1,0 +1,9 @@
+{
+ "slug": "self-verification-probe-check",
+ "institution": "New York University",
+ "area": "machine learning interpretability: probing reasoning-model hidden states for answer correctness",
+ "accent": "#2ba0ad",
+ "type_pairing": "Instrument Serif headings / Instrument Sans text, figures and controls (both @fontsource, self-hosted)",
+ "archetype": "centred hero over one saved-trace window, then paper and reproduction splits, a statement moment, a two-screen study section with the trace ladder, a two-screen trace bench and open disclosures",
+ "signature": "trace ladder: the 144 mixed MATH-500 traces as columns sorted by mean probe score, each labeled chunk a dot (right) or ring (wrong) at its released-probe score"
+}

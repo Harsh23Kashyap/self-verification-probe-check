@@ -1,0 +1,144 @@
+{
+ "n_traces": 484,
+ "n_boot": 10000,
+ "points": {
+  "probe": {
+   "pooled_auc": 0.8376765919710768,
+   "within_auc_pairs": 0.5868448098663926,
+   "within_auc_traces": 0.6203947756166197,
+   "pooled_minus_within": 0.25083178210468415,
+   "n_traces": 484,
+   "n_chunks": 3425,
+   "positive_rate": 0.5080291970802919,
+   "traces_with_both_classes": 144,
+   "within_pairs": 3892,
+   "all_pairs": 2931900,
+   "chunks_per_trace": 7.0764462809917354,
+   "question_only_pooled_auc": 0.8086189842764078
+  },
+  "question_only": {
+   "pooled_auc": 0.8086189842764078,
+   "within_auc_pairs": 0.5,
+   "within_auc_traces": 0.5,
+   "pooled_minus_within": 0.30861898427640777,
+   "n_traces": 484,
+   "n_chunks": 3425,
+   "positive_rate": 0.5080291970802919,
+   "traces_with_both_classes": 144,
+   "within_pairs": 3892,
+   "all_pairs": 2931900,
+   "chunks_per_trace": 7.0764462809917354,
+   "question_only_pooled_auc": 0.8086189842764078
+  },
+  "padded": {
+   "pooled_auc": 0.7958634332685289,
+   "within_auc_pairs": 0.5732271325796505,
+   "within_auc_traces": 0.6239841598560285,
+   "pooled_minus_within": 0.2226363006888784,
+   "n_traces": 484,
+   "n_chunks": 3425,
+   "positive_rate": 0.5080291970802919,
+   "traces_with_both_classes": 144,
+   "within_pairs": 3892,
+   "all_pairs": 2931900,
+   "chunks_per_trace": 7.0764462809917354,
+   "question_only_pooled_auc": 0.8086189842764078
+  }
+ },
+ "streams": {
+  "0": {
+   "question_only_minus_probe_pooled": {
+    "lo": -0.0641266314021542,
+    "hi": 0.003128241877716988,
+    "sd": 0.01712508400092403,
+    "n_finite": 10000
+   },
+   "padded_minus_last_real_within_traces": {
+    "lo": -0.05314789909977575,
+    "hi": 0.06183078188984605,
+    "sd": 0.029339122097522898,
+    "n_finite": 10000
+   },
+   "padded_minus_last_real_within_pairs": {
+    "lo": -0.06857584895102002,
+    "hi": 0.053868367426494985,
+    "sd": 0.03154070465204576,
+    "n_finite": 10000
+   },
+   "padded_minus_last_real_pooled": {
+    "lo": -0.06140100967692145,
+    "hi": -0.023902583645339506,
+    "sd": 0.00955130234190509,
+    "n_finite": 10000
+   }
+  },
+  "1": {
+   "question_only_minus_probe_pooled": {
+    "lo": -0.06377103394567224,
+    "hi": 0.0028043987710349174,
+    "sd": 0.017175867309849442,
+    "n_finite": 10000
+   },
+   "padded_minus_last_real_within_traces": {
+    "lo": -0.05554523506284167,
+    "hi": 0.06040148092567473,
+    "sd": 0.02941258662231909,
+    "n_finite": 10000
+   },
+   "padded_minus_last_real_within_pairs": {
+    "lo": -0.06852782247956109,
+    "hi": 0.0532814250726193,
+    "sd": 0.031430564573463736,
+    "n_finite": 10000
+   },
+   "padded_minus_last_real_pooled": {
+    "lo": -0.06109394402497963,
+    "hi": -0.023900554733586352,
+    "sd": 0.009463824621431867,
+    "n_finite": 10000
+   }
+  },
+  "2": {
+   "question_only_minus_probe_pooled": {
+    "lo": -0.06418265442054846,
+    "hi": 0.0036922399962080006,
+    "sd": 0.017273305831203803,
+    "n_finite": 10000
+   },
+   "padded_minus_last_real_within_traces": {
+    "lo": -0.05209839173386035,
+    "hi": 0.05962372590976767,
+    "sd": 0.028868044946653373,
+    "n_finite": 10000
+   },
+   "padded_minus_last_real_within_pairs": {
+    "lo": -0.06734844469850014,
+    "hi": 0.05320181860694445,
+    "sd": 0.03154835487463348,
+    "n_finite": 10000
+   },
+   "padded_minus_last_real_pooled": {
+    "lo": -0.06088944273802725,
+    "hi": -0.023919368915134402,
+    "sd": 0.009346262096666112,
+    "n_finite": 10000
+   }
+  }
+ },
+ "point_differences": {
+  "question_only_minus_probe_pooled": -0.02905760769466903,
+  "padded_minus_last_real_within_traces": 0.0035893842394087994,
+  "padded_minus_last_real_within_pairs": -0.013617677286742125
+ },
+ "chunk_gap": {
+  "ours_traces_scored": 498,
+  "ours_chunks": 3562,
+  "ours_chunks_per_trace": 7.152610441767068,
+  "cohort_chunks_per_trace": 7.0764462809917354,
+  "paper_problems": 495,
+  "paper_chunks": 4089,
+  "paper_chunks_per_trace": 8.26060606060606,
+  "ours_over_paper_per_trace": 0.8658699360906577,
+  "fewer_per_trace_fraction": 0.13413006390934235
+ }
+}

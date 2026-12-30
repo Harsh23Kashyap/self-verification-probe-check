@@ -1,0 +1,13 @@
+{
+ "label": "amendment-5",
+ "sealed_at": "2026-12-10T01:37:04+0530",
+ "files": {
+  "AMENDMENT-5.md": "5d648895cae308107393bbde6a569ec720637ecc05c8bd33fa91cbc2ba6ac3d6",
+  "scripts/label_amend5.py": "de5b1671d9f9f9697cffbd89ebde68595bdc958210159cf0dbf30e20d9942b83",
+  "scripts/launch_amendment5.sh": "e9e5a58bb0ac6275b987d1a8582748f03451828645eb227b9b3e90440734d139",
+  "scripts/point_execute_record.py": "929d966e44d2c87dddbcd871ba65ceef4177b7f3e3164326b16b532fd56980d2",
+  "scripts/run_amendment5.py": "2d6471fb950123ff36341d1ef88793359293f318a2d67414caba433396a2715d",
+  "tests/test_amendment5.py": "c06b9cb9721a67fd6e367a08033070b2871c9d285a83ce1fe3d8a052ab759f27",
+  "validate/clean_rerun_a5.sh": "c34dc68d1aa3b31e228f4775c1ec3576ba04620fade9d8c31d4f1137310d7afb"
+ }
+}

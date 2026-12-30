@@ -1,0 +1,16 @@
+{
+ "label": "amendment-9-10",
+ "sealed_at": "2026-12-12T11:03:55+0530",
+ "files": {
+  "AMENDMENT-10.md": "29c3fc65604d01d9d3697816c0ba5bca80fae8f2ec50bc604a969fae61f105d1",
+  "AMENDMENT-9.md": "d19d68d10fa8cec648c2fde8b2fcfac7ce3d30cc9cdaea3334fdf73588a206c5",
+  "scripts/amend10_train_eval.py": "4b3be8ddb93f0a956f82f19a9aa1ce38039f65723e578ab44f7bc263614bb777",
+  "scripts/amend9_10_stats.py": "f81038696f1f2d4bcffe855885f213b25ef76a15084a3b9f8703c3bd25cfdb0d",
+  "scripts/amend9_analysis.py": "e0c1d72acdbef4a7d4dfa2fd363f6c9a30238dba634a8868030366cee7be29d2",
+  "scripts/judge_amend9_10.py": "dce92203706b43f39b07cc920305535148605d2fe9e25002e490e842c11187ee",
+  "scripts/label_amend9_10.py": "9e93964b55a78f4c77101e05e1a7d2d82d044ecd76a2cd825ba4523c3d57182b",
+  "scripts/launch_amendment9_10.sh": "47e94e2c86caf821d8b1ed82c6498b89c75bcb63a637ee06e97a63a1339451af",
+  "scripts/run_amendment9_10.py": "7de744c8fd55371a8c0dd9f8b4639b98a7bfb88810998e234b2c4ad03ded60eb",
+  "tests/test_amendment9_10.py": "1edff4395c40274178391948731b5aea6b30e9424fe645da1e872d764070a027"
+ }
+}

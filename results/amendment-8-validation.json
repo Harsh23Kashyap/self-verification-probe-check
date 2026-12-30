@@ -1,0 +1,4372 @@
+{
+ "validator": "validate/validate_amendment8.py",
+ "amendment": "AMENDMENT-8.md",
+ "run": "a8-early-exit-1",
+ "inputs": {
+  "results/a8-early-exit-1/amendment-8.json": "fceb2a37e0a6d2fffe568c030d33cfee405274e4bd6093e4ff00b674b7157e3d",
+  "results/cohort-run-4/scores.jsonl": "66e68e5efb638ab06be18c9077c2200aa15c731e2789fe4b92a9914e6db3622c",
+  "results/pad-arm-1/scores.jsonl": "08275e29ff051feced0e9d9424bd7eccd57fa49facaec907786965c5074e47d7"
+ },
+ "passed": true,
+ "n_checks": 621,
+ "n_failed": 0,
+ "checks": [
+  {
+   "name": "seal hash AMENDMENT-8.md",
+   "ok": true
+  },
+  {
+   "name": "seal hash scripts/amend8_early_exit.py",
+   "ok": true
+  },
+  {
+   "name": "seal hash scripts/run_amendment8.py",
+   "ok": true
+  },
+  {
+   "name": "seal hash tests/test_amendment8.py",
+   "ok": true
+  },
+  {
+   "name": "run record exit 0 and amendment AMENDMENT-8.md",
+   "ok": true
+  },
+  {
+   "name": "stored inputs name the two layout files",
+   "ok": true
+  },
+  {
+   "name": "receipt early-exit.json.gz input hash results/cohort-run-4/scores.jsonl equals the file now",
+   "ok": true
+  },
+  {
+   "name": "receipt early-exit.json.gz input hash results/pad-arm-1/scores.jsonl equals the file now",
+   "ok": true
+  },
+  {
+   "name": "receipt early-exit.json.gz returncode 0",
+   "ok": true
+  },
+  {
+   "name": "sealed before run",
+   "ok": true
+  },
+  {
+   "name": "last_real_token: input integrity (lengths, rising tokens, finite scores, unique ids)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "last_real_token: cohort ids scored",
+   "ok": true,
+   "detail": "484 of 486 cohort ids with chunks"
+  },
+  {
+   "name": "last_real_token: n_traces",
+   "ok": true,
+   "ours": 484,
+   "stored": 484
+  },
+  {
+   "name": "last_real_token: n_chunks",
+   "ok": true,
+   "ours": 3425,
+   "stored": 3425
+  },
+  {
+   "name": "last_real_token: mixed_traces",
+   "ok": true,
+   "ours": 144,
+   "stored": 144
+  },
+  {
+   "name": "last_real_token: max_chunks",
+   "ok": true,
+   "ours": 66,
+   "stored": 66
+  },
+  {
+   "name": "last_real_token: n_boot 10000 and streams 0 to 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "last_real_token: t=0.8 point probe_accuracy",
+   "ok": true,
+   "ours": 0.7210743801652892,
+   "stored": 0.7210743801652892
+  },
+  {
+   "name": "last_real_token: t=0.8 point probe_saving",
+   "ok": true,
+   "ours": 0.17880755343668475,
+   "stored": 0.17880755343668475
+  },
+  {
+   "name": "last_real_token: t=0.8 point no_exit_accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "last_real_token: t=0.8 point probe_minus_no_exit",
+   "ok": true,
+   "ours": -0.006198347107438051,
+   "stored": -0.006198347107438051
+  },
+  {
+   "name": "last_real_token: t=0.8 point question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7128099173553719,
+   "stored": 0.7128099173553719
+  },
+  {
+   "name": "last_real_token: t=0.8 point probe_minus_question_only",
+   "ok": true,
+   "ours": 0.008264462809917328,
+   "stored": 0.008264462809917328
+  },
+  {
+   "name": "last_real_token: t=0.8 point trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.6983471074380165,
+   "stored": 0.6983471074380165
+  },
+  {
+   "name": "last_real_token: t=0.8 point probe_minus_trace_mean",
+   "ok": true,
+   "ours": 0.022727272727272707,
+   "stored": 0.022727272727272707
+  },
+  {
+   "name": "last_real_token: t=0.8 point static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7164835368830313,
+   "stored": 0.7164835368830313
+  },
+  {
+   "name": "last_real_token: t=0.8 point probe_minus_static",
+   "ok": true,
+   "ours": 0.004590843282257895,
+   "stored": 0.004590843282257895
+  },
+  {
+   "name": "last_real_token: t=0.8 descriptive traces_stopped_before_last_chunk",
+   "ok": true,
+   "ours": 307,
+   "stored": 307
+  },
+  {
+   "name": "last_real_token: t=0.8 descriptive of_them_mixed",
+   "ok": true,
+   "ours": 85,
+   "stored": 85
+  },
+  {
+   "name": "last_real_token: t=0.8 descriptive mixed_early_correct_at_stop",
+   "ok": true,
+   "ours": 56,
+   "stored": 56
+  },
+  {
+   "name": "last_real_token: t=0.8 descriptive mixed_early_correct_at_last_chunk",
+   "ok": true,
+   "ours": 59,
+   "stored": 59
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree probe_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree probe_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree no_exit_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree probe_minus_no_exit",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree probe_minus_question_only",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree probe_minus_trace_mean",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 stored streams_agree probe_minus_static",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.8 reading side question_only from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.8 reading equivalence question_only from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: t=0.8 reading side static from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.8 reading equivalence static from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: t=0.8 reading side trace_mean from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.8 reading equivalence trace_mean from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6818181818181818,
+   "stored": 0.6797520661157025
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7603305785123967,
+   "stored": 0.7603305785123967
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.1472140202966314,
+   "stored": 0.14681753212921242
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.21546769640971977,
+   "stored": 0.21543225883088019
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6879648760330579,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7665289256198347,
+   "stored": 0.7665289256198347
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": -0.030991735537190035,
+   "stored": -0.030991735537190146
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": 0.018595041322314043,
+   "stored": 0.018595041322314043
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6714876033057852,
+   "stored": 0.6714876033057852
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7541322314049587,
+   "stored": 0.7520661157024793
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": -0.01446280991735538,
+   "stored": -0.01446280991735538
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": 0.030991735537190146,
+   "stored": 0.03182309348473525
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6572921388445941,
+   "stored": 0.6590909090909091
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.743801652892562,
+   "stored": 0.7417355371900827
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": -0.0020661157024793875,
+   "stored": -0.0020661157024793875
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": 0.04338842975206614,
+   "stored": 0.04338842975206614
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6743027689161177,
+   "stored": 0.6756841738909254
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.753114564455706,
+   "stored": 0.7520667612739736
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream lo probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": -0.02066115702479332,
+   "stored": -0.02116726631446996
+  },
+  {
+   "name": "last_real_token: t=0.8 own-stream hi probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": 0.03477403626102667,
+   "stored": 0.03477281893687861
+  },
+  {
+   "name": "last_real_token: t=0.8 reading side question_only on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.8 reading side static on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.8 reading side trace_mean on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.85 point probe_accuracy",
+   "ok": true,
+   "ours": 0.7148760330578512,
+   "stored": 0.7148760330578512
+  },
+  {
+   "name": "last_real_token: t=0.85 point probe_saving",
+   "ok": true,
+   "ours": 0.15205060178134144,
+   "stored": 0.15205060178134144
+  },
+  {
+   "name": "last_real_token: t=0.85 point no_exit_accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "last_real_token: t=0.85 point probe_minus_no_exit",
+   "ok": true,
+   "ours": -0.012396694214876103,
+   "stored": -0.012396694214876103
+  },
+  {
+   "name": "last_real_token: t=0.85 point question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "last_real_token: t=0.85 point probe_minus_question_only",
+   "ok": true,
+   "ours": -0.0020661157024793875,
+   "stored": -0.0020661157024793875
+  },
+  {
+   "name": "last_real_token: t=0.85 point trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7066115702479339,
+   "stored": 0.7066115702479339
+  },
+  {
+   "name": "last_real_token: t=0.85 point probe_minus_trace_mean",
+   "ok": true,
+   "ours": 0.008264462809917328,
+   "stored": 0.008264462809917328
+  },
+  {
+   "name": "last_real_token: t=0.85 point static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7162181050531172,
+   "stored": 0.7162181050531172
+  },
+  {
+   "name": "last_real_token: t=0.85 point probe_minus_static",
+   "ok": true,
+   "ours": -0.0013420719952660365,
+   "stored": -0.0013420719952660365
+  },
+  {
+   "name": "last_real_token: t=0.85 descriptive traces_stopped_before_last_chunk",
+   "ok": true,
+   "ours": 277,
+   "stored": 277
+  },
+  {
+   "name": "last_real_token: t=0.85 descriptive of_them_mixed",
+   "ok": true,
+   "ours": 75,
+   "stored": 75
+  },
+  {
+   "name": "last_real_token: t=0.85 descriptive mixed_early_correct_at_stop",
+   "ok": true,
+   "ours": 47,
+   "stored": 47
+  },
+  {
+   "name": "last_real_token: t=0.85 descriptive mixed_early_correct_at_last_chunk",
+   "ok": true,
+   "ours": 53,
+   "stored": 53
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree probe_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree probe_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree no_exit_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree probe_minus_no_exit",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree probe_minus_question_only",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree probe_minus_trace_mean",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 stored streams_agree probe_minus_static",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.85 reading side question_only from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.85 reading equivalence question_only from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: t=0.85 reading side static from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.85 reading equivalence static from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: t=0.85 reading side trace_mean from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.85 reading equivalence trace_mean from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6735537190082644,
+   "stored": 0.6735537190082644
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.756198347107438,
+   "stored": 0.7541322314049587
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.1240476512892439,
+   "stored": 0.12358166669492647
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.1847810195098381,
+   "stored": 0.18506377685247166
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6879648760330579,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7665289256198347,
+   "stored": 0.7665289256198347
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": -0.03512396694214881,
+   "stored": -0.037190082644628086
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": 0.010330578512396715,
+   "stored": 0.010330578512396715
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6765121671258035,
+   "stored": 0.6776859504132231
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7563664754653157,
+   "stored": 0.756198347107438
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": -0.02470838999895371,
+   "stored": -0.024793388429751984
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": 0.018595041322314043,
+   "stored": 0.02000035037930743
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6652892561983471,
+   "stored": 0.6652892561983471
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7479338842975206,
+   "stored": 0.7458677685950413
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": -0.01446280991735538,
+   "stored": -0.01446280991735549
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": 0.030991735537190146,
+   "stored": 0.03099255341681444
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6770009754275117,
+   "stored": 0.6776859504132231
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.756198347107438,
+   "stored": 0.7544449507677745
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream lo probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": -0.027852891440283134,
+   "stored": -0.02859735159451865
+  },
+  {
+   "name": "last_real_token: t=0.85 own-stream hi probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": 0.024793388429751987,
+   "stored": 0.02458305562741705
+  },
+  {
+   "name": "last_real_token: t=0.85 reading side question_only on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.85 reading side static on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.85 reading side trace_mean on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.9 point probe_accuracy",
+   "ok": true,
+   "ours": 0.7252066115702479,
+   "stored": 0.7252066115702479
+  },
+  {
+   "name": "last_real_token: t=0.9 point probe_saving",
+   "ok": true,
+   "ours": 0.11753120026049224,
+   "stored": 0.11753120026049224
+  },
+  {
+   "name": "last_real_token: t=0.9 point no_exit_accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "last_real_token: t=0.9 point probe_minus_no_exit",
+   "ok": true,
+   "ours": -0.0020661157024793875,
+   "stored": -0.0020661157024793875
+  },
+  {
+   "name": "last_real_token: t=0.9 point question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "last_real_token: t=0.9 point probe_minus_question_only",
+   "ok": true,
+   "ours": -0.0020661157024793875,
+   "stored": -0.0020661157024793875
+  },
+  {
+   "name": "last_real_token: t=0.9 point trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7128099173553719,
+   "stored": 0.7128099173553719
+  },
+  {
+   "name": "last_real_token: t=0.9 point probe_minus_trace_mean",
+   "ok": true,
+   "ours": 0.012396694214875992,
+   "stored": 0.012396694214875992
+  },
+  {
+   "name": "last_real_token: t=0.9 point static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7190392542067183,
+   "stored": 0.7190392542067183
+  },
+  {
+   "name": "last_real_token: t=0.9 point probe_minus_static",
+   "ok": true,
+   "ours": 0.00616735736352958,
+   "stored": 0.00616735736352958
+  },
+  {
+   "name": "last_real_token: t=0.9 descriptive traces_stopped_before_last_chunk",
+   "ok": true,
+   "ours": 229,
+   "stored": 229
+  },
+  {
+   "name": "last_real_token: t=0.9 descriptive of_them_mixed",
+   "ok": true,
+   "ours": 66,
+   "stored": 66
+  },
+  {
+   "name": "last_real_token: t=0.9 descriptive mixed_early_correct_at_stop",
+   "ok": true,
+   "ours": 44,
+   "stored": 44
+  },
+  {
+   "name": "last_real_token: t=0.9 descriptive mixed_early_correct_at_last_chunk",
+   "ok": true,
+   "ours": 45,
+   "stored": 45
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree probe_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree probe_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree no_exit_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree probe_minus_no_exit",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree probe_minus_question_only",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree probe_minus_trace_mean",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 stored streams_agree probe_minus_static",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "last_real_token: t=0.9 reading side question_only from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.9 reading equivalence question_only from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: t=0.9 reading side static from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.9 reading equivalence static from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: t=0.9 reading side trace_mean from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.9 reading equivalence trace_mean from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6859504132231405,
+   "stored": 0.6859504132231405
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7644628099173554,
+   "stored": 0.7644628099173554
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.09367872038975598,
+   "stored": 0.09287066045326782
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.14631630824563063,
+   "stored": 0.1461568257846794
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6879648760330579,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7665289256198347,
+   "stored": 0.7665289256198347
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": -0.022727272727272818,
+   "stored": -0.024793388429751984
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": 0.02066115702479332,
+   "stored": 0.018595041322314043
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6859504132231405,
+   "stored": 0.6863850988703426
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7665289256198347,
+   "stored": 0.7656237186593372
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": -0.022727272727272707,
+   "stored": -0.022727272727272707
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": 0.020560592348270186,
+   "stored": 0.019987531617986207
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6714876033057852,
+   "stored": 0.671487603305785
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7541322314049587,
+   "stored": 0.7529540152615749
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": -0.008264462809917328,
+   "stored": -0.0085513293210717
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": 0.033534747120769336,
+   "stored": 0.03305785123966942
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6805448699115102,
+   "stored": 0.6811971216125551
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7582253329540559,
+   "stored": 0.7569944955562269
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream lo probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": -0.01863736072885988,
+   "stored": -0.01892621722331131
+  },
+  {
+   "name": "last_real_token: t=0.9 own-stream hi probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": 0.030637911174787664,
+   "stored": 0.030144031582671774
+  },
+  {
+   "name": "last_real_token: t=0.9 reading side question_only on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.9 reading side static on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: t=0.9 reading side trace_mean on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: curve probe length",
+   "ok": true,
+   "detail": "20 vs 20"
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.05 knob",
+   "ok": true,
+   "ours": 0.05,
+   "stored": 0.05
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.05 accuracy",
+   "ok": true,
+   "ours": 0.6735537190082644,
+   "stored": 0.6735537190082644
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.05 saving",
+   "ok": true,
+   "ours": 0.7365123928409847,
+   "stored": 0.7365123928409847
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.1 knob",
+   "ok": true,
+   "ours": 0.1,
+   "stored": 0.1
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.1 accuracy",
+   "ok": true,
+   "ours": 0.6756198347107438,
+   "stored": 0.6756198347107438
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.1 saving",
+   "ok": true,
+   "ours": 0.7212072206227454,
+   "stored": 0.7212072206227454
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.15 knob",
+   "ok": true,
+   "ours": 0.15,
+   "stored": 0.15
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.15 accuracy",
+   "ok": true,
+   "ours": 0.6797520661157025,
+   "stored": 0.6797520661157025
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.15 saving",
+   "ok": true,
+   "ours": 0.6849350213428658,
+   "stored": 0.6849350213428658
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.2 knob",
+   "ok": true,
+   "ours": 0.2,
+   "stored": 0.2
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.2 accuracy",
+   "ok": true,
+   "ours": 0.6818181818181818,
+   "stored": 0.6818181818181818
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.2 saving",
+   "ok": true,
+   "ours": 0.6535968556783658,
+   "stored": 0.6535968556783658
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.25 knob",
+   "ok": true,
+   "ours": 0.25,
+   "stored": 0.25
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.25 accuracy",
+   "ok": true,
+   "ours": 0.6776859504132231,
+   "stored": 0.6776859504132231
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.25 saving",
+   "ok": true,
+   "ours": 0.6078106643597371,
+   "stored": 0.6078106643597371
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.3 knob",
+   "ok": true,
+   "ours": 0.3,
+   "stored": 0.3
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.3 accuracy",
+   "ok": true,
+   "ours": 0.6838842975206612,
+   "stored": 0.6838842975206612
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.3 saving",
+   "ok": true,
+   "ours": 0.5725169849367373,
+   "stored": 0.5725169849367373
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.35 knob",
+   "ok": true,
+   "ours": 0.35,
+   "stored": 0.35
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.35 accuracy",
+   "ok": true,
+   "ours": 0.6900826446280992,
+   "stored": 0.6900826446280992
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.35 saving",
+   "ok": true,
+   "ours": 0.5323403323870401,
+   "stored": 0.5323403323870401
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.4 knob",
+   "ok": true,
+   "ours": 0.4,
+   "stored": 0.4
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.4 accuracy",
+   "ok": true,
+   "ours": 0.6942148760330579,
+   "stored": 0.6942148760330579
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.4 saving",
+   "ok": true,
+   "ours": 0.49725842843349355,
+   "stored": 0.49725842843349355
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.45 knob",
+   "ok": true,
+   "ours": 0.45,
+   "stored": 0.45
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.45 accuracy",
+   "ok": true,
+   "ours": 0.6983471074380165,
+   "stored": 0.6983471074380165
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.45 saving",
+   "ok": true,
+   "ours": 0.4694032577428836,
+   "stored": 0.4694032577428836
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.5 knob",
+   "ok": true,
+   "ours": 0.5,
+   "stored": 0.5
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.5 accuracy",
+   "ok": true,
+   "ours": 0.6983471074380165,
+   "stored": 0.6983471074380165
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.5 saving",
+   "ok": true,
+   "ours": 0.43372369495459595,
+   "stored": 0.43372369495459595
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.55 knob",
+   "ok": true,
+   "ours": 0.55,
+   "stored": 0.55
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.55 accuracy",
+   "ok": true,
+   "ours": 0.7066115702479339,
+   "stored": 0.7066115702479339
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.55 saving",
+   "ok": true,
+   "ours": 0.38984557550402354,
+   "stored": 0.38984557550402354
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.6 knob",
+   "ok": true,
+   "ours": 0.6,
+   "stored": 0.6
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.6 accuracy",
+   "ok": true,
+   "ours": 0.7045454545454546,
+   "stored": 0.7045454545454546
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.6 saving",
+   "ok": true,
+   "ours": 0.33299558075655744,
+   "stored": 0.33299558075655744
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.65 knob",
+   "ok": true,
+   "ours": 0.65,
+   "stored": 0.65
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.65 accuracy",
+   "ok": true,
+   "ours": 0.7107438016528925,
+   "stored": 0.7107438016528925
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.65 saving",
+   "ok": true,
+   "ours": 0.3101225744698394,
+   "stored": 0.3101225744698394
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.7 knob",
+   "ok": true,
+   "ours": 0.7,
+   "stored": 0.7
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.7 accuracy",
+   "ok": true,
+   "ours": 0.71900826446281,
+   "stored": 0.71900826446281
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.7 saving",
+   "ok": true,
+   "ours": 0.2527418854629533,
+   "stored": 0.2527418854629533
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.75 knob",
+   "ok": true,
+   "ours": 0.75,
+   "stored": 0.75
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.75 accuracy",
+   "ok": true,
+   "ours": 0.7148760330578512,
+   "stored": 0.7148760330578512
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.75 saving",
+   "ok": true,
+   "ours": 0.21241121439001764,
+   "stored": 0.21241121439001764
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.8 knob",
+   "ok": true,
+   "ours": 0.8,
+   "stored": 0.8
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.8 accuracy",
+   "ok": true,
+   "ours": 0.7210743801652892,
+   "stored": 0.7210743801652892
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.8 saving",
+   "ok": true,
+   "ours": 0.17880755343668475,
+   "stored": 0.17880755343668475
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.85 knob",
+   "ok": true,
+   "ours": 0.85,
+   "stored": 0.85
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.85 accuracy",
+   "ok": true,
+   "ours": 0.7148760330578512,
+   "stored": 0.7148760330578512
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.85 saving",
+   "ok": true,
+   "ours": 0.15205060178134144,
+   "stored": 0.15205060178134144
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.9 knob",
+   "ok": true,
+   "ours": 0.9,
+   "stored": 0.9
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.9 accuracy",
+   "ok": true,
+   "ours": 0.7252066115702479,
+   "stored": 0.7252066115702479
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.9 saving",
+   "ok": true,
+   "ours": 0.11753120026049224,
+   "stored": 0.11753120026049224
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.95 knob",
+   "ok": true,
+   "ours": 0.95,
+   "stored": 0.95
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.95 accuracy",
+   "ok": true,
+   "ours": 0.7293388429752066,
+   "stored": 0.7293388429752066
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.95 saving",
+   "ok": true,
+   "ours": 0.05573461603977359,
+   "stored": 0.05573461603977359
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.98 knob",
+   "ok": true,
+   "ours": 0.98,
+   "stored": 0.98
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.98 accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "last_real_token: curve probe threshold=0.98 saving",
+   "ok": true,
+   "ours": 0.0007068947982336038,
+   "stored": 0.0007068947982336038
+  },
+  {
+   "name": "last_real_token: curve static length",
+   "ok": true,
+   "detail": "20 vs 20"
+  },
+  {
+   "name": "last_real_token: curve static m=1 knob",
+   "ok": true,
+   "ours": 1,
+   "stored": 1
+  },
+  {
+   "name": "last_real_token: curve static m=1 accuracy",
+   "ok": true,
+   "ours": 0.6714876033057852,
+   "stored": 0.6714876033057852
+  },
+  {
+   "name": "last_real_token: curve static m=1 saving",
+   "ok": true,
+   "ours": 0.7389536701400354,
+   "stored": 0.7389536701400354
+  },
+  {
+   "name": "last_real_token: curve static m=2 knob",
+   "ok": true,
+   "ours": 2,
+   "stored": 2
+  },
+  {
+   "name": "last_real_token: curve static m=2 accuracy",
+   "ok": true,
+   "ours": 0.6983471074380165,
+   "stored": 0.6983471074380165
+  },
+  {
+   "name": "last_real_token: curve static m=2 saving",
+   "ok": true,
+   "ours": 0.5904547020222883,
+   "stored": 0.5904547020222883
+  },
+  {
+   "name": "last_real_token: curve static m=3 knob",
+   "ok": true,
+   "ours": 3,
+   "stored": 3
+  },
+  {
+   "name": "last_real_token: curve static m=3 accuracy",
+   "ok": true,
+   "ours": 0.6818181818181818,
+   "stored": 0.6818181818181818
+  },
+  {
+   "name": "last_real_token: curve static m=3 saving",
+   "ok": true,
+   "ours": 0.495159507525772,
+   "stored": 0.495159507525772
+  },
+  {
+   "name": "last_real_token: curve static m=4 knob",
+   "ok": true,
+   "ours": 4,
+   "stored": 4
+  },
+  {
+   "name": "last_real_token: curve static m=4 accuracy",
+   "ok": true,
+   "ours": 0.7024793388429752,
+   "stored": 0.7024793388429752
+  },
+  {
+   "name": "last_real_token: curve static m=4 saving",
+   "ok": true,
+   "ours": 0.41470994084935353,
+   "stored": 0.41470994084935353
+  },
+  {
+   "name": "last_real_token: curve static m=5 knob",
+   "ok": true,
+   "ours": 5,
+   "stored": 5
+  },
+  {
+   "name": "last_real_token: curve static m=5 accuracy",
+   "ok": true,
+   "ours": 0.7045454545454546,
+   "stored": 0.7045454545454546
+  },
+  {
+   "name": "last_real_token: curve static m=5 saving",
+   "ok": true,
+   "ours": 0.3552169380196817,
+   "stored": 0.3552169380196817
+  },
+  {
+   "name": "last_real_token: curve static m=6 knob",
+   "ok": true,
+   "ours": 6,
+   "stored": 6
+  },
+  {
+   "name": "last_real_token: curve static m=6 accuracy",
+   "ok": true,
+   "ours": 0.71900826446281,
+   "stored": 0.71900826446281
+  },
+  {
+   "name": "last_real_token: curve static m=6 saving",
+   "ok": true,
+   "ours": 0.3099321439587699,
+   "stored": 0.3099321439587699
+  },
+  {
+   "name": "last_real_token: curve static m=7 knob",
+   "ok": true,
+   "ours": 7,
+   "stored": 7
+  },
+  {
+   "name": "last_real_token: curve static m=7 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "last_real_token: curve static m=7 saving",
+   "ok": true,
+   "ours": 0.2802496774190848,
+   "stored": 0.2802496774190848
+  },
+  {
+   "name": "last_real_token: curve static m=8 knob",
+   "ok": true,
+   "ours": 8,
+   "stored": 8
+  },
+  {
+   "name": "last_real_token: curve static m=8 accuracy",
+   "ok": true,
+   "ours": 0.7086776859504132,
+   "stored": 0.7086776859504132
+  },
+  {
+   "name": "last_real_token: curve static m=8 saving",
+   "ok": true,
+   "ours": 0.2503889176976072,
+   "stored": 0.2503889176976072
+  },
+  {
+   "name": "last_real_token: curve static m=9 knob",
+   "ok": true,
+   "ours": 9,
+   "stored": 9
+  },
+  {
+   "name": "last_real_token: curve static m=9 accuracy",
+   "ok": true,
+   "ours": 0.7024793388429752,
+   "stored": 0.7024793388429752
+  },
+  {
+   "name": "last_real_token: curve static m=9 saving",
+   "ok": true,
+   "ours": 0.22516294364554312,
+   "stored": 0.22516294364554312
+  },
+  {
+   "name": "last_real_token: curve static m=10 knob",
+   "ok": true,
+   "ours": 10,
+   "stored": 10
+  },
+  {
+   "name": "last_real_token: curve static m=10 accuracy",
+   "ok": true,
+   "ours": 0.7148760330578512,
+   "stored": 0.7148760330578512
+  },
+  {
+   "name": "last_real_token: curve static m=10 saving",
+   "ok": true,
+   "ours": 0.20339820108038975,
+   "stored": 0.20339820108038975
+  },
+  {
+   "name": "last_real_token: curve static m=11 knob",
+   "ok": true,
+   "ours": 11,
+   "stored": 11
+  },
+  {
+   "name": "last_real_token: curve static m=11 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "last_real_token: curve static m=11 saving",
+   "ok": true,
+   "ours": 0.18339839360354382,
+   "stored": 0.18339839360354382
+  },
+  {
+   "name": "last_real_token: curve static m=12 knob",
+   "ok": true,
+   "ours": 12,
+   "stored": 12
+  },
+  {
+   "name": "last_real_token: curve static m=12 accuracy",
+   "ok": true,
+   "ours": 0.7148760330578512,
+   "stored": 0.7148760330578512
+  },
+  {
+   "name": "last_real_token: curve static m=12 saving",
+   "ok": true,
+   "ours": 0.1627159659870181,
+   "stored": 0.1627159659870181
+  },
+  {
+   "name": "last_real_token: curve static m=13 knob",
+   "ok": true,
+   "ours": 13,
+   "stored": 13
+  },
+  {
+   "name": "last_real_token: curve static m=13 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "last_real_token: curve static m=13 saving",
+   "ok": true,
+   "ours": 0.14629667064687357,
+   "stored": 0.14629667064687357
+  },
+  {
+   "name": "last_real_token: curve static m=14 knob",
+   "ok": true,
+   "ours": 14,
+   "stored": 14
+  },
+  {
+   "name": "last_real_token: curve static m=14 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "last_real_token: curve static m=14 saving",
+   "ok": true,
+   "ours": 0.13356921604990202,
+   "stored": 0.13356921604990202
+  },
+  {
+   "name": "last_real_token: curve static m=15 knob",
+   "ok": true,
+   "ours": 15,
+   "stored": 15
+  },
+  {
+   "name": "last_real_token: curve static m=15 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "last_real_token: curve static m=15 saving",
+   "ok": true,
+   "ours": 0.12028553694916932,
+   "stored": 0.12028553694916932
+  },
+  {
+   "name": "last_real_token: curve static m=16 knob",
+   "ok": true,
+   "ours": 16,
+   "stored": 16
+  },
+  {
+   "name": "last_real_token: curve static m=16 accuracy",
+   "ok": true,
+   "ours": 0.7252066115702479,
+   "stored": 0.7252066115702479
+  },
+  {
+   "name": "last_real_token: curve static m=16 saving",
+   "ok": true,
+   "ours": 0.10943099781821042,
+   "stored": 0.10943099781821042
+  },
+  {
+   "name": "last_real_token: curve static m=17 knob",
+   "ok": true,
+   "ours": 17,
+   "stored": 17
+  },
+  {
+   "name": "last_real_token: curve static m=17 accuracy",
+   "ok": true,
+   "ours": 0.71900826446281,
+   "stored": 0.71900826446281
+  },
+  {
+   "name": "last_real_token: curve static m=17 saving",
+   "ok": true,
+   "ours": 0.09890249246334626,
+   "stored": 0.09890249246334626
+  },
+  {
+   "name": "last_real_token: curve static m=18 knob",
+   "ok": true,
+   "ours": 18,
+   "stored": 18
+  },
+  {
+   "name": "last_real_token: curve static m=18 accuracy",
+   "ok": true,
+   "ours": 0.7231404958677686,
+   "stored": 0.7231404958677686
+  },
+  {
+   "name": "last_real_token: curve static m=18 saving",
+   "ok": true,
+   "ours": 0.08742434572470947,
+   "stored": 0.08742434572470947
+  },
+  {
+   "name": "last_real_token: curve static m=19 knob",
+   "ok": true,
+   "ours": 19,
+   "stored": 19
+  },
+  {
+   "name": "last_real_token: curve static m=19 accuracy",
+   "ok": true,
+   "ours": 0.7231404958677686,
+   "stored": 0.7231404958677686
+  },
+  {
+   "name": "last_real_token: curve static m=19 saving",
+   "ok": true,
+   "ours": 0.07950076234983716,
+   "stored": 0.07950076234983716
+  },
+  {
+   "name": "last_real_token: curve static m=20 knob",
+   "ok": true,
+   "ours": 20,
+   "stored": 20
+  },
+  {
+   "name": "last_real_token: curve static m=20 accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "last_real_token: curve static m=20 saving",
+   "ok": true,
+   "ours": 0.0703634460472694,
+   "stored": 0.0703634460472694
+  },
+  {
+   "name": "last_real_token: E8-1 point equals t=0.85 point",
+   "ok": true,
+   "ours": -0.0020661157024793875,
+   "stored": -0.0020661157024793875
+  },
+  {
+   "name": "last_real_token: E8-1 interval equals t=0.85 stream 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "last_real_token: E8-1 margin",
+   "ok": true,
+   "ours": 0.02,
+   "stored": 0.02
+  },
+  {
+   "name": "last_real_token: E8-1 reading side follows from its interval",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: E8-1 equivalence follows from its interval",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: E8-2 point equals t=0.85 point",
+   "ok": true,
+   "ours": -0.0013420719952660365,
+   "stored": -0.0013420719952660365
+  },
+  {
+   "name": "last_real_token: E8-2 interval equals t=0.85 stream 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "last_real_token: E8-2 margin",
+   "ok": true,
+   "ours": 0.02,
+   "stored": 0.02
+  },
+  {
+   "name": "last_real_token: E8-2 reading side follows from its interval",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: E8-2 equivalence follows from its interval",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: E8-3 point equals t=0.85 point",
+   "ok": true,
+   "ours": 0.008264462809917328,
+   "stored": 0.008264462809917328
+  },
+  {
+   "name": "last_real_token: E8-3 interval equals t=0.85 stream 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "last_real_token: E8-3 margin",
+   "ok": true,
+   "ours": 0.02,
+   "stored": 0.02
+  },
+  {
+   "name": "last_real_token: E8-3 reading side follows from its interval",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "last_real_token: E8-3 equivalence follows from its interval",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "last_real_token: identity: non-mixed traces have equal accuracy under every rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "padded: input integrity (lengths, rising tokens, finite scores, unique ids)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "padded: cohort ids scored",
+   "ok": true,
+   "detail": "484 of 486 cohort ids with chunks"
+  },
+  {
+   "name": "padded: n_traces",
+   "ok": true,
+   "ours": 484,
+   "stored": 484
+  },
+  {
+   "name": "padded: n_chunks",
+   "ok": true,
+   "ours": 3425,
+   "stored": 3425
+  },
+  {
+   "name": "padded: mixed_traces",
+   "ok": true,
+   "ours": 144,
+   "stored": 144
+  },
+  {
+   "name": "padded: max_chunks",
+   "ok": true,
+   "ours": 66,
+   "stored": 66
+  },
+  {
+   "name": "padded: n_boot 10000 and streams 0 to 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "padded: t=0.8 point probe_accuracy",
+   "ok": true,
+   "ours": 0.7252066115702479,
+   "stored": 0.7252066115702479
+  },
+  {
+   "name": "padded: t=0.8 point probe_saving",
+   "ok": true,
+   "ours": 0.1827998977116112,
+   "stored": 0.1827998977116112
+  },
+  {
+   "name": "padded: t=0.8 point no_exit_accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "padded: t=0.8 point probe_minus_no_exit",
+   "ok": true,
+   "ours": -0.0020661157024793875,
+   "stored": -0.0020661157024793875
+  },
+  {
+   "name": "padded: t=0.8 point question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7128099173553719,
+   "stored": 0.7128099173553719
+  },
+  {
+   "name": "padded: t=0.8 point probe_minus_question_only",
+   "ok": true,
+   "ours": 0.012396694214875992,
+   "stored": 0.012396694214875992
+  },
+  {
+   "name": "padded: t=0.8 point trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7024793388429752,
+   "stored": 0.7024793388429752
+  },
+  {
+   "name": "padded: t=0.8 point probe_minus_trace_mean",
+   "ok": true,
+   "ours": 0.022727272727272707,
+   "stored": 0.022727272727272707
+  },
+  {
+   "name": "padded: t=0.8 point static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7168823607227212,
+   "stored": 0.7168823607227212
+  },
+  {
+   "name": "padded: t=0.8 point probe_minus_static",
+   "ok": true,
+   "ours": 0.008324250847526748,
+   "stored": 0.008324250847526748
+  },
+  {
+   "name": "padded: t=0.8 descriptive traces_stopped_before_last_chunk",
+   "ok": true,
+   "ours": 204,
+   "stored": 204
+  },
+  {
+   "name": "padded: t=0.8 descriptive of_them_mixed",
+   "ok": true,
+   "ours": 58,
+   "stored": 58
+  },
+  {
+   "name": "padded: t=0.8 descriptive mixed_early_correct_at_stop",
+   "ok": true,
+   "ours": 36,
+   "stored": 36
+  },
+  {
+   "name": "padded: t=0.8 descriptive mixed_early_correct_at_last_chunk",
+   "ok": true,
+   "ours": 37,
+   "stored": 37
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree probe_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree probe_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree no_exit_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree probe_minus_no_exit",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree probe_minus_question_only",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree probe_minus_trace_mean",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 stored streams_agree probe_minus_static",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.8 reading side question_only from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.8 reading equivalence question_only from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: t=0.8 reading side static from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.8 reading equivalence static from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: t=0.8 reading side trace_mean from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.8 reading equivalence trace_mean from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6859504132231405,
+   "stored": 0.6859504132231405
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7644628099173554,
+   "stored": 0.7644628099173554
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.13623517424580875,
+   "stored": 0.13606649488116676
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.23288365651537546,
+   "stored": 0.23473791481187878
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6859504132231405,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7665289256198347,
+   "stored": 0.7665289256198347
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": -0.024793388429752095,
+   "stored": -0.024793388429752095
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": 0.02066115702479343,
+   "stored": 0.02066115702479343
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6673553719008265,
+   "stored": 0.6673553719008264
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7528855641578222,
+   "stored": 0.7541322314049587
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": -0.012396694214876103,
+   "stored": -0.012667743841469337
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": 0.04338842975206603,
+   "stored": 0.04338842975206603
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6590909090909091,
+   "stored": 0.6590909090909091
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7458677685950413,
+   "stored": 0.7458677685950413
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": -0.004132231404958664,
+   "stored": -0.004132231404958664
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": 0.04958677685950419,
+   "stored": 0.051652892561983355
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6740982139789595,
+   "stored": 0.6750552251643163
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7516706453947679,
+   "stored": 0.753248955043323
+  },
+  {
+   "name": "padded: t=0.8 own-stream lo probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": -0.015001167794464532,
+   "stored": -0.015215153090619646
+  },
+  {
+   "name": "padded: t=0.8 own-stream hi probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": 0.037190082644628086,
+   "stored": 0.03776078726898227
+  },
+  {
+   "name": "padded: t=0.8 reading side question_only on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.8 reading side static on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.8 reading side trace_mean on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.85 point probe_accuracy",
+   "ok": true,
+   "ours": 0.7252066115702479,
+   "stored": 0.7252066115702479
+  },
+  {
+   "name": "padded: t=0.85 point probe_saving",
+   "ok": true,
+   "ours": 0.0973853263037271,
+   "stored": 0.0973853263037271
+  },
+  {
+   "name": "padded: t=0.85 point no_exit_accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "padded: t=0.85 point probe_minus_no_exit",
+   "ok": true,
+   "ours": -0.0020661157024793875,
+   "stored": -0.0020661157024793875
+  },
+  {
+   "name": "padded: t=0.85 point question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7334710743801653,
+   "stored": 0.7334710743801653
+  },
+  {
+   "name": "padded: t=0.85 point probe_minus_question_only",
+   "ok": true,
+   "ours": -0.008264462809917439,
+   "stored": -0.008264462809917439
+  },
+  {
+   "name": "padded: t=0.85 point trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.71900826446281,
+   "stored": 0.71900826446281
+  },
+  {
+   "name": "padded: t=0.85 point probe_minus_trace_mean",
+   "ok": true,
+   "ours": 0.00619834710743794,
+   "stored": 0.00619834710743794
+  },
+  {
+   "name": "padded: t=0.85 point static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7195544573103204,
+   "stored": 0.7195544573103204
+  },
+  {
+   "name": "padded: t=0.85 point probe_minus_static",
+   "ok": true,
+   "ours": 0.005652154259927489,
+   "stored": 0.005652154259927489
+  },
+  {
+   "name": "padded: t=0.85 descriptive traces_stopped_before_last_chunk",
+   "ok": true,
+   "ours": 138,
+   "stored": 138
+  },
+  {
+   "name": "padded: t=0.85 descriptive of_them_mixed",
+   "ok": true,
+   "ours": 37,
+   "stored": 37
+  },
+  {
+   "name": "padded: t=0.85 descriptive mixed_early_correct_at_stop",
+   "ok": true,
+   "ours": 24,
+   "stored": 24
+  },
+  {
+   "name": "padded: t=0.85 descriptive mixed_early_correct_at_last_chunk",
+   "ok": true,
+   "ours": 25,
+   "stored": 25
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree probe_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree probe_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree no_exit_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree probe_minus_no_exit",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree probe_minus_question_only",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree probe_minus_trace_mean",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 stored streams_agree probe_minus_static",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.85 reading side question_only from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.85 reading equivalence question_only from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: t=0.85 reading side static from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.85 reading equivalence static from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: t=0.85 reading side trace_mean from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.85 reading equivalence trace_mean from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6838842975206612,
+   "stored": 0.6859504132231405
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7644628099173554,
+   "stored": 0.7644628099173554
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.06797589878963979,
+   "stored": 0.0680314226037279
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.13257755207677585,
+   "stored": 0.13253811983046215
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6859504132231405,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7665289256198347,
+   "stored": 0.7665289256198347
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": -0.018646694214876088,
+   "stored": -0.02066115702479332
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": 0.01446280991735538,
+   "stored": 0.01446280991735538
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6880165289256198,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.768595041322314,
+   "stored": 0.7685950413223142
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": -0.02685950413223137,
+   "stored": -0.024793388429752206
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": 0.016528925619834767,
+   "stored": 0.016528925619834767
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6776859504132231,
+   "stored": 0.6776859504132231
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7582644628099173,
+   "stored": 0.758776440702193
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": -0.012396694214875992,
+   "stored": -0.012396694214875992
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": 0.026296208131318357,
+   "stored": 0.02616985039174922
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6822843838065461,
+   "stored": 0.6828117896568433
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.7590082090435697,
+   "stored": 0.7602490326235959
+  },
+  {
+   "name": "padded: t=0.85 own-stream lo probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": -0.016940696318054296,
+   "stored": -0.01692958471305292
+  },
+  {
+   "name": "padded: t=0.85 own-stream hi probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": 0.024451681688255768,
+   "stored": 0.024435222241911986
+  },
+  {
+   "name": "padded: t=0.85 reading side question_only on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.85 reading side static on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.85 reading side trace_mean on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.9 point probe_accuracy",
+   "ok": true,
+   "ours": 0.7355371900826446,
+   "stored": 0.7355371900826446
+  },
+  {
+   "name": "padded: t=0.9 point probe_saving",
+   "ok": true,
+   "ours": 0.0352874014940634,
+   "stored": 0.0352874014940634
+  },
+  {
+   "name": "padded: t=0.9 point no_exit_accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "padded: t=0.9 point probe_minus_no_exit",
+   "ok": true,
+   "ours": 0.008264462809917328,
+   "stored": 0.008264462809917328
+  },
+  {
+   "name": "padded: t=0.9 point question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.731404958677686,
+   "stored": 0.731404958677686
+  },
+  {
+   "name": "padded: t=0.9 point probe_minus_question_only",
+   "ok": true,
+   "ours": 0.004132231404958664,
+   "stored": 0.004132231404958664
+  },
+  {
+   "name": "padded: t=0.9 point trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7252066115702479,
+   "stored": 0.7252066115702479
+  },
+  {
+   "name": "padded: t=0.9 point probe_minus_trace_mean",
+   "ok": true,
+   "ours": 0.010330578512396715,
+   "stored": 0.010330578512396715
+  },
+  {
+   "name": "padded: t=0.9 point static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": 0.7231404958677686,
+   "stored": 0.7231404958677686
+  },
+  {
+   "name": "padded: t=0.9 point probe_minus_static",
+   "ok": true,
+   "ours": 0.012396694214875992,
+   "stored": 0.012396694214875992
+  },
+  {
+   "name": "padded: t=0.9 descriptive traces_stopped_before_last_chunk",
+   "ok": true,
+   "ours": 64,
+   "stored": 64
+  },
+  {
+   "name": "padded: t=0.9 descriptive of_them_mixed",
+   "ok": true,
+   "ours": 14,
+   "stored": 14
+  },
+  {
+   "name": "padded: t=0.9 descriptive mixed_early_correct_at_stop",
+   "ok": true,
+   "ours": 11,
+   "stored": 11
+  },
+  {
+   "name": "padded: t=0.9 descriptive mixed_early_correct_at_last_chunk",
+   "ok": true,
+   "ours": 7,
+   "stored": 7
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree probe_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree probe_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree no_exit_accuracy",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree probe_minus_no_exit",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree question_only_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree probe_minus_question_only",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree trace_mean_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree probe_minus_trace_mean",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree static_accuracy_at_matched_saving",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 stored streams_agree probe_minus_static",
+   "ok": true,
+   "ours": true,
+   "stored": true
+  },
+  {
+   "name": "padded: t=0.9 reading side question_only from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.9 reading equivalence question_only from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: t=0.9 reading side static from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.9 reading equivalence static from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: t=0.9 reading side trace_mean from stored stream 0",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.9 reading equivalence trace_mean from stored stream 0",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6962809917355371,
+   "stored": 0.6962809917355371
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi probe_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7727272727272727,
+   "stored": 0.7747933884297521
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.019357531883992272,
+   "stored": 0.019729845100323468
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi probe_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.05635107818619715,
+   "stored": 0.05625083432819813
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.6859504132231405,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi no_exit_accuracy vs stored stream 0",
+   "ok": true,
+   "ours": 0.7665289256198347,
+   "stored": 0.7665289256198347
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": -0.0020661157024793875,
+   "stored": -0.0020661157024793875
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi probe_minus_no_exit vs stored stream 0",
+   "ok": true,
+   "ours": 0.02066115702479332,
+   "stored": 0.02066115702479332
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6880165289256198,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi question_only_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.768595041322314,
+   "stored": 0.768595041322314
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": -0.008264462809917328,
+   "stored": -0.007678709823868147
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi probe_minus_question_only vs stored stream 0",
+   "ok": true,
+   "ours": 0.022727272727272707,
+   "stored": 0.022727272727272707
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6818181818181818,
+   "stored": 0.6818181818181819
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi trace_mean_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.762396694214876,
+   "stored": 0.762396694214876
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": -0.0020661157024793875,
+   "stored": -0.0020661157024793875
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi probe_minus_trace_mean vs stored stream 0",
+   "ok": true,
+   "ours": 0.02892561983471076,
+   "stored": 0.028925619834710647
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.6838842975206612,
+   "stored": 0.6838842975206612
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi static_accuracy_at_matched_saving vs stored stream 0",
+   "ok": true,
+   "ours": 0.762396694214876,
+   "stored": 0.763178570490771
+  },
+  {
+   "name": "padded: t=0.9 own-stream lo probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": -0.0016553613338340068,
+   "stored": -0.0019098915630934687
+  },
+  {
+   "name": "padded: t=0.9 own-stream hi probe_minus_static vs stored stream 0",
+   "ok": true,
+   "ours": 0.024793388429752095,
+   "stored": 0.024793388429752095
+  },
+  {
+   "name": "padded: t=0.9 reading side question_only on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.9 reading side static on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "padded: t=0.9 reading side trace_mean on own stream",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "padded: curve probe length",
+   "ok": true,
+   "detail": "20 vs 20"
+  },
+  {
+   "name": "padded: curve probe threshold=0.05 knob",
+   "ok": true,
+   "ours": 0.05,
+   "stored": 0.05
+  },
+  {
+   "name": "padded: curve probe threshold=0.05 accuracy",
+   "ok": true,
+   "ours": 0.6714876033057852,
+   "stored": 0.6714876033057852
+  },
+  {
+   "name": "padded: curve probe threshold=0.05 saving",
+   "ok": true,
+   "ours": 0.7389536701400354,
+   "stored": 0.7389536701400354
+  },
+  {
+   "name": "padded: curve probe threshold=0.1 knob",
+   "ok": true,
+   "ours": 0.1,
+   "stored": 0.1
+  },
+  {
+   "name": "padded: curve probe threshold=0.1 accuracy",
+   "ok": true,
+   "ours": 0.6714876033057852,
+   "stored": 0.6714876033057852
+  },
+  {
+   "name": "padded: curve probe threshold=0.1 saving",
+   "ok": true,
+   "ours": 0.73757127018825,
+   "stored": 0.73757127018825
+  },
+  {
+   "name": "padded: curve probe threshold=0.15 knob",
+   "ok": true,
+   "ours": 0.15,
+   "stored": 0.15
+  },
+  {
+   "name": "padded: curve probe threshold=0.15 accuracy",
+   "ok": true,
+   "ours": 0.6756198347107438,
+   "stored": 0.6756198347107438
+  },
+  {
+   "name": "padded: curve probe threshold=0.15 saving",
+   "ok": true,
+   "ours": 0.7278999113974962,
+   "stored": 0.7278999113974962
+  },
+  {
+   "name": "padded: curve probe threshold=0.2 knob",
+   "ok": true,
+   "ours": 0.2,
+   "stored": 0.2
+  },
+  {
+   "name": "padded: curve probe threshold=0.2 accuracy",
+   "ok": true,
+   "ours": 0.6756198347107438,
+   "stored": 0.6756198347107438
+  },
+  {
+   "name": "padded: curve probe threshold=0.2 saving",
+   "ok": true,
+   "ours": 0.7233099082878288,
+   "stored": 0.7233099082878288
+  },
+  {
+   "name": "padded: curve probe threshold=0.25 knob",
+   "ok": true,
+   "ours": 0.25,
+   "stored": 0.25
+  },
+  {
+   "name": "padded: curve probe threshold=0.25 accuracy",
+   "ok": true,
+   "ours": 0.6797520661157025,
+   "stored": 0.6797520661157025
+  },
+  {
+   "name": "padded: curve probe threshold=0.25 saving",
+   "ok": true,
+   "ours": 0.7163418256970698,
+   "stored": 0.7163418256970698
+  },
+  {
+   "name": "padded: curve probe threshold=0.3 knob",
+   "ok": true,
+   "ours": 0.3,
+   "stored": 0.3
+  },
+  {
+   "name": "padded: curve probe threshold=0.3 accuracy",
+   "ok": true,
+   "ours": 0.6818181818181818,
+   "stored": 0.6818181818181818
+  },
+  {
+   "name": "padded: curve probe threshold=0.3 saving",
+   "ok": true,
+   "ours": 0.7057199884653519,
+   "stored": 0.7057199884653519
+  },
+  {
+   "name": "padded: curve probe threshold=0.35 knob",
+   "ok": true,
+   "ours": 0.35,
+   "stored": 0.35
+  },
+  {
+   "name": "padded: curve probe threshold=0.35 accuracy",
+   "ok": true,
+   "ours": 0.6818181818181818,
+   "stored": 0.6818181818181818
+  },
+  {
+   "name": "padded: curve probe threshold=0.35 saving",
+   "ok": true,
+   "ours": 0.6876655019015847,
+   "stored": 0.6876655019015847
+  },
+  {
+   "name": "padded: curve probe threshold=0.4 knob",
+   "ok": true,
+   "ours": 0.4,
+   "stored": 0.4
+  },
+  {
+   "name": "padded: curve probe threshold=0.4 accuracy",
+   "ok": true,
+   "ours": 0.6880165289256198,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "padded: curve probe threshold=0.4 saving",
+   "ok": true,
+   "ours": 0.6659154078372828,
+   "stored": 0.6659154078372828
+  },
+  {
+   "name": "padded: curve probe threshold=0.45 knob",
+   "ok": true,
+   "ours": 0.45,
+   "stored": 0.45
+  },
+  {
+   "name": "padded: curve probe threshold=0.45 accuracy",
+   "ok": true,
+   "ours": 0.6838842975206612,
+   "stored": 0.6838842975206612
+  },
+  {
+   "name": "padded: curve probe threshold=0.45 saving",
+   "ok": true,
+   "ours": 0.64080076239169,
+   "stored": 0.64080076239169
+  },
+  {
+   "name": "padded: curve probe threshold=0.5 knob",
+   "ok": true,
+   "ours": 0.5,
+   "stored": 0.5
+  },
+  {
+   "name": "padded: curve probe threshold=0.5 accuracy",
+   "ok": true,
+   "ours": 0.6880165289256198,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "padded: curve probe threshold=0.5 saving",
+   "ok": true,
+   "ours": 0.6160213583512987,
+   "stored": 0.6160213583512987
+  },
+  {
+   "name": "padded: curve probe threshold=0.55 knob",
+   "ok": true,
+   "ours": 0.55,
+   "stored": 0.55
+  },
+  {
+   "name": "padded: curve probe threshold=0.55 accuracy",
+   "ok": true,
+   "ours": 0.6880165289256198,
+   "stored": 0.6880165289256198
+  },
+  {
+   "name": "padded: curve probe threshold=0.55 saving",
+   "ok": true,
+   "ours": 0.5739575603633331,
+   "stored": 0.5739575603633331
+  },
+  {
+   "name": "padded: curve probe threshold=0.6 knob",
+   "ok": true,
+   "ours": 0.6,
+   "stored": 0.6
+  },
+  {
+   "name": "padded: curve probe threshold=0.6 accuracy",
+   "ok": true,
+   "ours": 0.6962809917355371,
+   "stored": 0.6962809917355371
+  },
+  {
+   "name": "padded: curve probe threshold=0.6 saving",
+   "ok": true,
+   "ours": 0.5116579047705145,
+   "stored": 0.5116579047705145
+  },
+  {
+   "name": "padded: curve probe threshold=0.65 knob",
+   "ok": true,
+   "ours": 0.65,
+   "stored": 0.65
+  },
+  {
+   "name": "padded: curve probe threshold=0.65 accuracy",
+   "ok": true,
+   "ours": 0.6921487603305785,
+   "stored": 0.6921487603305785
+  },
+  {
+   "name": "padded: curve probe threshold=0.65 saving",
+   "ok": true,
+   "ours": 0.45346568881645555,
+   "stored": 0.45346568881645555
+  },
+  {
+   "name": "padded: curve probe threshold=0.7 knob",
+   "ok": true,
+   "ours": 0.7,
+   "stored": 0.7
+  },
+  {
+   "name": "padded: curve probe threshold=0.7 accuracy",
+   "ok": true,
+   "ours": 0.7004132231404959,
+   "stored": 0.7004132231404959
+  },
+  {
+   "name": "padded: curve probe threshold=0.7 saving",
+   "ok": true,
+   "ours": 0.37885752575101816,
+   "stored": 0.37885752575101816
+  },
+  {
+   "name": "padded: curve probe threshold=0.75 knob",
+   "ok": true,
+   "ours": 0.75,
+   "stored": 0.75
+  },
+  {
+   "name": "padded: curve probe threshold=0.75 accuracy",
+   "ok": true,
+   "ours": 0.7066115702479339,
+   "stored": 0.7066115702479339
+  },
+  {
+   "name": "padded: curve probe threshold=0.75 saving",
+   "ok": true,
+   "ours": 0.2894694438550167,
+   "stored": 0.2894694438550167
+  },
+  {
+   "name": "padded: curve probe threshold=0.8 knob",
+   "ok": true,
+   "ours": 0.8,
+   "stored": 0.8
+  },
+  {
+   "name": "padded: curve probe threshold=0.8 accuracy",
+   "ok": true,
+   "ours": 0.7252066115702479,
+   "stored": 0.7252066115702479
+  },
+  {
+   "name": "padded: curve probe threshold=0.8 saving",
+   "ok": true,
+   "ours": 0.1827998977116112,
+   "stored": 0.1827998977116112
+  },
+  {
+   "name": "padded: curve probe threshold=0.85 knob",
+   "ok": true,
+   "ours": 0.85,
+   "stored": 0.85
+  },
+  {
+   "name": "padded: curve probe threshold=0.85 accuracy",
+   "ok": true,
+   "ours": 0.7252066115702479,
+   "stored": 0.7252066115702479
+  },
+  {
+   "name": "padded: curve probe threshold=0.85 saving",
+   "ok": true,
+   "ours": 0.0973853263037271,
+   "stored": 0.0973853263037271
+  },
+  {
+   "name": "padded: curve probe threshold=0.9 knob",
+   "ok": true,
+   "ours": 0.9,
+   "stored": 0.9
+  },
+  {
+   "name": "padded: curve probe threshold=0.9 accuracy",
+   "ok": true,
+   "ours": 0.7355371900826446,
+   "stored": 0.7355371900826446
+  },
+  {
+   "name": "padded: curve probe threshold=0.9 saving",
+   "ok": true,
+   "ours": 0.0352874014940634,
+   "stored": 0.0352874014940634
+  },
+  {
+   "name": "padded: curve probe threshold=0.95 knob",
+   "ok": true,
+   "ours": 0.95,
+   "stored": 0.95
+  },
+  {
+   "name": "padded: curve probe threshold=0.95 accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "padded: curve probe threshold=0.95 saving",
+   "ok": true,
+   "ours": 0.0029564860004277493,
+   "stored": 0.0029564860004277493
+  },
+  {
+   "name": "padded: curve probe threshold=0.98 knob",
+   "ok": true,
+   "ours": 0.98,
+   "stored": 0.98
+  },
+  {
+   "name": "padded: curve probe threshold=0.98 accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "padded: curve probe threshold=0.98 saving",
+   "ok": true,
+   "ours": 0.0003323117050311186,
+   "stored": 0.0003323117050311186
+  },
+  {
+   "name": "padded: curve static length",
+   "ok": true,
+   "detail": "20 vs 20"
+  },
+  {
+   "name": "padded: curve static m=1 knob",
+   "ok": true,
+   "ours": 1,
+   "stored": 1
+  },
+  {
+   "name": "padded: curve static m=1 accuracy",
+   "ok": true,
+   "ours": 0.6714876033057852,
+   "stored": 0.6714876033057852
+  },
+  {
+   "name": "padded: curve static m=1 saving",
+   "ok": true,
+   "ours": 0.7389536701400354,
+   "stored": 0.7389536701400354
+  },
+  {
+   "name": "padded: curve static m=2 knob",
+   "ok": true,
+   "ours": 2,
+   "stored": 2
+  },
+  {
+   "name": "padded: curve static m=2 accuracy",
+   "ok": true,
+   "ours": 0.6983471074380165,
+   "stored": 0.6983471074380165
+  },
+  {
+   "name": "padded: curve static m=2 saving",
+   "ok": true,
+   "ours": 0.5904547020222883,
+   "stored": 0.5904547020222883
+  },
+  {
+   "name": "padded: curve static m=3 knob",
+   "ok": true,
+   "ours": 3,
+   "stored": 3
+  },
+  {
+   "name": "padded: curve static m=3 accuracy",
+   "ok": true,
+   "ours": 0.6818181818181818,
+   "stored": 0.6818181818181818
+  },
+  {
+   "name": "padded: curve static m=3 saving",
+   "ok": true,
+   "ours": 0.495159507525772,
+   "stored": 0.495159507525772
+  },
+  {
+   "name": "padded: curve static m=4 knob",
+   "ok": true,
+   "ours": 4,
+   "stored": 4
+  },
+  {
+   "name": "padded: curve static m=4 accuracy",
+   "ok": true,
+   "ours": 0.7024793388429752,
+   "stored": 0.7024793388429752
+  },
+  {
+   "name": "padded: curve static m=4 saving",
+   "ok": true,
+   "ours": 0.41470994084935353,
+   "stored": 0.41470994084935353
+  },
+  {
+   "name": "padded: curve static m=5 knob",
+   "ok": true,
+   "ours": 5,
+   "stored": 5
+  },
+  {
+   "name": "padded: curve static m=5 accuracy",
+   "ok": true,
+   "ours": 0.7045454545454546,
+   "stored": 0.7045454545454546
+  },
+  {
+   "name": "padded: curve static m=5 saving",
+   "ok": true,
+   "ours": 0.3552169380196817,
+   "stored": 0.3552169380196817
+  },
+  {
+   "name": "padded: curve static m=6 knob",
+   "ok": true,
+   "ours": 6,
+   "stored": 6
+  },
+  {
+   "name": "padded: curve static m=6 accuracy",
+   "ok": true,
+   "ours": 0.71900826446281,
+   "stored": 0.71900826446281
+  },
+  {
+   "name": "padded: curve static m=6 saving",
+   "ok": true,
+   "ours": 0.3099321439587699,
+   "stored": 0.3099321439587699
+  },
+  {
+   "name": "padded: curve static m=7 knob",
+   "ok": true,
+   "ours": 7,
+   "stored": 7
+  },
+  {
+   "name": "padded: curve static m=7 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "padded: curve static m=7 saving",
+   "ok": true,
+   "ours": 0.2802496774190848,
+   "stored": 0.2802496774190848
+  },
+  {
+   "name": "padded: curve static m=8 knob",
+   "ok": true,
+   "ours": 8,
+   "stored": 8
+  },
+  {
+   "name": "padded: curve static m=8 accuracy",
+   "ok": true,
+   "ours": 0.7086776859504132,
+   "stored": 0.7086776859504132
+  },
+  {
+   "name": "padded: curve static m=8 saving",
+   "ok": true,
+   "ours": 0.2503889176976072,
+   "stored": 0.2503889176976072
+  },
+  {
+   "name": "padded: curve static m=9 knob",
+   "ok": true,
+   "ours": 9,
+   "stored": 9
+  },
+  {
+   "name": "padded: curve static m=9 accuracy",
+   "ok": true,
+   "ours": 0.7024793388429752,
+   "stored": 0.7024793388429752
+  },
+  {
+   "name": "padded: curve static m=9 saving",
+   "ok": true,
+   "ours": 0.22516294364554312,
+   "stored": 0.22516294364554312
+  },
+  {
+   "name": "padded: curve static m=10 knob",
+   "ok": true,
+   "ours": 10,
+   "stored": 10
+  },
+  {
+   "name": "padded: curve static m=10 accuracy",
+   "ok": true,
+   "ours": 0.7148760330578512,
+   "stored": 0.7148760330578512
+  },
+  {
+   "name": "padded: curve static m=10 saving",
+   "ok": true,
+   "ours": 0.20339820108038975,
+   "stored": 0.20339820108038975
+  },
+  {
+   "name": "padded: curve static m=11 knob",
+   "ok": true,
+   "ours": 11,
+   "stored": 11
+  },
+  {
+   "name": "padded: curve static m=11 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "padded: curve static m=11 saving",
+   "ok": true,
+   "ours": 0.18339839360354382,
+   "stored": 0.18339839360354382
+  },
+  {
+   "name": "padded: curve static m=12 knob",
+   "ok": true,
+   "ours": 12,
+   "stored": 12
+  },
+  {
+   "name": "padded: curve static m=12 accuracy",
+   "ok": true,
+   "ours": 0.7148760330578512,
+   "stored": 0.7148760330578512
+  },
+  {
+   "name": "padded: curve static m=12 saving",
+   "ok": true,
+   "ours": 0.1627159659870181,
+   "stored": 0.1627159659870181
+  },
+  {
+   "name": "padded: curve static m=13 knob",
+   "ok": true,
+   "ours": 13,
+   "stored": 13
+  },
+  {
+   "name": "padded: curve static m=13 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "padded: curve static m=13 saving",
+   "ok": true,
+   "ours": 0.14629667064687357,
+   "stored": 0.14629667064687357
+  },
+  {
+   "name": "padded: curve static m=14 knob",
+   "ok": true,
+   "ours": 14,
+   "stored": 14
+  },
+  {
+   "name": "padded: curve static m=14 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "padded: curve static m=14 saving",
+   "ok": true,
+   "ours": 0.13356921604990202,
+   "stored": 0.13356921604990202
+  },
+  {
+   "name": "padded: curve static m=15 knob",
+   "ok": true,
+   "ours": 15,
+   "stored": 15
+  },
+  {
+   "name": "padded: curve static m=15 accuracy",
+   "ok": true,
+   "ours": 0.7169421487603306,
+   "stored": 0.7169421487603306
+  },
+  {
+   "name": "padded: curve static m=15 saving",
+   "ok": true,
+   "ours": 0.12028553694916932,
+   "stored": 0.12028553694916932
+  },
+  {
+   "name": "padded: curve static m=16 knob",
+   "ok": true,
+   "ours": 16,
+   "stored": 16
+  },
+  {
+   "name": "padded: curve static m=16 accuracy",
+   "ok": true,
+   "ours": 0.7252066115702479,
+   "stored": 0.7252066115702479
+  },
+  {
+   "name": "padded: curve static m=16 saving",
+   "ok": true,
+   "ours": 0.10943099781821042,
+   "stored": 0.10943099781821042
+  },
+  {
+   "name": "padded: curve static m=17 knob",
+   "ok": true,
+   "ours": 17,
+   "stored": 17
+  },
+  {
+   "name": "padded: curve static m=17 accuracy",
+   "ok": true,
+   "ours": 0.71900826446281,
+   "stored": 0.71900826446281
+  },
+  {
+   "name": "padded: curve static m=17 saving",
+   "ok": true,
+   "ours": 0.09890249246334626,
+   "stored": 0.09890249246334626
+  },
+  {
+   "name": "padded: curve static m=18 knob",
+   "ok": true,
+   "ours": 18,
+   "stored": 18
+  },
+  {
+   "name": "padded: curve static m=18 accuracy",
+   "ok": true,
+   "ours": 0.7231404958677686,
+   "stored": 0.7231404958677686
+  },
+  {
+   "name": "padded: curve static m=18 saving",
+   "ok": true,
+   "ours": 0.08742434572470947,
+   "stored": 0.08742434572470947
+  },
+  {
+   "name": "padded: curve static m=19 knob",
+   "ok": true,
+   "ours": 19,
+   "stored": 19
+  },
+  {
+   "name": "padded: curve static m=19 accuracy",
+   "ok": true,
+   "ours": 0.7231404958677686,
+   "stored": 0.7231404958677686
+  },
+  {
+   "name": "padded: curve static m=19 saving",
+   "ok": true,
+   "ours": 0.07950076234983716,
+   "stored": 0.07950076234983716
+  },
+  {
+   "name": "padded: curve static m=20 knob",
+   "ok": true,
+   "ours": 20,
+   "stored": 20
+  },
+  {
+   "name": "padded: curve static m=20 accuracy",
+   "ok": true,
+   "ours": 0.7272727272727273,
+   "stored": 0.7272727272727273
+  },
+  {
+   "name": "padded: curve static m=20 saving",
+   "ok": true,
+   "ours": 0.0703634460472694,
+   "stored": 0.0703634460472694
+  },
+  {
+   "name": "padded: E8-1 point equals t=0.85 point",
+   "ok": true,
+   "ours": -0.008264462809917439,
+   "stored": -0.008264462809917439
+  },
+  {
+   "name": "padded: E8-1 interval equals t=0.85 stream 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "padded: E8-1 margin",
+   "ok": true,
+   "ours": 0.02,
+   "stored": 0.02
+  },
+  {
+   "name": "padded: E8-1 reading side follows from its interval",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the question only rule at the same token saving",
+   "stored": "probe rule not shown to differ from the question only rule at the same token saving"
+  },
+  {
+   "name": "padded: E8-1 equivalence follows from its interval",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: E8-2 point equals t=0.85 point",
+   "ok": true,
+   "ours": 0.005652154259927489,
+   "stored": 0.005652154259927489
+  },
+  {
+   "name": "padded: E8-2 interval equals t=0.85 stream 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "padded: E8-2 margin",
+   "ok": true,
+   "ours": 0.02,
+   "stored": 0.02
+  },
+  {
+   "name": "padded: E8-2 reading side follows from its interval",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the static rule at the same token saving",
+   "stored": "probe rule not shown to differ from the static rule at the same token saving"
+  },
+  {
+   "name": "padded: E8-2 equivalence follows from its interval",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: E8-3 point equals t=0.85 point",
+   "ok": true,
+   "ours": 0.00619834710743794,
+   "stored": 0.00619834710743794
+  },
+  {
+   "name": "padded: E8-3 interval equals t=0.85 stream 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "padded: E8-3 margin",
+   "ok": true,
+   "ours": 0.02,
+   "stored": 0.02
+  },
+  {
+   "name": "padded: E8-3 reading side follows from its interval",
+   "ok": true,
+   "ours": "probe rule not shown to differ from the trace mean rule at the same token saving",
+   "stored": "probe rule not shown to differ from the trace mean rule at the same token saving"
+  },
+  {
+   "name": "padded: E8-3 equivalence follows from its interval",
+   "ok": true,
+   "ours": false,
+   "stored": false
+  },
+  {
+   "name": "padded: identity: non-mixed traces have equal accuracy under every rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "layouts share ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "layouts share labels and token lengths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "padded question-only score equals the last-real-token one",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reverse the chunk order of probe scores in mixed trace 0",
+   "rejected": true,
+   "caught_by": [
+    "last_real_token: t=0.8 point probe_saving",
+    "last_real_token: t=0.8 point static_accuracy_at_matched_saving",
+    "last_real_token: t=0.8 point probe_minus_static",
+    "last_real_token: t=0.85 point probe_saving",
+    "last_real_token: t=0.85 point static_accuracy_at_matched_saving",
+    "last_real_token: t=0.85 point probe_minus_static",
+    "last_real_token: curve probe threshold=0.1 saving",
+    "last_real_token: curve probe threshold=0.15 saving",
+    "last_real_token: curve probe threshold=0.2 saving",
+    "last_real_token: curve probe threshold=0.25 saving",
+    "last_real_token: curve probe threshold=0.3 saving",
+    "last_real_token: curve probe threshold=0.35 saving"
+   ],
+   "n_caught": 22
+  },
+  {
+   "name": "move the chunk-0 probe score of trace 0 across 0.85",
+   "rejected": true,
+   "caught_by": [
+    "last_real_token: t=0.8 point probe_saving",
+    "last_real_token: t=0.8 point static_accuracy_at_matched_saving",
+    "last_real_token: t=0.8 point probe_minus_static",
+    "last_real_token: t=0.85 point probe_saving",
+    "last_real_token: t=0.85 point trace_mean_accuracy_at_matched_saving",
+    "last_real_token: t=0.85 point probe_minus_trace_mean",
+    "last_real_token: t=0.85 point static_accuracy_at_matched_saving",
+    "last_real_token: t=0.85 point probe_minus_static",
+    "last_real_token: t=0.9 point probe_saving",
+    "last_real_token: t=0.9 point trace_mean_accuracy_at_matched_saving",
+    "last_real_token: t=0.9 point probe_minus_trace_mean",
+    "last_real_token: t=0.9 point static_accuracy_at_matched_saving"
+   ],
+   "n_caught": 33
+  },
+  {
+   "name": "drop cohort trace 0 from both layouts",
+   "rejected": true,
+   "caught_by": [
+    "last_real_token: cohort ids scored",
+    "last_real_token: n_traces",
+    "last_real_token: n_chunks",
+    "last_real_token: mixed_traces",
+    "last_real_token: t=0.8 point probe_accuracy",
+    "last_real_token: t=0.8 point probe_saving",
+    "last_real_token: t=0.8 point no_exit_accuracy",
+    "last_real_token: t=0.8 point probe_minus_no_exit",
+    "last_real_token: t=0.8 point question_only_accuracy_at_matched_saving",
+    "last_real_token: t=0.8 point probe_minus_question_only",
+    "last_real_token: t=0.8 point trace_mean_accuracy_at_matched_saving",
+    "last_real_token: t=0.8 point probe_minus_trace_mean"
+   ],
+   "n_caught": 237
+  },
+  {
+   "name": "swap the ids of mixed traces 3 and 8 in the padded layout only (membership change)",
+   "rejected": true,
+   "caught_by": [
+    "layouts share labels and token lengths",
+    "padded question-only score equals the last-real-token one"
+   ],
+   "n_caught": 2
+  },
+  {
+   "name": "flip the last-chunk label of the first five mixed traces in both layouts",
+   "rejected": true,
+   "caught_by": [
+    "last_real_token: mixed_traces",
+    "last_real_token: t=0.8 point no_exit_accuracy",
+    "last_real_token: t=0.8 point probe_minus_no_exit",
+    "last_real_token: t=0.8 point question_only_accuracy_at_matched_saving",
+    "last_real_token: t=0.8 point probe_minus_question_only",
+    "last_real_token: t=0.8 point static_accuracy_at_matched_saving",
+    "last_real_token: t=0.8 point probe_minus_static",
+    "last_real_token: t=0.8 descriptive of_them_mixed",
+    "last_real_token: t=0.8 descriptive mixed_early_correct_at_last_chunk",
+    "last_real_token: t=0.85 point no_exit_accuracy",
+    "last_real_token: t=0.85 point probe_minus_no_exit",
+    "last_real_token: t=0.85 point question_only_accuracy_at_matched_saving"
+   ],
+   "n_caught": 97
+  },
+  {
+   "name": "double the last-chunk token length of trace 0 (last-real-token layout only)",
+   "rejected": true,
+   "caught_by": [
+    "last_real_token: t=0.8 point probe_saving",
+    "last_real_token: t=0.8 point static_accuracy_at_matched_saving",
+    "last_real_token: t=0.8 point probe_minus_static",
+    "last_real_token: t=0.85 point probe_saving",
+    "last_real_token: t=0.85 point static_accuracy_at_matched_saving",
+    "last_real_token: t=0.85 point probe_minus_static",
+    "last_real_token: t=0.9 point probe_saving",
+    "last_real_token: t=0.9 point static_accuracy_at_matched_saving",
+    "last_real_token: t=0.9 point probe_minus_static",
+    "last_real_token: curve probe threshold=0.05 saving",
+    "last_real_token: curve probe threshold=0.1 saving",
+    "last_real_token: curve probe threshold=0.15 saving"
+   ],
+   "n_caught": 50
+  },
+  {
+   "name": "shuffle question-only scores across traces (last-real-token layout)",
+   "rejected": true,
+   "caught_by": [
+    "last_real_token: t=0.8 point question_only_accuracy_at_matched_saving",
+    "last_real_token: t=0.8 point probe_minus_question_only",
+    "last_real_token: t=0.9 point question_only_accuracy_at_matched_saving",
+    "last_real_token: t=0.9 point probe_minus_question_only",
+    "padded question-only score equals the last-real-token one"
+   ],
+   "n_caught": 5
+  },
+  {
+   "name": "raise the stored E8-1 point by 0.01 in amendment-8.json",
+   "rejected": true,
+   "caught_by": [
+    "last_real_token: t=0.85 point probe_minus_question_only"
+   ],
+   "n_caught": 1
+  },
+  {
+   "name": "rewrite the stored E8-1 reading to a favourable side",
+   "rejected": true,
+   "caught_by": [
+    "last_real_token: E8-1 reading side follows from its interval"
+   ],
+   "n_caught": 1
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "name": "E8-1",
+   "point": -0.0020661157024793875,
+   "own_stream_interval": {
+    "lo": -0.02470838999895371,
+    "hi": 0.018595041322314043,
+    "sd": 0.01094766976911805
+   }
+  },
+  "layouts": {
+   "last_real_token": {
+    "0.8": {
+     "point": {
+      "probe_accuracy": 0.7210743801652892,
+      "probe_saving": 0.17880755343668475,
+      "no_exit_accuracy": 0.7272727272727273,
+      "probe_minus_no_exit": -0.006198347107438051,
+      "question_only_accuracy_at_matched_saving": 0.7128099173553719,
+      "probe_minus_question_only": 0.008264462809917328,
+      "trace_mean_accuracy_at_matched_saving": 0.6983471074380165,
+      "probe_minus_trace_mean": 0.022727272727272707,
+      "static_accuracy_at_matched_saving": 0.7164835368830313,
+      "probe_minus_static": 0.004590843282257895
+     },
+     "descriptive": {
+      "traces_stopped_before_last_chunk": 307,
+      "of_them_mixed": 85,
+      "mixed_early_correct_at_stop": 56,
+      "mixed_early_correct_at_last_chunk": 59
+     },
+     "own_stream_intervals": {
+      "probe_accuracy": {
+       "lo": 0.6818181818181818,
+       "hi": 0.7603305785123967,
+       "sd": 0.020445975746667323
+      },
+      "probe_saving": {
+       "lo": 0.1472140202966314,
+       "hi": 0.21546769640971977,
+       "sd": 0.01735595396597972
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6879648760330579,
+       "hi": 0.7665289256198347,
+       "sd": 0.02036392455481851
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.030991735537190035,
+       "hi": 0.018595041322314043,
+       "sd": 0.01287686771335068
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6714876033057852,
+       "hi": 0.7541322314049587,
+       "sd": 0.020787175627204783
+      },
+      "probe_minus_question_only": {
+       "lo": -0.01446280991735538,
+       "hi": 0.030991735537190146,
+       "sd": 0.011746658455562982
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6572921388445941,
+       "hi": 0.743801652892562,
+       "sd": 0.021686968046610577
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.04338842975206614,
+       "sd": 0.011762818384517643
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6743027689161177,
+       "hi": 0.753114564455706,
+       "sd": 0.019913637715618042
+      },
+      "probe_minus_static": {
+       "lo": -0.02066115702479332,
+       "hi": 0.03477403626102667,
+       "sd": 0.01419966780486303
+      }
+     },
+     "own_reading": {
+      "question_only": {
+       "side": "probe rule not shown to differ from the question only rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "static": {
+       "side": "probe rule not shown to differ from the static rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "trace_mean": {
+       "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+       "equivalent_within_margin": false
+      }
+     }
+    },
+    "0.85": {
+     "point": {
+      "probe_accuracy": 0.7148760330578512,
+      "probe_saving": 0.15205060178134144,
+      "no_exit_accuracy": 0.7272727272727273,
+      "probe_minus_no_exit": -0.012396694214876103,
+      "question_only_accuracy_at_matched_saving": 0.7169421487603306,
+      "probe_minus_question_only": -0.0020661157024793875,
+      "trace_mean_accuracy_at_matched_saving": 0.7066115702479339,
+      "probe_minus_trace_mean": 0.008264462809917328,
+      "static_accuracy_at_matched_saving": 0.7162181050531172,
+      "probe_minus_static": -0.0013420719952660365
+     },
+     "descriptive": {
+      "traces_stopped_before_last_chunk": 277,
+      "of_them_mixed": 75,
+      "mixed_early_correct_at_stop": 47,
+      "mixed_early_correct_at_last_chunk": 53
+     },
+     "own_stream_intervals": {
+      "probe_accuracy": {
+       "lo": 0.6735537190082644,
+       "hi": 0.756198347107438,
+       "sd": 0.020583848798571364
+      },
+      "probe_saving": {
+       "lo": 0.1240476512892439,
+       "hi": 0.1847810195098381,
+       "sd": 0.015537848965411622
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6879648760330579,
+       "hi": 0.7665289256198347,
+       "sd": 0.02036392455481851
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.03512396694214881,
+       "hi": 0.010330578512396715,
+       "sd": 0.011982382707232933
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6765121671258035,
+       "hi": 0.7563664754653157,
+       "sd": 0.020565895896442685
+      },
+      "probe_minus_question_only": {
+       "lo": -0.02470838999895371,
+       "hi": 0.018595041322314043,
+       "sd": 0.01094766976911805
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6652892561983471,
+       "hi": 0.7479338842975206,
+       "sd": 0.021020659705632022
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.01446280991735538,
+       "hi": 0.030991735537190146,
+       "sd": 0.011986377313193304
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6770009754275117,
+       "hi": 0.756198347107438,
+       "sd": 0.01990859837210122
+      },
+      "probe_minus_static": {
+       "lo": -0.027852891440283134,
+       "hi": 0.024793388429751987,
+       "sd": 0.013433077226948215
+      }
+     },
+     "own_reading": {
+      "question_only": {
+       "side": "probe rule not shown to differ from the question only rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "static": {
+       "side": "probe rule not shown to differ from the static rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "trace_mean": {
+       "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+       "equivalent_within_margin": false
+      }
+     }
+    },
+    "0.9": {
+     "point": {
+      "probe_accuracy": 0.7252066115702479,
+      "probe_saving": 0.11753120026049224,
+      "no_exit_accuracy": 0.7272727272727273,
+      "probe_minus_no_exit": -0.0020661157024793875,
+      "question_only_accuracy_at_matched_saving": 0.7272727272727273,
+      "probe_minus_question_only": -0.0020661157024793875,
+      "trace_mean_accuracy_at_matched_saving": 0.7128099173553719,
+      "probe_minus_trace_mean": 0.012396694214875992,
+      "static_accuracy_at_matched_saving": 0.7190392542067183,
+      "probe_minus_static": 0.00616735736352958
+     },
+     "descriptive": {
+      "traces_stopped_before_last_chunk": 229,
+      "of_them_mixed": 66,
+      "mixed_early_correct_at_stop": 44,
+      "mixed_early_correct_at_last_chunk": 45
+     },
+     "own_stream_intervals": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.02031961739245906
+      },
+      "probe_saving": {
+       "lo": 0.09367872038975598,
+       "hi": 0.14631630824563063,
+       "sd": 0.013448466780804106
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6879648760330579,
+       "hi": 0.7665289256198347,
+       "sd": 0.02036392455481851
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.022727272727272818,
+       "hi": 0.02066115702479332,
+       "sd": 0.01106217649369096
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7665289256198347,
+       "sd": 0.020394234074386744
+      },
+      "probe_minus_question_only": {
+       "lo": -0.022727272727272707,
+       "hi": 0.020560592348270186,
+       "sd": 0.010858839376358884
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6714876033057852,
+       "hi": 0.7541322314049587,
+       "sd": 0.021153219205679925
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.008264462809917328,
+       "hi": 0.033534747120769336,
+       "sd": 0.010814888841051336
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6805448699115102,
+       "hi": 0.7582253329540559,
+       "sd": 0.019831057079057617
+      },
+      "probe_minus_static": {
+       "lo": -0.01863736072885988,
+       "hi": 0.030637911174787664,
+       "sd": 0.01257386654873586
+      }
+     },
+     "own_reading": {
+      "question_only": {
+       "side": "probe rule not shown to differ from the question only rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "static": {
+       "side": "probe rule not shown to differ from the static rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "trace_mean": {
+       "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+       "equivalent_within_margin": false
+      }
+     }
+    }
+   },
+   "padded": {
+    "0.8": {
+     "point": {
+      "probe_accuracy": 0.7252066115702479,
+      "probe_saving": 0.1827998977116112,
+      "no_exit_accuracy": 0.7272727272727273,
+      "probe_minus_no_exit": -0.0020661157024793875,
+      "question_only_accuracy_at_matched_saving": 0.7128099173553719,
+      "probe_minus_question_only": 0.012396694214875992,
+      "trace_mean_accuracy_at_matched_saving": 0.7024793388429752,
+      "probe_minus_trace_mean": 0.022727272727272707,
+      "static_accuracy_at_matched_saving": 0.7168823607227212,
+      "probe_minus_static": 0.008324250847526748
+     },
+     "descriptive": {
+      "traces_stopped_before_last_chunk": 204,
+      "of_them_mixed": 58,
+      "mixed_early_correct_at_stop": 36,
+      "mixed_early_correct_at_last_chunk": 37
+     },
+     "own_stream_intervals": {
+      "probe_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7644628099173554,
+       "sd": 0.0201336816446121
+      },
+      "probe_saving": {
+       "lo": 0.13623517424580875,
+       "hi": 0.23288365651537546,
+       "sd": 0.024868594182340394
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7665289256198347,
+       "sd": 0.020004311830376206
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.024793388429752095,
+       "hi": 0.02066115702479343,
+       "sd": 0.011784230478986475
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6673553719008265,
+       "hi": 0.7528855641578222,
+       "sd": 0.021850219956669727
+      },
+      "probe_minus_question_only": {
+       "lo": -0.012396694214876103,
+       "hi": 0.04338842975206603,
+       "sd": 0.014206945882490205
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6590909090909091,
+       "hi": 0.7458677685950413,
+       "sd": 0.02196238165070328
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.004132231404958664,
+       "hi": 0.04958677685950419,
+       "sd": 0.013910204292574304
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6740982139789595,
+       "hi": 0.7516706453947679,
+       "sd": 0.01977319765186737
+      },
+      "probe_minus_static": {
+       "lo": -0.015001167794464532,
+       "hi": 0.037190082644628086,
+       "sd": 0.013315808861060076
+      }
+     },
+     "own_reading": {
+      "question_only": {
+       "side": "probe rule not shown to differ from the question only rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "static": {
+       "side": "probe rule not shown to differ from the static rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "trace_mean": {
+       "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+       "equivalent_within_margin": false
+      }
+     }
+    },
+    "0.85": {
+     "point": {
+      "probe_accuracy": 0.7252066115702479,
+      "probe_saving": 0.0973853263037271,
+      "no_exit_accuracy": 0.7272727272727273,
+      "probe_minus_no_exit": -0.0020661157024793875,
+      "question_only_accuracy_at_matched_saving": 0.7334710743801653,
+      "probe_minus_question_only": -0.008264462809917439,
+      "trace_mean_accuracy_at_matched_saving": 0.71900826446281,
+      "probe_minus_trace_mean": 0.00619834710743794,
+      "static_accuracy_at_matched_saving": 0.7195544573103204,
+      "probe_minus_static": 0.005652154259927489
+     },
+     "descriptive": {
+      "traces_stopped_before_last_chunk": 138,
+      "of_them_mixed": 37,
+      "mixed_early_correct_at_stop": 24,
+      "mixed_early_correct_at_last_chunk": 25
+     },
+     "own_stream_intervals": {
+      "probe_accuracy": {
+       "lo": 0.6838842975206612,
+       "hi": 0.7644628099173554,
+       "sd": 0.02009090692530797
+      },
+      "probe_saving": {
+       "lo": 0.06797589878963979,
+       "hi": 0.13257755207677585,
+       "sd": 0.016516869103810228
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7665289256198347,
+       "sd": 0.020004311830376206
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.018646694214876088,
+       "hi": 0.01446280991735538,
+       "sd": 0.008901439617920812
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6880165289256198,
+       "hi": 0.768595041322314,
+       "sd": 0.02038453010190349
+      },
+      "probe_minus_question_only": {
+       "lo": -0.02685950413223137,
+       "hi": 0.016528925619834767,
+       "sd": 0.010960200902172665
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6776859504132231,
+       "hi": 0.7582644628099173,
+       "sd": 0.020652847765294895
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.012396694214875992,
+       "hi": 0.026296208131318357,
+       "sd": 0.009650745051447586
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6822843838065461,
+       "hi": 0.7590082090435697,
+       "sd": 0.019556985305866758
+      },
+      "probe_minus_static": {
+       "lo": -0.016940696318054296,
+       "hi": 0.024451681688255768,
+       "sd": 0.010500596356103186
+      }
+     },
+     "own_reading": {
+      "question_only": {
+       "side": "probe rule not shown to differ from the question only rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "static": {
+       "side": "probe rule not shown to differ from the static rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "trace_mean": {
+       "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+       "equivalent_within_margin": false
+      }
+     }
+    },
+    "0.9": {
+     "point": {
+      "probe_accuracy": 0.7355371900826446,
+      "probe_saving": 0.0352874014940634,
+      "no_exit_accuracy": 0.7272727272727273,
+      "probe_minus_no_exit": 0.008264462809917328,
+      "question_only_accuracy_at_matched_saving": 0.731404958677686,
+      "probe_minus_question_only": 0.004132231404958664,
+      "trace_mean_accuracy_at_matched_saving": 0.7252066115702479,
+      "probe_minus_trace_mean": 0.010330578512396715,
+      "static_accuracy_at_matched_saving": 0.7231404958677686,
+      "probe_minus_static": 0.012396694214875992
+     },
+     "descriptive": {
+      "traces_stopped_before_last_chunk": 64,
+      "of_them_mixed": 14,
+      "mixed_early_correct_at_stop": 11,
+      "mixed_early_correct_at_last_chunk": 7
+     },
+     "own_stream_intervals": {
+      "probe_accuracy": {
+       "lo": 0.6962809917355371,
+       "hi": 0.7727272727272727,
+       "sd": 0.019791611635253836
+      },
+      "probe_saving": {
+       "lo": 0.019357531883992272,
+       "hi": 0.05635107818619715,
+       "sd": 0.009494968419102894
+      },
+      "no_exit_accuracy": {
+       "lo": 0.6859504132231405,
+       "hi": 0.7665289256198347,
+       "sd": 0.020004311830376206
+      },
+      "probe_minus_no_exit": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.02066115702479332,
+       "sd": 0.005870700610528314
+      },
+      "question_only_accuracy_at_matched_saving": {
+       "lo": 0.6880165289256198,
+       "hi": 0.768595041322314,
+       "sd": 0.020317440878136216
+      },
+      "probe_minus_question_only": {
+       "lo": -0.008264462809917328,
+       "hi": 0.022727272727272707,
+       "sd": 0.007619610374434043
+      },
+      "trace_mean_accuracy_at_matched_saving": {
+       "lo": 0.6818181818181818,
+       "hi": 0.762396694214876,
+       "sd": 0.020459074860856734
+      },
+      "probe_minus_trace_mean": {
+       "lo": -0.0020661157024793875,
+       "hi": 0.02892561983471076,
+       "sd": 0.007814559784169483
+      },
+      "static_accuracy_at_matched_saving": {
+       "lo": 0.6838842975206612,
+       "hi": 0.762396694214876,
+       "sd": 0.0200760509943009
+      },
+      "probe_minus_static": {
+       "lo": -0.0016553613338340068,
+       "hi": 0.024793388429752095,
+       "sd": 0.006758580870603161
+      }
+     },
+     "own_reading": {
+      "question_only": {
+       "side": "probe rule not shown to differ from the question only rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "static": {
+       "side": "probe rule not shown to differ from the static rule at the same token saving",
+       "equivalent_within_margin": false
+      },
+      "trace_mean": {
+       "side": "probe rule not shown to differ from the trace mean rule at the same token saving",
+       "equivalent_within_margin": false
+      }
+     }
+    }
+   }
+  }
+ },
+ "resampling_stream": 8088,
+ "n_boot": 10000,
+ "point_tolerance": 1e-09,
+ "bound_tolerance": 0.01,
+ "note": "Second implementation from AMENDMENT-8.md and the raw score files; no producer import. Points, counts, descriptive counts and curves compared to 1e-9; bounds on an own resampling stream compared with the stored stream 0 within 0.01, the amendment's stream-agreement tolerance. Interval method: percentile 2.5 and 97.5 over 10,000 problem-cluster resamples of the 484 scored cohort traces."
+}

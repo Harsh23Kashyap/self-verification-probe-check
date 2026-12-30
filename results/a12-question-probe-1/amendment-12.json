@@ -1,0 +1,387 @@
+{
+ "amendment": "AMENDMENT-12.md",
+ "train": {
+  "traces": 798,
+  "rows": 5941,
+  "positive_rate": 0.505807101726532
+ },
+ "val": {
+  "traces": 200,
+  "rows": 2010,
+  "positive_rate": 0.4517413079738617
+ },
+ "recipe": {
+  "hidden": 16,
+  "lr": 0.001,
+  "wd": 0.01,
+  "alpha": 2.0,
+  "batch": 64,
+  "epochs": 200,
+  "patience": 10
+ },
+ "primary_judge": "j1",
+ "margin": 0.02,
+ "n_boot": 10000,
+ "seeds": {
+  "0": {
+   "training": {
+    "epochs_run": 23,
+    "best_val_loss": 0.6800718903541565,
+    "pos_weight": 1.9540765285491943
+   }
+  },
+  "1": {
+   "training": {
+    "epochs_run": 35,
+    "best_val_loss": 0.6790112257003784,
+    "pos_weight": 1.9540765285491943
+   }
+  },
+  "2": {
+   "training": {
+    "epochs_run": 21,
+    "best_val_loss": 0.6842103004455566,
+    "pos_weight": 1.9540765285491943
+   }
+  },
+  "3": {
+   "training": {
+    "epochs_run": 49,
+    "best_val_loss": 0.6613338589668274,
+    "pos_weight": 1.9540765285491943
+   }
+  },
+  "4": {
+   "training": {
+    "epochs_run": 29,
+    "best_val_loss": 0.6903378367424011,
+    "pos_weight": 1.9540765285491943
+   }
+  }
+ },
+ "judges": {
+  "j1": {
+   "traces": 484,
+   "chunks": 3425,
+   "per_seed": {
+    "0": {
+     "chunk_pooled_auc": 0.8608646270336642,
+     "question_probe_pooled_auc": 0.8288966199392885,
+     "chunk_minus_question": 0.03196800709437564,
+     "interval": {
+      "lo": 0.005199578547902805,
+      "hi": 0.060418077880872466,
+      "sd": 0.014016053642628246
+     },
+     "chunk_interval": {
+      "lo": 0.8332755102708417,
+      "hi": 0.8848369034082558,
+      "sd": 0.01326787756831907
+     },
+     "question_interval": {
+      "lo": 0.7918259908869666,
+      "hi": 0.8611225336775234,
+      "sd": 0.017714637524799362
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": false,
+      "margin": 0.02
+     }
+    },
+    "1": {
+     "chunk_pooled_auc": 0.8627362802278385,
+     "question_probe_pooled_auc": 0.8277369623793445,
+     "chunk_minus_question": 0.03499931784849408,
+     "interval": {
+      "lo": 0.008974833591082226,
+      "hi": 0.06286773602421881,
+      "sd": 0.01385121830086951
+     },
+     "chunk_interval": {
+      "lo": 0.8341684979902334,
+      "hi": 0.8871832862215014,
+      "sd": 0.01354999175837619
+     },
+     "question_interval": {
+      "lo": 0.7897345415841832,
+      "hi": 0.8606324835830486,
+      "sd": 0.018098632657465967
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": false,
+      "margin": 0.02
+     }
+    },
+    "2": {
+     "chunk_pooled_auc": 0.8629243835055765,
+     "question_probe_pooled_auc": 0.8279784440124152,
+     "chunk_minus_question": 0.03494593949316138,
+     "interval": {
+      "lo": 0.010622786427002099,
+      "hi": 0.06108488857855811,
+      "sd": 0.012919332785635996
+     },
+     "chunk_interval": {
+      "lo": 0.8354362788753011,
+      "hi": 0.8870807568579643,
+      "sd": 0.013261640169376051
+     },
+     "question_interval": {
+      "lo": 0.7915839173216566,
+      "hi": 0.8597600424825369,
+      "sd": 0.01749017133634256
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": false,
+      "margin": 0.02
+     }
+    },
+    "3": {
+     "chunk_pooled_auc": 0.8565445615471197,
+     "question_probe_pooled_auc": 0.824775401616699,
+     "chunk_minus_question": 0.03176915993042062,
+     "interval": {
+      "lo": 0.0038576337124017978,
+      "hi": 0.06108330448305544,
+      "sd": 0.014662195414024389
+     },
+     "chunk_interval": {
+      "lo": 0.8285506048977728,
+      "hi": 0.8812577839265895,
+      "sd": 0.013545420683751423
+     },
+     "question_interval": {
+      "lo": 0.7866695889321995,
+      "hi": 0.8583178948247682,
+      "sd": 0.018392263501132357
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": false,
+      "margin": 0.02
+     }
+    },
+    "4": {
+     "chunk_pooled_auc": 0.8618111122480303,
+     "question_probe_pooled_auc": 0.828649681094171,
+     "chunk_minus_question": 0.03316143115385928,
+     "interval": {
+      "lo": 0.00701463532331481,
+      "hi": 0.06064171930377581,
+      "sd": 0.01378735085241983
+     },
+     "chunk_interval": {
+      "lo": 0.8344213628895768,
+      "hi": 0.8857693709643769,
+      "sd": 0.013151745450393148
+     },
+     "question_interval": {
+      "lo": 0.7916341122042756,
+      "hi": 0.8610655200705712,
+      "sd": 0.01771525312660985
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": false,
+      "margin": 0.02
+     }
+    }
+   },
+   "seed_mean": {
+    "chunk_pooled_auc": 0.860976192912446,
+    "question_probe_pooled_auc": 0.8276074218083836,
+    "chunk_minus_question": 0.0333687711040622,
+    "interval": {
+     "lo": 0.007525663568470403,
+     "hi": 0.06101587906879609,
+     "sd": 0.013652336831839416
+    },
+    "reading": {
+     "side": "chunk probe higher",
+     "equivalent_within_margin": false,
+     "chunk_better_by_more_than_margin": false,
+     "margin": 0.02
+    }
+   },
+   "same_side_all_seeds": true
+  },
+  "j2": {
+   "traces": 486,
+   "chunks": 4754,
+   "per_seed": {
+    "0": {
+     "chunk_pooled_auc": 0.863704527863777,
+     "question_probe_pooled_auc": 0.8011059462660662,
+     "chunk_minus_question": 0.06259858159771081,
+     "interval": {
+      "lo": 0.03702647714419567,
+      "hi": 0.09046698121643615,
+      "sd": 0.013736047023016824
+     },
+     "chunk_interval": {
+      "lo": 0.8345590088156563,
+      "hi": 0.8885546162881666,
+      "sd": 0.013772554198366366
+     },
+     "question_interval": {
+      "lo": 0.7586203170567675,
+      "hi": 0.8372124689137889,
+      "sd": 0.01997928472751197
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": true,
+      "margin": 0.02
+     }
+    },
+    "1": {
+     "chunk_pooled_auc": 0.8638567063338494,
+     "question_probe_pooled_auc": 0.7993395399427714,
+     "chunk_minus_question": 0.06451716639107796,
+     "interval": {
+      "lo": 0.038761327251813714,
+      "hi": 0.09301458424836605,
+      "sd": 0.013906741647414622
+     },
+     "chunk_interval": {
+      "lo": 0.8346787313898772,
+      "hi": 0.8888714926557658,
+      "sd": 0.013935066767100037
+     },
+     "question_interval": {
+      "lo": 0.7558384112071517,
+      "hi": 0.8361631806381838,
+      "sd": 0.020454579598090362
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": true,
+      "margin": 0.02
+     }
+    },
+    "2": {
+     "chunk_pooled_auc": 0.8670742594286518,
+     "question_probe_pooled_auc": 0.8009544091260906,
+     "chunk_minus_question": 0.06611985030256118,
+     "interval": {
+      "lo": 0.041427080149895275,
+      "hi": 0.09253336824284925,
+      "sd": 0.013110741679720555
+     },
+     "chunk_interval": {
+      "lo": 0.8391140726035539,
+      "hi": 0.8909173827605371,
+      "sd": 0.013323450333002584
+     },
+     "question_interval": {
+      "lo": 0.7592564393961576,
+      "hi": 0.8365215212573015,
+      "sd": 0.01967163760113756
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": true,
+      "margin": 0.02
+     }
+    },
+    "3": {
+     "chunk_pooled_auc": 0.8598561808096444,
+     "question_probe_pooled_auc": 0.7981541786870251,
+     "chunk_minus_question": 0.06170200212261934,
+     "interval": {
+      "lo": 0.036028926549371565,
+      "hi": 0.09106154917626748,
+      "sd": 0.01405864921826276
+     },
+     "chunk_interval": {
+      "lo": 0.8311439955687617,
+      "hi": 0.8846955176725705,
+      "sd": 0.013735009512757211
+     },
+     "question_interval": {
+      "lo": 0.7547036880629594,
+      "hi": 0.8352825906365485,
+      "sd": 0.020559239468412035
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": true,
+      "margin": 0.02
+     }
+    },
+    "4": {
+     "chunk_pooled_auc": 0.8667819045231729,
+     "question_probe_pooled_auc": 0.8016050843184164,
+     "chunk_minus_question": 0.06517682020475657,
+     "interval": {
+      "lo": 0.039470167156645405,
+      "hi": 0.09351434067815863,
+      "sd": 0.013786848661655587
+     },
+     "chunk_interval": {
+      "lo": 0.8388360165284143,
+      "hi": 0.8909879008843065,
+      "sd": 0.013374909242505043
+     },
+     "question_interval": {
+      "lo": 0.759219412022013,
+      "hi": 0.8377378506325892,
+      "sd": 0.02006473333018551
+     },
+     "reading": {
+      "side": "chunk probe higher",
+      "equivalent_within_margin": false,
+      "chunk_better_by_more_than_margin": true,
+      "margin": 0.02
+     }
+    }
+   },
+   "seed_mean": {
+    "chunk_pooled_auc": 0.8642547157918191,
+    "question_probe_pooled_auc": 0.8002318316680739,
+    "chunk_minus_question": 0.06402288412374517,
+    "interval": {
+     "lo": 0.03894487386117885,
+     "hi": 0.09175305536640944,
+     "sd": 0.013547192255565605
+    },
+    "reading": {
+     "side": "chunk probe higher",
+     "equivalent_within_margin": false,
+     "chunk_better_by_more_than_margin": true,
+     "margin": 0.02
+    }
+   },
+   "same_side_all_seeds": true
+  }
+ },
+ "primary": {
+  "what": "seed mean of chunk probe minus question-only probe pooled AUC, sealed judge",
+  "chunk_pooled_auc": 0.860976192912446,
+  "question_probe_pooled_auc": 0.8276074218083836,
+  "chunk_minus_question": 0.0333687711040622,
+  "interval": {
+   "lo": 0.007525663568470403,
+   "hi": 0.06101587906879609,
+   "sd": 0.013652336831839416
+  },
+  "reading": {
+   "side": "chunk probe higher",
+   "equivalent_within_margin": false,
+   "chunk_better_by_more_than_margin": false,
+   "margin": 0.02
+  }
+ }
+}

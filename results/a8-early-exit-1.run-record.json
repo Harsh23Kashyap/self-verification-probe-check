@@ -1,0 +1,18 @@
+{
+ "ran": true,
+ "run": "a8-early-exit-1",
+ "command": "cd $PKG && environment/.venv/bin/python scripts/run_amendment8.py --run a8-early-exit-1",
+ "queued": "2026-12-12T12:53:06+0530",
+ "started": "2026-12-12T12:53:06+05:30",
+ "finished": "2026-12-12T12:53:09+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/a8-early-exit-1/amendment-8.json",
+  "results/a8-early-exit-1/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "early-exit.json.gz"
+ ],
+ "amendment": "AMENDMENT-8.md"
+}

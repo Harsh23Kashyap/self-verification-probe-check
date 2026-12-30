@@ -1,0 +1,3 @@
+./results/pad-arm-1-a7.run-record.json
+{"stage": "full", "completeness": {"cohort_ids": 486, "cohort_scored_in_cohort_run_4": 484, "cohort_unscored": [106, 437], "pad_arm_traces": 498, "pad_arm_cohort_traces": 484}, "set": {"traces": 484, "label": "evaluation cohort"}}
+exit 0

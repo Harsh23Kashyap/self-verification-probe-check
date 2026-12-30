@@ -1,0 +1,723 @@
+{
+ "validator": "validate/validate_amendment11_12.py --arm a12",
+ "scope": "AMENDMENT-12: split, class weight, question probes applied to stored question vectors, points, own-stream bounds, reading rules (training itself is checked by the clean rerun, byte-wise)",
+ "inputs": {
+  "results/a12-question-probe-1/amendment-12.json": "7ce6ed1e2d8966af3617ab4a4c36b116b4eadc8fb38ecd8930ce7dcc7651dd6b",
+  "results/cohort-run-4/scores.jsonl": "66e68e5efb638ab06be18c9077c2200aa15c731e2789fe4b92a9914e6db3622c",
+  "results/cohort-run-4/labels.jsonl": "068007d3cf6dfea6723c569c9d7dc41a52ddb77f1da42f6e4ccdd002bf77d361",
+  "results/a9-judge2-1/scores.jsonl": "b8b34787137daa7a01f15d19f23a0015f398db9c6802edbced5e1c5da1657629",
+  "results/a10-retrain-1/probes/seed-0.safetensors": "80ef781228ebd1ba99db8681751f54a062c62208dab30cb52d99e8195e892dfd",
+  "results/a10-retrain-1/probes/seed-1.safetensors": "09eca658cfd487706908453e7599cc0a1f3735e73c8702440e5abc4b0d874bb9",
+  "results/a10-retrain-1/probes/seed-2.safetensors": "a8ae37e4e2e0873df3c5ee20e78ba44d1371c2e54fe9a873e28ebfdfebc0a07d",
+  "results/a10-retrain-1/probes/seed-3.safetensors": "cebfdcdaf0ac78ccb122cbe3b1151ca436a16fa3f1f0c1e18acef06b77c9b3ae",
+  "results/a10-retrain-1/probes/seed-4.safetensors": "ecd4479798d5931b571b3ebab94d74da77d7afe9c6a8fb37dff9d00073c586ae",
+  "results/a12-question-probe-1/probes/question-seed-0.safetensors": "afec6a12bc880b223c8d20194d0d1baa591eead8a50cb2a50de8e85aafa88282",
+  "results/a12-question-probe-1/probes/question-seed-1.safetensors": "06072a19665bc4e8f896dbb8262c53cf3ee86c456ecf1a5f98a01b9175864b60",
+  "results/a12-question-probe-1/probes/question-seed-2.safetensors": "391d7a91b2aefcfe6c08d51ad8a439472dbab8a33d791430fa42331d34c80dc7",
+  "results/a12-question-probe-1/probes/question-seed-3.safetensors": "0805fa9f08904ce14acea1eddc044436da0cb86d004ae93aa94099209de2a20b",
+  "results/a12-question-probe-1/probes/question-seed-4.safetensors": "4b5d016fccdc37f6ae56830983a2aae5acfaa18f8fd718095cb31da21731a541",
+  "results/a10-retrain-1/scores.jsonl": "b5750ab89008a6edb6498886d2d27ee21b9480834f77c1c535f164fb0c173d8e"
+ },
+ "resampling_stream": "numpy default_rng(1112), 10000 resamples",
+ "bound_tolerance": 0.01,
+ "passed": true,
+ "checks": [
+  {
+   "name": "seal results/freeze-amendment-11.json AMENDMENT-11.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-11.json scripts/amend11_across_judges.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-11.json scripts/ruling1_diagnostics.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-11.json scripts/run_amendment11_12.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-11.json tests/test_amendment11_12.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json AMENDMENT-12.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json scripts/amend10_train_eval.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json scripts/amend12_question_probe.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json scripts/run_amendment11_12.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal results/freeze-amendment-12.json tests/test_amendment11_12.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a12 five question probes 0 to 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a12 split train traces",
+   "ok": true,
+   "detail": "report 798 recomputed 798 tol 0"
+  },
+  {
+   "name": "a12 split train rows (one per labeled chunk)",
+   "ok": true,
+   "detail": "report 5941 recomputed 5941 tol 0"
+  },
+  {
+   "name": "a12 split train positive rate",
+   "ok": true,
+   "detail": "report 0.505807101726532 recomputed 0.5058071031812826 tol 1e-07"
+  },
+  {
+   "name": "a12 seed 0 pos_weight = alpha * neg / pos",
+   "ok": true,
+   "detail": "report 1.9540765285491943 recomputed 1.9540765391014974 tol 1e-06"
+  },
+  {
+   "name": "a12 seed 1 pos_weight = alpha * neg / pos",
+   "ok": true,
+   "detail": "report 1.9540765285491943 recomputed 1.9540765391014974 tol 1e-06"
+  },
+  {
+   "name": "a12 seed 2 pos_weight = alpha * neg / pos",
+   "ok": true,
+   "detail": "report 1.9540765285491943 recomputed 1.9540765391014974 tol 1e-06"
+  },
+  {
+   "name": "a12 seed 3 pos_weight = alpha * neg / pos",
+   "ok": true,
+   "detail": "report 1.9540765285491943 recomputed 1.9540765391014974 tol 1e-06"
+  },
+  {
+   "name": "a12 seed 4 pos_weight = alpha * neg / pos",
+   "ok": true,
+   "detail": "report 1.9540765285491943 recomputed 1.9540765391014974 tol 1e-06"
+  },
+  {
+   "name": "a12 split val traces",
+   "ok": true,
+   "detail": "report 200 recomputed 200 tol 0"
+  },
+  {
+   "name": "a12 split val rows (one per labeled chunk)",
+   "ok": true,
+   "detail": "report 2010 recomputed 2010 tol 0"
+  },
+  {
+   "name": "a12 split val positive rate",
+   "ok": true,
+   "detail": "report 0.4517413079738617 recomputed 0.45174129353233833 tol 1e-07"
+  },
+  {
+   "name": "a12 seed 0 question probe has the chunk probe's shapes (same recipe)",
+   "ok": true,
+   "detail": "{'hidden.bias': (16,), 'hidden.weight': (16, 1536), 'output.bias': (1,), 'output.weight': (1, 16)}"
+  },
+  {
+   "name": "a12 seed 1 question probe has the chunk probe's shapes (same recipe)",
+   "ok": true,
+   "detail": "{'hidden.bias': (16,), 'hidden.weight': (16, 1536), 'output.bias': (1,), 'output.weight': (1, 16)}"
+  },
+  {
+   "name": "a12 seed 2 question probe has the chunk probe's shapes (same recipe)",
+   "ok": true,
+   "detail": "{'hidden.bias': (16,), 'hidden.weight': (16, 1536), 'output.bias': (1,), 'output.weight': (1, 16)}"
+  },
+  {
+   "name": "a12 seed 3 question probe has the chunk probe's shapes (same recipe)",
+   "ok": true,
+   "detail": "{'hidden.bias': (16,), 'hidden.weight': (16, 1536), 'output.bias': (1,), 'output.weight': (1, 16)}"
+  },
+  {
+   "name": "a12 seed 4 question probe has the chunk probe's shapes (same recipe)",
+   "ok": true,
+   "detail": "{'hidden.bias': (16,), 'hidden.weight': (16, 1536), 'output.bias': (1,), 'output.weight': (1, 16)}"
+  },
+  {
+   "name": "a12 j1 traces",
+   "ok": true,
+   "detail": "report 484 recomputed 484 tol 0"
+  },
+  {
+   "name": "a12 j1 chunks",
+   "ok": true,
+   "detail": "report 3425 recomputed 3425 tol 0"
+  },
+  {
+   "name": "a12 j1 seed 0 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8608646270336642 recomputed 0.8608646270336642 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 0 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8288966199392885 recomputed 0.8288966199392885 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 0 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.03196800709437564 recomputed 0.03196800709437564 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 1 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8627362802278385 recomputed 0.8627362802278385 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 1 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8277369623793445 recomputed 0.8277369623793445 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 1 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.03499931784849408 recomputed 0.03499931784849408 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 2 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8629243835055765 recomputed 0.8629243835055765 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 2 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8279784440124152 recomputed 0.8279784440124152 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 2 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.03494593949316138 recomputed 0.03494593949316138 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 3 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8565445615471197 recomputed 0.8565445615471197 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 3 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.824775401616699 recomputed 0.824775401616699 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 3 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.03176915993042062 recomputed 0.03176915993042062 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 4 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8618111122480303 recomputed 0.8618111122480303 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 4 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.828649681094171 recomputed 0.828649681094171 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 4 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.03316143115385928 recomputed 0.03316143115385928 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed mean chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.860976192912446 recomputed 0.860976192912446 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed mean question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8276074218083836 recomputed 0.8276074218083836 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed mean chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.0333687711040622 recomputed 0.0333687711040622 tol 1e-06"
+  },
+  {
+   "name": "a12 j1 seed 0 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.005199578547902805 recomputed 0.0060207122803007836 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed 0 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.060418077880872466 recomputed 0.06099228179358182 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed 1 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.008974833591082226 recomputed 0.009478256474898276 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed 1 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.06286773602421881 recomputed 0.06375288640517002 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed 2 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.010622786427002099 recomputed 0.011073436179992152 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed 2 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.06108488857855811 recomputed 0.061690160480176275 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed 3 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.0038576337124017978 recomputed 0.005252728199556881 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed 3 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.06108330448305544 recomputed 0.06197654380729288 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed 4 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.00701463532331481 recomputed 0.00781424505594921 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed 4 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.06064171930377581 recomputed 0.06116481381504971 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed mean pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.007525663568470403 recomputed 0.008311476610562649 tol 0.01"
+  },
+  {
+   "name": "a12 j1 seed mean pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.06101587906879609 recomputed 0.06172527209938259 tol 0.01"
+  },
+  {
+   "name": "a12 j1 reading 0 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False}"
+  },
+  {
+   "name": "a12 j1 reading 1 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False}"
+  },
+  {
+   "name": "a12 j1 reading 2 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False}"
+  },
+  {
+   "name": "a12 j1 reading 3 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False}"
+  },
+  {
+   "name": "a12 j1 reading 4 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False}"
+  },
+  {
+   "name": "a12 j1 reading mean follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': False}"
+  },
+  {
+   "name": "a12 j1 same side all seeds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a12 j2 traces",
+   "ok": true,
+   "detail": "report 486 recomputed 486 tol 0"
+  },
+  {
+   "name": "a12 j2 chunks",
+   "ok": true,
+   "detail": "report 4754 recomputed 4754 tol 0"
+  },
+  {
+   "name": "a12 j2 seed 0 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.863704527863777 recomputed 0.863704527863777 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 0 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8011059462660662 recomputed 0.8011059462660662 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 0 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.06259858159771081 recomputed 0.06259858159771081 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 1 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8638567063338494 recomputed 0.8638567063338494 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 1 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.7993395399427714 recomputed 0.7993395399427714 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 1 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.06451716639107796 recomputed 0.06451716639107796 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 2 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8670742594286518 recomputed 0.8670742594286518 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 2 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8009544091260906 recomputed 0.8009544091260906 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 2 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.06611985030256118 recomputed 0.06611985030256118 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 3 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8598561808096444 recomputed 0.8598561808096444 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 3 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.7981541786870251 recomputed 0.7981541786870251 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 3 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.06170200212261934 recomputed 0.06170200212261934 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 4 chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8667819045231729 recomputed 0.8667819045231729 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 4 question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8016050843184164 recomputed 0.8016050843184164 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 4 chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.06517682020475657 recomputed 0.06517682020475657 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed mean chunk_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8642547157918191 recomputed 0.8642547157918191 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed mean question_probe_pooled_auc",
+   "ok": true,
+   "detail": "report 0.8002318316680739 recomputed 0.8002318316680739 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed mean chunk_minus_question",
+   "ok": true,
+   "detail": "report 0.06402288412374517 recomputed 0.06402288412374517 tol 1e-06"
+  },
+  {
+   "name": "a12 j2 seed 0 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.03702647714419567 recomputed 0.037898391032244516 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed 0 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.09046698121643615 recomputed 0.09132613379148699 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed 1 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.038761327251813714 recomputed 0.03948627391304664 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed 1 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.09301458424836605 recomputed 0.09372864354059572 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed 2 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.041427080149895275 recomputed 0.04223690861133473 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed 2 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.09253336824284925 recomputed 0.09340559016784813 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed 3 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.036028926549371565 recomputed 0.0364297322404426 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed 3 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.09106154917626748 recomputed 0.09155934045711216 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed 4 pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.039470167156645405 recomputed 0.04069937460321073 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed 4 pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.09351434067815863 recomputed 0.09412753211791484 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed mean pooled_auc lo (own stream)",
+   "ok": true,
+   "detail": "report 0.03894487386117885 recomputed 0.039498358587521626 tol 0.01"
+  },
+  {
+   "name": "a12 j2 seed mean pooled_auc hi (own stream)",
+   "ok": true,
+   "detail": "report 0.09175305536640944 recomputed 0.09234149109188636 tol 0.01"
+  },
+  {
+   "name": "a12 j2 reading 0 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True}"
+  },
+  {
+   "name": "a12 j2 reading 1 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True}"
+  },
+  {
+   "name": "a12 j2 reading 2 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True}"
+  },
+  {
+   "name": "a12 j2 reading 3 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True}"
+  },
+  {
+   "name": "a12 j2 reading 4 follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True}"
+  },
+  {
+   "name": "a12 j2 reading mean follows the sealed rules from the stored interval",
+   "ok": true,
+   "detail": "{'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True} vs {'side': 'chunk probe higher', 'equivalent_within_margin': False, 'chunk_better_by_more_than_margin': True}"
+  },
+  {
+   "name": "a12 j2 same side all seeds",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two chunks inside a mixed trace",
+   "rejected": true
+  },
+  {
+   "name": "change chunk scores of one trace",
+   "rejected": true
+  },
+  {
+   "name": "drop one evaluation trace (membership change)",
+   "rejected": true
+  },
+  {
+   "name": "flip one sealed-judge chunk label",
+   "rejected": true
+  },
+  {
+   "name": "question probe seed 1 weights changed (noise on the hidden layer)",
+   "rejected": true
+  },
+  {
+   "name": "reported seed-mean difference changed",
+   "rejected": true
+  },
+  {
+   "name": "reported reading flipped to equivalent",
+   "rejected": true
+  },
+  {
+   "name": "training membership changed (split shifts)",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "j1": {
+   "points": {
+    "0": {
+     "chunk_pooled_auc": 0.8608646270336642,
+     "question_probe_pooled_auc": 0.8288966199392885,
+     "chunk_minus_question": 0.03196800709437564
+    },
+    "1": {
+     "chunk_pooled_auc": 0.8627362802278385,
+     "question_probe_pooled_auc": 0.8277369623793445,
+     "chunk_minus_question": 0.03499931784849408
+    },
+    "2": {
+     "chunk_pooled_auc": 0.8629243835055765,
+     "question_probe_pooled_auc": 0.8279784440124152,
+     "chunk_minus_question": 0.03494593949316138
+    },
+    "3": {
+     "chunk_pooled_auc": 0.8565445615471197,
+     "question_probe_pooled_auc": 0.824775401616699,
+     "chunk_minus_question": 0.03176915993042062
+    },
+    "4": {
+     "chunk_pooled_auc": 0.8618111122480303,
+     "question_probe_pooled_auc": 0.828649681094171,
+     "chunk_minus_question": 0.03316143115385928
+    }
+   },
+   "seed_mean": {
+    "chunk_pooled_auc": 0.860976192912446,
+    "question_probe_pooled_auc": 0.8276074218083836,
+    "chunk_minus_question": 0.0333687711040622
+   },
+   "bootstrap_stream_1112": {
+    "per_seed": {
+     "0": {
+      "lo": 0.0060207122803007836,
+      "hi": 0.06099228179358182,
+      "n_finite": 10000
+     },
+     "1": {
+      "lo": 0.009478256474898276,
+      "hi": 0.06375288640517002,
+      "n_finite": 10000
+     },
+     "2": {
+      "lo": 0.011073436179992152,
+      "hi": 0.061690160480176275,
+      "n_finite": 10000
+     },
+     "3": {
+      "lo": 0.005252728199556881,
+      "hi": 0.06197654380729288,
+      "n_finite": 10000
+     },
+     "4": {
+      "lo": 0.00781424505594921,
+      "hi": 0.06116481381504971,
+      "n_finite": 10000
+     }
+    },
+    "seed_mean": {
+     "lo": 0.008311476610562649,
+     "hi": 0.06172527209938259,
+     "n_finite": 10000
+    }
+   }
+  },
+  "j2": {
+   "points": {
+    "0": {
+     "chunk_pooled_auc": 0.863704527863777,
+     "question_probe_pooled_auc": 0.8011059462660662,
+     "chunk_minus_question": 0.06259858159771081
+    },
+    "1": {
+     "chunk_pooled_auc": 0.8638567063338494,
+     "question_probe_pooled_auc": 0.7993395399427714,
+     "chunk_minus_question": 0.06451716639107796
+    },
+    "2": {
+     "chunk_pooled_auc": 0.8670742594286518,
+     "question_probe_pooled_auc": 0.8009544091260906,
+     "chunk_minus_question": 0.06611985030256118
+    },
+    "3": {
+     "chunk_pooled_auc": 0.8598561808096444,
+     "question_probe_pooled_auc": 0.7981541786870251,
+     "chunk_minus_question": 0.06170200212261934
+    },
+    "4": {
+     "chunk_pooled_auc": 0.8667819045231729,
+     "question_probe_pooled_auc": 0.8016050843184164,
+     "chunk_minus_question": 0.06517682020475657
+    }
+   },
+   "seed_mean": {
+    "chunk_pooled_auc": 0.8642547157918191,
+    "question_probe_pooled_auc": 0.8002318316680739,
+    "chunk_minus_question": 0.06402288412374517
+   },
+   "bootstrap_stream_1112": {
+    "per_seed": {
+     "0": {
+      "lo": 0.037898391032244516,
+      "hi": 0.09132613379148699,
+      "n_finite": 10000
+     },
+     "1": {
+      "lo": 0.03948627391304664,
+      "hi": 0.09372864354059572,
+      "n_finite": 10000
+     },
+     "2": {
+      "lo": 0.04223690861133473,
+      "hi": 0.09340559016784813,
+      "n_finite": 10000
+     },
+     "3": {
+      "lo": 0.0364297322404426,
+      "hi": 0.09155934045711216,
+      "n_finite": 10000
+     },
+     "4": {
+      "lo": 0.04069937460321073,
+      "hi": 0.09412753211791484,
+      "n_finite": 10000
+     }
+    },
+    "seed_mean": {
+     "lo": 0.039498358587521626,
+     "hi": 0.09234149109188636,
+     "n_finite": 10000
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "label": "authored diagnostic (simulation, not data)",
+ "script": "scripts/power_sim.py",
+ "run": "2026-12-09 01:49 under prt heavy",
+ "replicates_per_cell": 3,
+ "bootstrap_draws": 300,
+ "rows": [
+  {
+   "p_mixed": 0.08,
+   "delta": 0.0,
+   "mixed_traces": 40.0,
+   "within_auc": 0.5075018386039479,
+   "within_halfwidth": 0.06681187730923403,
+   "gap_halfwidth": 0.07129978442571928
+  },
+  {
+   "p_mixed": 0.08,
+   "delta": 0.5,
+   "mixed_traces": 34.0,
+   "within_auc": 0.6593333157557016,
+   "within_halfwidth": 0.07321215797830584,
+   "gap_halfwidth": 0.07549899895683404
+  },
+  {
+   "p_mixed": 0.15,
+   "delta": 0.0,
+   "mixed_traces": 72.33333333333333,
+   "within_auc": 0.501782439113248,
+   "within_halfwidth": 0.05373589169525141,
+   "gap_halfwidth": 0.059268833869542646
+  },
+  {
+   "p_mixed": 0.15,
+   "delta": 0.5,
+   "mixed_traces": 67.66666666666667,
+   "within_auc": 0.6411533874776274,
+   "within_halfwidth": 0.050470148551959505,
+   "gap_halfwidth": 0.05237125461786285
+  },
+  {
+   "p_mixed": 0.3,
+   "delta": 0.0,
+   "mixed_traces": 147.0,
+   "within_auc": 0.47665599647953466,
+   "within_halfwidth": 0.03840760539689298,
+   "gap_halfwidth": 0.04613740495884441
+  },
+  {
+   "p_mixed": 0.3,
+   "delta": 0.5,
+   "mixed_traces": 137.66666666666666,
+   "within_auc": 0.6479587073356309,
+   "within_halfwidth": 0.03726954803778423,
+   "gap_halfwidth": 0.04128322138919743
+  }
+ ]
+}

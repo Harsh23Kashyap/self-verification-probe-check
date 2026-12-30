@@ -1,0 +1,127 @@
+chain start 2026-12-12T11:04:01+0530 arm a10 run a10-retrain-1 pid 90090
+phase label queued 2026-12-12T11:04:01+0530
+scripts/launch_amendment9_10.sh: line 13: 90105 Terminated: 15          HF_HUB_OFFLINE=1 PRT_HEAVY_GB=$GB python3 -m prt heavy -- "$PY" "$PKG/scripts/run_amendment9_10.py" --arm "$ARM" --run "$RUN" --phase $PHASE
+chain start 2026-12-12T20:22:36+0530 arm a10 run a10-retrain-1 pid 49718
+phase label queued 2026-12-12T20:22:36+0530
+nds": 12.6}
+{"id": 953, "raw": 14, "merged": 9, "pos": 9, "seconds": 29.6}
+{"id": 954, "raw": 5, "merged": 4, "pos": 4, "seconds": 14.6}
+{"id": 955, "raw": 3, "merged": 1, "pos": 1, "seconds": 9.4}
+{"id": 956, "raw": 2, "merged": 1, "pos": 1, "seconds": 8.4}
+{"id": 957, "raw": 22, "merged": 5, "pos": 5, "seconds": 23.7}
+{"id": 958, "raw": 29, "merged": 5, "pos": 5, "seconds": 31.5}
+{"id": 959, "raw": 75, "merged": 5, "pos": 1, "seconds": 57.0}
+{"id": 960, "raw": 30, "merged": 4, "pos": 1, "seconds": 40.5}
+{"id": 961, "raw": 109, "merged": 14, "pos": 0, "seconds": 98.6}
+{"id": 962, "raw": 4, "merged": 2, "pos": 2, "seconds": 10.0}
+{"id": 963, "raw": 278, "merged": 31, "pos": 0, "seconds": 198.1}
+{"id": 964, "raw": 148, "merged": 32, "pos": 10, "seconds": 146.6}
+{"id": 965, "raw": 156, "merged": 23, "pos": 14, "seconds": 117.7}
+{"id": 966, "raw": 188, "merged": 24, "pos": 0, "seconds": 198.3}
+{"id": 967, "raw": 7, "merged": 6, "pos": 6, "seconds": 16.4}
+{"id": 968, "raw": 4, "merged": 3, "pos": 3, "seconds": 12.3}
+{"id": 969, "raw": 9, "merged": 6, "pos": 4, "seconds": 20.6}
+{"id": 970, "raw": 8, "merged": 6, "pos": 6, "seconds": 21.3}
+{"id": 971, "raw": 62, "merged": 7, "pos": 1, "seconds": 56.1}
+{"id": 972, "raw": 5, "merged": 3, "pos": 3, "seconds": 12.1}
+{"id": 973, "raw": 12, "merged": 2, "pos": 2, "seconds": 13.1}
+{"id": 974, "raw": 157, "merged": 23, "pos": 17, "seconds": 115.5}
+{"id": 975, "raw": 8, "merged": 1, "pos": 1, "seconds": 10.9}
+{"id": 976, "raw": 22, "merged": 2, "pos": 2, "seconds": 17.8}
+{"id": 977, "raw": 11, "merged": 10, "pos": 10, "seconds": 33.5}
+{"id": 978, "raw": 7, "merged": 2, "pos": 0, "seconds": 12.2}
+{"id": 979, "raw": 17, "merged": 3, "pos": 2, "seconds": 15.7}
+{"id": 980, "raw": 21, "merged": 6, "pos": 5, "seconds": 22.8}
+{"id": 981, "raw": 105, "merged": 21, "pos": 1, "seconds": 114.2}
+{"id": 982, "raw": 12, "merged": 3, "pos": 1, "seconds": 20.8}
+{"id": 983, "raw": 35, "merged": 5, "pos": 5, "seconds": 32.9}
+{"id": 984, "raw": 46, "merged": 6, "pos": 4, "seconds": 34.5}
+{"id": 985, "raw": 17, "merged": 9, "pos": 9, "seconds": 28.0}
+{"id": 986, "raw": 14, "merged": 4, "pos": 4, "seconds": 18.8}
+{"id": 987, "raw": 33, "merged": 15, "pos": 14, "seconds": 41.6}
+{"id": 988, "raw": 803, "merged": 64, "pos": 57, "seconds": 280.0}
+{"id": 989, "raw": 14, "merged": 4, "pos": 4, "seconds": 19.4}
+{"id": 990, "raw": 69, "merged": 8, "pos": 4, "seconds": 46.1}
+{"id": 991, "raw": 105, "merged": 9, "pos": 7, "seconds": 56.2}
+{"id": 992, "raw": 112, "merged": 25, "pos": 12, "seconds": 73.8}
+{"id": 993, "raw": 7, "merged": 4, "pos": 4, "seconds": 10.1}
+{"id": 994, "raw": 166, "merged": 36, "pos": 3, "seconds": 134.9}
+{"id": 995, "raw": 24, "merged": 1, "pos": 1, "seconds": 13.4}
+{"id": 996, "raw": 40, "merged": 6, "pos": 0, "seconds": 34.5}
+{"id": 997, "raw": 27, "merged": 27, "pos": 25, "seconds": 46.5}
+{"id": 998, "raw": 97, "merged": 11, "pos": 8, "seconds": 61.9}
+{"id": 999, "raw": 10, "merged": 7, "pos": 7, "seconds": 20.3}
+phase label exit 0 2026-12-13T08:24:55+0530
+phase score queued 2026-12-13T08:24:55+0530
+`torch_dtype` is deprecated! Use `dtype` instead!
+./src/probe.py:14: RuntimeWarning: divide by zero encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: overflow encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: invalid value encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+Token indices sequence length is longer than the specified maximum sequence length for this model (16540 > 16384). Running this sequence through the model will result in indexing errors
+: 952, "chunks": 3, "max_tokens": 1313, "seconds": 0.97}
+{"id": 953, "chunks": 9, "max_tokens": 1661, "seconds": 1.16}
+{"id": 954, "chunks": 4, "max_tokens": 1462, "seconds": 1.06}
+{"id": 955, "chunks": 1, "max_tokens": 494, "seconds": 0.45}
+{"id": 956, "chunks": 1, "max_tokens": 322, "seconds": 0.35}
+{"id": 957, "chunks": 5, "max_tokens": 3182, "seconds": 2.65}
+{"id": 958, "chunks": 5, "max_tokens": 3880, "seconds": 2.97}
+{"id": 959, "chunks": 5, "max_tokens": 11541, "seconds": 13.7}
+{"id": 960, "chunks": 4, "max_tokens": 6140, "seconds": 6.38}
+{"id": 961, "chunks": 14, "max_tokens": 12411, "seconds": 17.97}
+{"id": 962, "chunks": 2, "max_tokens": 797, "seconds": 0.65}
+{"id": 963, "chunks": 31, "max_tokens": 16407, "seconds": 22.46}
+{"id": 964, "chunks": 32, "max_tokens": 27814, "seconds": 53.23}
+{"id": 965, "chunks": 23, "max_tokens": 19932, "seconds": 24.9}
+{"id": 966, "chunks": 24, "max_tokens": 21712, "seconds": 33.7}
+{"id": 967, "chunks": 6, "max_tokens": 1078, "seconds": 1.78}
+{"id": 968, "chunks": 3, "max_tokens": 1564, "seconds": 1.06}
+{"id": 969, "chunks": 6, "max_tokens": 1479, "seconds": 2.11}
+{"id": 970, "chunks": 6, "max_tokens": 1910, "seconds": 1.99}
+{"id": 971, "chunks": 7, "max_tokens": 11207, "seconds": 14.64}
+{"id": 972, "chunks": 3, "max_tokens": 843, "seconds": 1.19}
+{"id": 973, "chunks": 2, "max_tokens": 3510, "seconds": 2.45}
+{"id": 974, "chunks": 23, "max_tokens": 8911, "seconds": 11.37}
+{"id": 975, "chunks": 1, "max_tokens": 3992, "seconds": 5.34}
+{"id": 976, "chunks": 2, "max_tokens": 5042, "seconds": 5.5}
+{"id": 977, "chunks": 10, "max_tokens": 2265, "seconds": 1.59}
+{"id": 978, "chunks": 2, "max_tokens": 952, "seconds": 0.62}
+{"id": 979, "chunks": 3, "max_tokens": 2555, "seconds": 3.33}
+{"id": 980, "chunks": 6, "max_tokens": 4978, "seconds": 3.61}
+{"id": 981, "chunks": 21, "max_tokens": 9532, "seconds": 14.82}
+{"id": 982, "chunks": 3, "max_tokens": 2208, "seconds": 1.53}
+{"id": 983, "chunks": 5, "max_tokens": 5828, "seconds": 4.33}
+{"id": 984, "chunks": 6, "max_tokens": 6640, "seconds": 9.37}
+{"id": 985, "chunks": 9, "max_tokens": 2263, "seconds": 2.03}
+{"id": 986, "chunks": 4, "max_tokens": 3908, "seconds": 4.74}
+{"id": 987, "chunks": 15, "max_tokens": 3850, "seconds": 2.72}
+{"id": 988, "chunks": 64, "max_tokens": 32877, "seconds": 65.05}
+{"id": 989, "chunks": 4, "max_tokens": 3051, "seconds": 3.7}
+{"id": 990, "chunks": 8, "max_tokens": 8399, "seconds": 10.41}
+{"id": 991, "chunks": 9, "max_tokens": 12384, "seconds": 14.68}
+{"id": 992, "chunks": 25, "max_tokens": 9078, "seconds": 9.35}
+{"id": 993, "chunks": 4, "max_tokens": 2138, "seconds": 2.97}
+{"id": 994, "chunks": 36, "max_tokens": 23655, "seconds": 33.88}
+{"id": 995, "chunks": 1, "max_tokens": 6542, "seconds": 9.66}
+{"id": 996, "chunks": 6, "max_tokens": 6489, "seconds": 6.08}
+{"id": 997, "chunks": 27, "max_tokens": 3095, "seconds": 3.91}
+{"id": 998, "chunks": 11, "max_tokens": 12150, "seconds": 12.36}
+{"id": 999, "chunks": 7, "max_tokens": 1871, "seconds": 1.32}
+phase score exit 0 2026-12-13T10:04:59+0530
+phase analyze queued 2026-12-13T10:04:59+0530
+./src/probe.py:14: RuntimeWarning: divide by zero encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: overflow encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: invalid value encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+{"seed": 0, "epochs_run": 13, "best_val_loss": 0.5825040936470032, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8608646270336642, "within_auc_pairs": 0.5860739979445015, "within_auc_traces": 0.6201899431547425}
+{"seed": 1, "epochs_run": 16, "best_val_loss": 0.5782983899116516, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8627362802278385, "within_auc_pairs": 0.5632065775950668, "within_auc_traces": 0.6238381644307696}
+{"seed": 2, "epochs_run": 19, "best_val_loss": 0.5847494006156921, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8629243835055765, "within_auc_pairs": 0.566032887975334, "within_auc_traces": 0.6229862245357001}
+{"seed": 3, "epochs_run": 12, "best_val_loss": 0.6019995212554932, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8565445615471197, "within_auc_pairs": 0.5829907502569374, "within_auc_traces": 0.622912979922097}
+{"seed": 4, "epochs_run": 14, "best_val_loss": 0.5659826397895813, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8618111122480303, "within_auc_pairs": 0.5904419321685509, "within_auc_traces": 0.6337989733872741}
+phase analyze exit 0 2026-12-13T10:05:24+0530
+./results/a10-retrain-1.run-record.json
+chain end rc 0 2026-12-13T10:05:24+0530

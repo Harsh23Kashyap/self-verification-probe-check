@@ -1,0 +1,3 @@
+step analyze-full failed; receipt kept
+rest phase exit 1 2026-12-12T06:35:17+0530
+./results/pad-arm-1.run-record.json

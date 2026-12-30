@@ -1,0 +1,11 @@
+./src/probe.py:14: RuntimeWarning: divide by zero encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: overflow encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+./src/probe.py:14: RuntimeWarning: invalid value encountered in matmul
+  h = np.maximum(x @ weights["hidden.weight"].T + weights["hidden.bias"], 0.0)
+{"seed": 0, "epochs_run": 13, "best_val_loss": 0.5825040936470032, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8608646270336642, "within_auc_pairs": 0.5860739979445015, "within_auc_traces": 0.6201899431547425}
+{"seed": 1, "epochs_run": 16, "best_val_loss": 0.5782983899116516, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8627362802278385, "within_auc_pairs": 0.5632065775950668, "within_auc_traces": 0.6238381644307696}
+{"seed": 2, "epochs_run": 19, "best_val_loss": 0.5847494006156921, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8629243835055765, "within_auc_pairs": 0.566032887975334, "within_auc_traces": 0.6229862245357001}
+{"seed": 3, "epochs_run": 12, "best_val_loss": 0.6019995212554932, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8565445615471197, "within_auc_pairs": 0.5829907502569374, "within_auc_traces": 0.622912979922097}
+{"seed": 4, "epochs_run": 14, "best_val_loss": 0.5659826397895813, "pos_weight": 1.9540765285491943, "pooled_auc": 0.8618111122480303, "within_auc_pairs": 0.5904419321685509, "within_auc_traces": 0.6337989733872741}

@@ -1,0 +1,444 @@
+{
+ "validator": "validate/validate_paired_intervals_r2.py",
+ "inputs": {
+  "results/paired-intervals-r2.json": "894c21d08fc7408ece15d9e49735633b303d3b2c25a41032b73120150336a8b4",
+  "results/cohort-run-4/scores.jsonl": "66e68e5efb638ab06be18c9077c2200aa15c731e2789fe4b92a9914e6db3622c",
+  "results/pad-arm-1/scores.jsonl": "08275e29ff051feced0e9d9424bd7eccd57fa49facaec907786965c5074e47d7",
+  "results/pad-arm-1-a7/amendment-7-full.json": "0d8ab5f26678ec52fcdd4f8843c207a11b46ce2048fa8e2eaf80c0c9c08c3894",
+  "private/paper/paper.txt": "c57220c6b3de3e62bff1b663c36d8fd9e0b8d3c5c120ccb2f27bc6bb6a2ad803"
+ },
+ "passed": true,
+ "n_checks": 62,
+ "n_failed": 0,
+ "checks": [
+  {
+   "name": "cohort traces scored",
+   "ok": true,
+   "detail": "484 of 486 cohort ids"
+  },
+  {
+   "name": "unscored cohort ids",
+   "ok": true,
+   "detail": "[106, 437]"
+  },
+  {
+   "name": "layouts cover the same traces",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "layouts share labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "question-only score shared by both layouts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "point probe pooled_auc",
+   "ok": true,
+   "detail": "0.837676591971 vs 0.837676591971"
+  },
+  {
+   "name": "point probe within_auc_pairs",
+   "ok": true,
+   "detail": "0.586844809866 vs 0.586844809866"
+  },
+  {
+   "name": "point probe within_auc_traces",
+   "ok": true,
+   "detail": "0.620394775617 vs 0.620394775617"
+  },
+  {
+   "name": "point question_only pooled_auc",
+   "ok": true,
+   "detail": "0.808618984276 vs 0.808618984276"
+  },
+  {
+   "name": "point question_only within_auc_pairs",
+   "ok": true,
+   "detail": "0.500000000000 vs 0.500000000000"
+  },
+  {
+   "name": "point question_only within_auc_traces",
+   "ok": true,
+   "detail": "0.500000000000 vs 0.500000000000"
+  },
+  {
+   "name": "point padded pooled_auc",
+   "ok": true,
+   "detail": "0.795863433269 vs 0.795863433269"
+  },
+  {
+   "name": "point padded within_auc_pairs",
+   "ok": true,
+   "detail": "0.573227132580 vs 0.573227132580"
+  },
+  {
+   "name": "point padded within_auc_traces",
+   "ok": true,
+   "detail": "0.623984159856 vs 0.623984159856"
+  },
+  {
+   "name": "count n_chunks",
+   "ok": true,
+   "detail": "3425 vs 3425"
+  },
+  {
+   "name": "count traces_with_both_classes",
+   "ok": true,
+   "detail": "144 vs 144"
+  },
+  {
+   "name": "count within_pairs",
+   "ok": true,
+   "detail": "3892 vs 3892"
+  },
+  {
+   "name": "count all_pairs",
+   "ok": true,
+   "detail": "2931900 vs 2931900"
+  },
+  {
+   "name": "count positive_rate",
+   "ok": true,
+   "detail": "0.5080291970802919 vs 0.5080291970802919"
+  },
+  {
+   "name": "count chunks_per_trace",
+   "ok": true,
+   "detail": "7.0764462809917354 vs 7.0764462809917354"
+  },
+  {
+   "name": "question-only pooled AUC equals the probe block's copy",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "point difference question_only_minus_probe_pooled",
+   "ok": true,
+   "detail": "-0.029057607695"
+  },
+  {
+   "name": "point difference padded_minus_last_real_within_traces",
+   "ok": true,
+   "detail": "0.003589384239"
+  },
+  {
+   "name": "point difference padded_minus_last_real_within_pairs",
+   "ok": true,
+   "detail": "-0.013617677287"
+  },
+  {
+   "name": "bound question_only_minus_probe_pooled lo (own stream 3739)",
+   "ok": true,
+   "detail": "-0.0644 vs -0.0641"
+  },
+  {
+   "name": "bound question_only_minus_probe_pooled hi (own stream 3739)",
+   "ok": true,
+   "detail": "0.0026 vs 0.0031"
+  },
+  {
+   "name": "bound padded_minus_last_real_within_traces lo (own stream 3739)",
+   "ok": true,
+   "detail": "-0.0527 vs -0.0531"
+  },
+  {
+   "name": "bound padded_minus_last_real_within_traces hi (own stream 3739)",
+   "ok": true,
+   "detail": "0.0608 vs 0.0618"
+  },
+  {
+   "name": "bound padded_minus_last_real_within_pairs lo (own stream 3739)",
+   "ok": true,
+   "detail": "-0.0672 vs -0.0686"
+  },
+  {
+   "name": "bound padded_minus_last_real_within_pairs hi (own stream 3739)",
+   "ok": true,
+   "detail": "0.0543 vs 0.0539"
+  },
+  {
+   "name": "bound padded_minus_last_real_pooled lo (own stream 3739)",
+   "ok": true,
+   "detail": "-0.0606 vs -0.0614"
+  },
+  {
+   "name": "bound padded_minus_last_real_pooled hi (own stream 3739)",
+   "ok": true,
+   "detail": "-0.0241 vs -0.0239"
+  },
+  {
+   "name": "stored streams agree question_only_minus_probe_pooled lo",
+   "ok": true,
+   "detail": "[-0.0641, -0.0638, -0.0642]"
+  },
+  {
+   "name": "stored streams agree question_only_minus_probe_pooled hi",
+   "ok": true,
+   "detail": "[0.0031, 0.0028, 0.0037]"
+  },
+  {
+   "name": "stored resamples question_only_minus_probe_pooled",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stored streams agree padded_minus_last_real_within_traces lo",
+   "ok": true,
+   "detail": "[-0.0531, -0.0555, -0.0521]"
+  },
+  {
+   "name": "stored streams agree padded_minus_last_real_within_traces hi",
+   "ok": true,
+   "detail": "[0.0618, 0.0604, 0.0596]"
+  },
+  {
+   "name": "stored resamples padded_minus_last_real_within_traces",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stored streams agree padded_minus_last_real_within_pairs lo",
+   "ok": true,
+   "detail": "[-0.0686, -0.0685, -0.0673]"
+  },
+  {
+   "name": "stored streams agree padded_minus_last_real_within_pairs hi",
+   "ok": true,
+   "detail": "[0.0539, 0.0533, 0.0532]"
+  },
+  {
+   "name": "stored resamples padded_minus_last_real_within_pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stored streams agree padded_minus_last_real_pooled lo",
+   "ok": true,
+   "detail": "[-0.0614, -0.0611, -0.0609]"
+  },
+  {
+   "name": "stored streams agree padded_minus_last_real_pooled hi",
+   "ok": true,
+   "detail": "[-0.0239, -0.0239, -0.0239]"
+  },
+  {
+   "name": "stored resamples padded_minus_last_real_pooled",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C37 reading: question-only minus probe interval holds 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C38 reading: trace-weighted layout difference interval holds 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "same resamples as AMENDMENT-7 within_auc_pairs stream 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "same resamples as AMENDMENT-7 within_auc_pairs stream 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "same resamples as AMENDMENT-7 within_auc_pairs stream 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "same resamples as AMENDMENT-7 pooled_auc stream 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "same resamples as AMENDMENT-7 pooled_auc stream 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "same resamples as AMENDMENT-7 pooled_auc stream 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "chunk gap ours_traces_scored",
+   "ok": true,
+   "detail": "498 vs 498"
+  },
+  {
+   "name": "chunk gap ours_chunks",
+   "ok": true,
+   "detail": "3562 vs 3562"
+  },
+  {
+   "name": "chunk gap ours_chunks_per_trace",
+   "ok": true,
+   "detail": "7.152610441767068 vs 7.152610441767068"
+  },
+  {
+   "name": "chunk gap cohort_chunks_per_trace",
+   "ok": true,
+   "detail": "7.0764462809917354 vs 7.0764462809917354"
+  },
+  {
+   "name": "chunk gap paper_problems",
+   "ok": true,
+   "detail": "495 vs 495"
+  },
+  {
+   "name": "chunk gap paper_chunks",
+   "ok": true,
+   "detail": "4089 vs 4089"
+  },
+  {
+   "name": "chunk gap paper_chunks_per_trace",
+   "ok": true,
+   "detail": "8.26060606060606 vs 8.26060606060606"
+  },
+  {
+   "name": "chunk gap ours_over_paper_per_trace",
+   "ok": true,
+   "detail": "0.8658699360906577 vs 0.8658699360906577"
+  },
+  {
+   "name": "chunk gap fewer_per_trace_fraction",
+   "ok": true,
+   "detail": "0.13413006390934235 vs 0.13413006390934235"
+  },
+  {
+   "name": "every scored row has a labeled chunk",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "swap a right and a wrong label in mixed trace 0",
+   "rejected": true,
+   "caught_by": [
+    "layouts share labels",
+    "point probe pooled_auc",
+    "point probe within_auc_pairs",
+    "point probe within_auc_traces",
+    "point difference question_only_minus_probe_pooled",
+    "point difference padded_minus_last_real_within_traces",
+    "point difference padded_minus_last_real_within_pairs"
+   ]
+  },
+  {
+   "name": "shift one padded probe score by 0.3",
+   "rejected": true,
+   "caught_by": [
+    "point padded pooled_auc"
+   ]
+  },
+  {
+   "name": "drop one trace from the padded layout",
+   "rejected": true,
+   "caught_by": [
+    "layouts cover the same traces"
+   ]
+  },
+  {
+   "name": "zero one question-only score",
+   "rejected": true,
+   "caught_by": [
+    "question-only score shared by both layouts",
+    "point question_only pooled_auc",
+    "question-only pooled AUC equals the probe block's copy",
+    "point difference question_only_minus_probe_pooled"
+   ]
+  },
+  {
+   "name": "widen the stored C37 lower bound by 0.02",
+   "rejected": true,
+   "caught_by": [
+    "bound question_only_minus_probe_pooled lo (own stream 3739)",
+    "stored streams agree question_only_minus_probe_pooled lo"
+   ]
+  },
+  {
+   "name": "move the stored C38 point by 0.001",
+   "rejected": true,
+   "caught_by": [
+    "point difference padded_minus_last_real_within_traces"
+   ]
+  },
+  {
+   "name": "paper chunk count 4,098 instead of 4,089",
+   "rejected": true,
+   "caught_by": [
+    "chunk gap paper_chunks",
+    "chunk gap paper_chunks_per_trace",
+    "chunk gap ours_over_paper_per_trace",
+    "chunk gap fewer_per_trace_fraction"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": null,
+  "C37_point": -0.02905760769466903,
+  "C38_point": 0.0035893842394089104,
+  "points": {
+   "probe": {
+    "pooled_auc": 0.8376765919710768,
+    "within_auc_pairs": 0.5868448098663926,
+    "within_auc_traces": 0.6203947756166196
+   },
+   "question_only": {
+    "pooled_auc": 0.8086189842764078,
+    "within_auc_pairs": 0.5,
+    "within_auc_traces": 0.5
+   },
+   "padded": {
+    "pooled_auc": 0.7958634332685289,
+    "within_auc_pairs": 0.5732271325796505,
+    "within_auc_traces": 0.6239841598560285
+   }
+  },
+  "own_stream_bounds": {
+   "question_only_minus_probe_pooled": {
+    "lo": -0.06440792291045319,
+    "hi": 0.002581170060725681
+   },
+   "padded_minus_last_real_within_traces": {
+    "lo": -0.052662464283992315,
+    "hi": 0.06081268025689535
+   },
+   "padded_minus_last_real_within_pairs": {
+    "lo": -0.06715631372042827,
+    "hi": 0.05427510712391148
+   },
+   "padded_minus_last_real_pooled": {
+    "lo": -0.06055181981739818,
+    "hi": -0.024054500545607708
+   }
+  },
+  "chunk_gap": {
+   "ours_traces_scored": 498,
+   "ours_chunks": 3562,
+   "ours_chunks_per_trace": 7.152610441767068,
+   "cohort_chunks_per_trace": 7.0764462809917354,
+   "paper_problems": 495,
+   "paper_chunks": 4089,
+   "paper_chunks_per_trace": 8.26060606060606,
+   "ours_over_paper_per_trace": 0.8658699360906577,
+   "fewer_per_trace_fraction": 0.13413006390934235
+  }
+ },
+ "resampling_stream": 3739,
+ "n_boot": 10000,
+ "bound_tolerance": 0.01,
+ "note": "primary_endpoint is null: this file has no sealed primary endpoint; its values are fix-round-2 intervals computed after the point values were known."
+}

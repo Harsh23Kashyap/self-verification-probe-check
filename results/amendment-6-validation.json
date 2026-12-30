@@ -1,0 +1,739 @@
+{
+ "validator": "validate/validate_amendment6.py",
+ "label": "separately implemented local validation (second implementation)",
+ "scope": "AMENDMENT-6 extras phase (controls with intervals, mixed-trace pooled AUC and D, positive rates, rule-relabel counts); pad arm structure on the traces written so far. The pad arm's endpoints A6-1 to A6-3 are not validated here: the run is still in its mixed phase and no pad-arm score is read before its run record exists.",
+ "inputs": {
+  "results/cohort-run-4/scores.jsonl": "66e68e5efb638ab06be18c9077c2200aa15c731e2789fe4b92a9914e6db3622c",
+  "results/cohort-run-4/labels.jsonl": "068007d3cf6dfea6723c569c9d7dc41a52ddb77f1da42f6e4ccdd002bf77d361",
+  "results/cohort-run-4/analysis-cohort.json": "9e1c030b92a08334622c21c633703e6806e9d90d32c9bfc995745609c261b6f8",
+  "results/amendment-6-extras.json": "985610c728a3ab3e91a228aa5e945b3ff9c18f0c9e010cb22d41a97b25bbe5e0",
+  "PROTOCOL.md": "b5241da0db47c2a7fecfa760106b8bf118a07d75b31258e0cb94a97f0484342a",
+  "AMENDMENT-6.md": "1194cbbd67c1fd4f2e6f45a4b71810910e7e9800a5aa4d56c5aeff7b20af4b1a",
+  "results/freeze-amendment-6.json": "bef2c1b5fa8808384cc5de9c3955138b478739a01c4b6790f370c537f3cc3bc7"
+ },
+ "passed": true,
+ "n_boot": 10000,
+ "resampling_stream": "numpy default_rng(6000), not one of the producer's streams 0 to 2",
+ "checks": [
+  {
+   "name": "scores.jsonl ids strictly increasing and unique",
+   "ok": true,
+   "detail": "recomputed True, reported True"
+  },
+  {
+   "name": "scores.jsonl ids inside 0..499",
+   "ok": true,
+   "detail": "498 rows"
+  },
+  {
+   "name": "labels.jsonl covers 500 traces",
+   "ok": true,
+   "detail": "recomputed 500, reported 500"
+  },
+  {
+   "name": "labels in scores.jsonl equal labels.jsonl for every scored trace",
+   "ok": true,
+   "detail": "recomputed [], reported []"
+  },
+  {
+   "name": "traces absent from scores.jsonl have no labeled chunk",
+   "ok": true,
+   "detail": "[106, 437]"
+  },
+  {
+   "name": "cohort rule: 500 minus 12 dev minus 2 smoke",
+   "ok": true,
+   "detail": "recomputed 486, reported 486"
+  },
+  {
+   "name": "no dev or smoke trace in the cohort",
+   "ok": true,
+   "detail": "recomputed [], reported []"
+  },
+  {
+   "name": "scored cohort traces (486 minus 2 with no labeled chunk)",
+   "ok": true,
+   "detail": "recomputed 484, reported 484"
+  },
+  {
+   "name": "cohort count n_traces",
+   "ok": true,
+   "detail": "recomputed 484, reported 484"
+  },
+  {
+   "name": "cohort count n_traces vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 484, reported 484"
+  },
+  {
+   "name": "cohort count n_chunks",
+   "ok": true,
+   "detail": "recomputed 3425, reported 3425"
+  },
+  {
+   "name": "cohort count n_chunks vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 3425, reported 3425"
+  },
+  {
+   "name": "cohort count traces_with_both_classes",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "cohort count traces_with_both_classes vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "cohort count within_pairs",
+   "ok": true,
+   "detail": "recomputed 3892, reported 3892"
+  },
+  {
+   "name": "cohort count within_pairs vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 3892, reported 3892"
+  },
+  {
+   "name": "cohort count all_pairs",
+   "ok": true,
+   "detail": "recomputed 2931900, reported 2931900"
+  },
+  {
+   "name": "cohort count all_pairs vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 2931900, reported 2931900"
+  },
+  {
+   "name": "mixed-trace count n_traces",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "mixed-trace count n_chunks",
+   "ok": true,
+   "detail": "recomputed 1493, reported 1493"
+  },
+  {
+   "name": "mixed-trace count traces_with_both_classes",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "mixed-trace count within_pairs",
+   "ok": true,
+   "detail": "recomputed 3892, reported 3892"
+  },
+  {
+   "name": "mixed-trace count all_pairs",
+   "ok": true,
+   "detail": "recomputed 535506, reported 535506"
+  },
+  {
+   "name": "mixed-trace chunks equal AMENDMENT-6 text (1,493)",
+   "ok": true,
+   "detail": "recomputed 1493, reported 1493"
+  },
+  {
+   "name": "every mixed trace has both classes",
+   "ok": true,
+   "detail": "recomputed 144, reported 144"
+  },
+  {
+   "name": "cohort point pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8376765919710768, reported 0.8376765919710768, tolerance 1e-12"
+  },
+  {
+   "name": "mixed-trace point pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.7407946876412216, reported 0.7407946876412216, tolerance 1e-12"
+  },
+  {
+   "name": "cohort point within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5868448098663926, reported 0.5868448098663926, tolerance 1e-12"
+  },
+  {
+   "name": "mixed-trace point within_auc_pairs",
+   "ok": true,
+   "detail": "recomputed 0.5868448098663926, reported 0.5868448098663926, tolerance 1e-12"
+  },
+  {
+   "name": "cohort point within_auc_traces",
+   "ok": true,
+   "detail": "recomputed 0.6203947756166197, reported 0.6203947756166197, tolerance 1e-12"
+  },
+  {
+   "name": "mixed-trace point within_auc_traces",
+   "ok": true,
+   "detail": "recomputed 0.6203947756166197, reported 0.6203947756166197, tolerance 1e-12"
+  },
+  {
+   "name": "cohort point pooled_minus_within",
+   "ok": true,
+   "detail": "recomputed 0.25083178210468415, reported 0.25083178210468415, tolerance 1e-12"
+  },
+  {
+   "name": "mixed-trace point pooled_minus_within",
+   "ok": true,
+   "detail": "recomputed 0.15394987777482894, reported 0.15394987777482894, tolerance 1e-12"
+  },
+  {
+   "name": "cohort positive rate",
+   "ok": true,
+   "detail": "recomputed 0.5080291970802919, reported 0.5080291970802919, tolerance 1e-12"
+  },
+  {
+   "name": "mixed-trace positive rate",
+   "ok": true,
+   "detail": "recomputed 0.4012056262558607, reported 0.4012056262558607, tolerance 1e-12"
+  },
+  {
+   "name": "cohort control question_only_pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8086189842764078, reported 0.8086189842764078, tolerance 1e-12"
+  },
+  {
+   "name": "cohort control trace_mean_pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.8598577714110304, reported 0.8598577714110304, tolerance 1e-12"
+  },
+  {
+   "name": "cohort control trace_mean_minus_probe_pooled_auc",
+   "ok": true,
+   "detail": "recomputed 0.02218117943995357, reported 0.02218117943995357, tolerance 1e-12"
+  },
+  {
+   "name": "cohort control positive_rate",
+   "ok": true,
+   "detail": "recomputed 0.5080291970802919, reported 0.5080291970802919, tolerance 1e-12"
+  },
+  {
+   "name": "all-500 positive rate",
+   "ok": true,
+   "detail": "recomputed 0.5078607523862998, reported 0.5078607523862998, tolerance 1e-12"
+  },
+  {
+   "name": "pooled_auc vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 0.8376765919710768, reported 0.8376765919710768, tolerance 1e-12"
+  },
+  {
+   "name": "within_auc_pairs vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 0.5868448098663926, reported 0.5868448098663926, tolerance 1e-12"
+  },
+  {
+   "name": "within_auc_traces vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 0.6203947756166197, reported 0.6203947756166197, tolerance 1e-12"
+  },
+  {
+   "name": "question_only_pooled_auc vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 0.8086189842764078, reported 0.8086189842764078, tolerance 1e-12"
+  },
+  {
+   "name": "trace_mean_pooled_auc vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 0.8598577714110304, reported 0.8598577714110304, tolerance 1e-12"
+  },
+  {
+   "name": "positive_rate vs analysis-cohort.json",
+   "ok": true,
+   "detail": "recomputed 0.5080291970802919, reported 0.5080291970802919, tolerance 1e-12"
+  },
+  {
+   "name": "identity: D = pooled minus within (reported)",
+   "ok": true,
+   "detail": "recomputed 0.25083178210468415, reported 0.25083178210468415, tolerance 1e-12"
+  },
+  {
+   "name": "identity: trace-mean minus probe (reported)",
+   "ok": true,
+   "detail": "recomputed 0.02218117943995357, reported 0.02218117943995357, tolerance 1e-12"
+  },
+  {
+   "name": "identity: within-trace AUC of the mixed set equals the cohort's (single-class traces have no pair)",
+   "ok": true,
+   "detail": "recomputed 0.5868448098663926, reported 0.5868448098663926, tolerance 1e-12"
+  },
+  {
+   "name": "identity: trace-mean score ranks no pair inside a trace (within AUC 0.5)",
+   "ok": true,
+   "detail": "recomputed 0.5, reported 0.5, tolerance 1e-12"
+  },
+  {
+   "name": "rule relabel: sources sum to the cohort chunk count",
+   "ok": true,
+   "detail": "recomputed 3425, reported 3425"
+  },
+  {
+   "name": "rule relabel: labeled chunks equal the math_verify source count",
+   "ok": true,
+   "detail": "recomputed 650, reported 650"
+  },
+  {
+   "name": "rule relabel: floor flag follows PROTOCOL.md (60 traces, 500 pairs)",
+   "ok": true,
+   "detail": "recomputed False, reported False"
+  },
+  {
+   "name": "reported streams 1 and 2 agree with stream 0 within 0.01 on every bound",
+   "ok": true,
+   "detail": "largest gap 0.00384"
+  },
+  {
+   "name": "reported n_boot is 10,000 on streams 0, 1, 2",
+   "ok": true,
+   "detail": "recomputed (10000, [0, 1, 2]), reported (10000, [0, 1, 2])"
+  },
+  {
+   "name": "bound lo current_arm_cohort.pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.8113166277995232, reported 0.8104743141828801, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_cohort.pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.862133107747266, reported 0.8622265385188713, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_cohort.within_auc_pairs (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.49207965461385683, reported 0.4912897197248116, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_cohort.within_auc_pairs (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.6617954805692692, reported 0.6621518595041322, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_cohort.within_auc_traces (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.5610807760171121, reported 0.5624617709356289, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_cohort.within_auc_traces (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.6781264968228485, reported 0.6778833771470297, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_cohort.pooled_minus_within (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.16949292672963176, reported 0.16784536588732682, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_cohort.pooled_minus_within (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.35180605967385814, reported 0.3522499077929457, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_mixed_traces.pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.6973621980010676, reported 0.6987455175431218, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_mixed_traces.pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.7798665569504888, reported 0.7810325032446521, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_mixed_traces.within_auc_pairs (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.4937481040001797, reported 0.4931015592801209, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_mixed_traces.within_auc_pairs (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.6602550344703846, reported 0.6617528314624439, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_mixed_traces.within_auc_traces (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.5617259310723036, reported 0.562217159587151, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_mixed_traces.within_auc_traces (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.6766285465244761, reported 0.6782284239877161, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_mixed_traces.pooled_minus_within (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.07055546067550707, reported 0.07245938049254283, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_mixed_traces.pooled_minus_within (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.25484381944440915, reported 0.2528375768972309, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_cohort_controls.question_only_pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.769473112943677, reported 0.7695925034087417, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_cohort_controls.question_only_pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.8431015397149156, reported 0.8424369697011372, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_cohort_controls.trace_mean_pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.8292784911408594, reported 0.8282332853957853, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_cohort_controls.trace_mean_pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.8862958967870773, reported 0.8869715809307613, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_cohort_controls.trace_mean_minus_probe_pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.010883380518915426, reported 0.010725601731650639, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_cohort_controls.trace_mean_minus_probe_pooled_auc (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.0329891051093213, reported 0.03302966520347927, tolerance 0.01"
+  },
+  {
+   "name": "bound lo current_arm_cohort_controls.positive_rate (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.4528456603406555, reported 0.45464229322556166, tolerance 0.01"
+  },
+  {
+   "name": "bound hi current_arm_cohort_controls.positive_rate (second stream vs stream 0)",
+   "ok": true,
+   "detail": "recomputed 0.5665204584404455, reported 0.5671095978317711, tolerance 0.01"
+  },
+  {
+   "name": "bound lo all-500 positive rate",
+   "ok": true,
+   "detail": "recomputed 0.45466680280240496, reported 0.4532226404319661, tolerance 0.01"
+  },
+  {
+   "name": "bound hi all-500 positive rate",
+   "ok": true,
+   "detail": "recomputed 0.5657025316455696, reported 0.5641195292930439, tolerance 0.01"
+  },
+  {
+   "name": "hash of results/cohort-run-4/scores.jsonl unchanged since the passing cohort-run-4 validation",
+   "ok": true,
+   "detail": "recomputed '66e68e5efb638ab06be18c9077c2200aa15c731e2789fe4b92a9914e6db3622c', reported '66e68e5efb638ab06be18c9077c2200aa15c731e2789fe4b92a9914e6db3622c'"
+  },
+  {
+   "name": "hash of results/cohort-run-4/labels.jsonl unchanged since the passing cohort-run-4 validation",
+   "ok": true,
+   "detail": "recomputed '068007d3cf6dfea6723c569c9d7dc41a52ddb77f1da42f6e4ccdd002bf77d361', reported '068007d3cf6dfea6723c569c9d7dc41a52ddb77f1da42f6e4ccdd002bf77d361'"
+  },
+  {
+   "name": "hash of results/cohort-run-4/analysis-cohort.json unchanged since the passing cohort-run-4 validation",
+   "ok": true,
+   "detail": "recomputed '9e1c030b92a08334622c21c633703e6806e9d90d32c9bfc995745609c261b6f8', reported '9e1c030b92a08334622c21c633703e6806e9d90d32c9bfc995745609c261b6f8'"
+  },
+  {
+   "name": "cohort-run-4 validation record passed",
+   "ok": true,
+   "detail": "recomputed True, reported True"
+  },
+  {
+   "name": "AMENDMENT-6 seal: every sealed file hashes as sealed",
+   "ok": true,
+   "detail": "recomputed [], reported []"
+  },
+  {
+   "name": "pad arm (partial): ids unique and inside the 144 mixed cohort traces",
+   "ok": true,
+   "detail": "63 of 144 traces written"
+  },
+  {
+   "name": "pad arm (partial): labels and token lengths equal cohort-run-4",
+   "ok": true,
+   "detail": "mismatched ids []"
+  },
+  {
+   "name": "pad arm (partial): one non-negative pad count per chunk",
+   "ok": true,
+   "detail": "bad ids []"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two trace rows",
+   "rejected": true,
+   "failed_checks": [
+    "scores.jsonl ids strictly increasing and unique"
+   ]
+  },
+  {
+   "name": "reorder scores of a right and a wrong chunk inside one trace",
+   "rejected": true,
+   "failed_checks": [
+    "cohort point pooled_auc",
+    "mixed-trace point pooled_auc",
+    "cohort point within_auc_pairs",
+    "mixed-trace point within_auc_pairs",
+    "cohort point within_auc_traces",
+    "mixed-trace point within_auc_traces"
+   ]
+  },
+  {
+   "name": "score change on one wrong chunk",
+   "rejected": true,
+   "failed_checks": [
+    "cohort point pooled_auc",
+    "mixed-trace point pooled_auc",
+    "cohort point within_auc_pairs",
+    "mixed-trace point within_auc_pairs",
+    "cohort point within_auc_traces",
+    "mixed-trace point within_auc_traces"
+   ]
+  },
+  {
+   "name": "question-only score change",
+   "rejected": true,
+   "failed_checks": [
+    "cohort control question_only_pooled_auc",
+    "question_only_pooled_auc vs analysis-cohort.json"
+   ]
+  },
+  {
+   "name": "membership: dev trace 22 added to the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "cohort rule: 500 minus 12 dev minus 2 smoke",
+    "no dev or smoke trace in the cohort",
+    "scored cohort traces (486 minus 2 with no labeled chunk)",
+    "cohort count n_traces",
+    "cohort count n_traces vs analysis-cohort.json",
+    "cohort count n_chunks"
+   ]
+  },
+  {
+   "name": "membership: one mixed cohort trace dropped",
+   "rejected": true,
+   "failed_checks": [
+    "cohort rule: 500 minus 12 dev minus 2 smoke",
+    "scored cohort traces (486 minus 2 with no labeled chunk)",
+    "cohort count n_traces",
+    "cohort count n_traces vs analysis-cohort.json",
+    "cohort count n_chunks",
+    "cohort count n_chunks vs analysis-cohort.json"
+   ]
+  },
+  {
+   "name": "label flip in both files",
+   "rejected": true,
+   "failed_checks": [
+    "cohort count all_pairs",
+    "cohort count all_pairs vs analysis-cohort.json",
+    "mixed-trace count all_pairs",
+    "cohort point pooled_auc",
+    "mixed-trace point pooled_auc",
+    "cohort point within_auc_pairs"
+   ]
+  },
+  {
+   "name": "label flip in scores.jsonl only",
+   "rejected": true,
+   "failed_checks": [
+    "labels in scores.jsonl equal labels.jsonl for every scored trace",
+    "cohort count traces_with_both_classes",
+    "cohort count traces_with_both_classes vs analysis-cohort.json",
+    "cohort count within_pairs",
+    "cohort count within_pairs vs analysis-cohort.json",
+    "cohort count all_pairs"
+   ]
+  },
+  {
+   "name": "reported control point moved by 0.001",
+   "rejected": true,
+   "failed_checks": [
+    "cohort control question_only_pooled_auc"
+   ]
+  },
+  {
+   "name": "reported within-pair count off by one",
+   "rejected": true,
+   "failed_checks": [
+    "mixed-trace count within_pairs"
+   ]
+  },
+  {
+   "name": "reported bound moved by 0.03",
+   "rejected": true,
+   "failed_checks": [
+    "reported streams 1 and 2 agree with stream 0 within 0.01 on every bound",
+    "bound lo current_arm_cohort.within_auc_traces (second stream vs stream 0)"
+   ]
+  },
+  {
+   "name": "reported stream-2 bound moved by 0.02",
+   "rejected": true,
+   "failed_checks": [
+    "reported streams 1 and 2 agree with stream 0 within 0.01 on every bound"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint_D_cohort": 0.25083178210468415,
+  "within_auc_pairs_cohort": 0.5868448098663926,
+  "point_cohort": {
+   "pooled_auc": 0.8376765919710768,
+   "question_only_pooled_auc": 0.8086189842764078,
+   "trace_mean_pooled_auc": 0.8598577714110304,
+   "positive_rate": 0.5080291970802919,
+   "trace_mean_minus_probe_pooled_auc": 0.02218117943995357,
+   "within_auc_pairs": 0.5868448098663926,
+   "within_auc_traces": 0.6203947756166197,
+   "pooled_minus_within": 0.25083178210468415
+  },
+  "point_mixed": {
+   "pooled_auc": 0.7407946876412216,
+   "question_only_pooled_auc": 0.7053104913857174,
+   "trace_mean_pooled_auc": 0.7307779931504036,
+   "positive_rate": 0.4012056262558607,
+   "trace_mean_minus_probe_pooled_auc": -0.01001669449081799,
+   "within_auc_pairs": 0.5868448098663926,
+   "within_auc_traces": 0.6203947756166197,
+   "pooled_minus_within": 0.15394987777482894
+  },
+  "bootstrap_second_stream": {
+   "cohort": {
+    "pooled_auc": {
+     "lo": 0.8113166277995232,
+     "hi": 0.862133107747266,
+     "finite": 10000
+    },
+    "question_only_pooled_auc": {
+     "lo": 0.769473112943677,
+     "hi": 0.8431015397149156,
+     "finite": 10000
+    },
+    "trace_mean_pooled_auc": {
+     "lo": 0.8292784911408594,
+     "hi": 0.8862958967870773,
+     "finite": 10000
+    },
+    "positive_rate": {
+     "lo": 0.4528456603406555,
+     "hi": 0.5665204584404455,
+     "finite": 10000
+    },
+    "trace_mean_minus_probe_pooled_auc": {
+     "lo": 0.010883380518915426,
+     "hi": 0.0329891051093213,
+     "finite": 10000
+    },
+    "within_auc_pairs": {
+     "lo": 0.49207965461385683,
+     "hi": 0.6617954805692692,
+     "finite": 10000
+    },
+    "within_auc_traces": {
+     "lo": 0.5610807760171121,
+     "hi": 0.6781264968228485,
+     "finite": 10000
+    },
+    "pooled_minus_within": {
+     "lo": 0.16949292672963176,
+     "hi": 0.35180605967385814,
+     "finite": 10000
+    }
+   },
+   "mixed": {
+    "pooled_auc": {
+     "lo": 0.6973621980010676,
+     "hi": 0.7798665569504888,
+     "finite": 10000
+    },
+    "question_only_pooled_auc": {
+     "lo": 0.6495945220632254,
+     "hi": 0.7514499688135394,
+     "finite": 10000
+    },
+    "trace_mean_pooled_auc": {
+     "lo": 0.6745849190802307,
+     "hi": 0.7772680666208495,
+     "finite": 10000
+    },
+    "positive_rate": {
+     "lo": 0.3359947599710491,
+     "hi": 0.47133523029464947,
+     "finite": 10000
+    },
+    "trace_mean_minus_probe_pooled_auc": {
+     "lo": -0.04140252975310887,
+     "hi": 0.017810901015856872,
+     "finite": 10000
+    },
+    "within_auc_pairs": {
+     "lo": 0.4937481040001797,
+     "hi": 0.6602550344703846,
+     "finite": 10000
+    },
+    "within_auc_traces": {
+     "lo": 0.5617259310723036,
+     "hi": 0.6766285465244761,
+     "finite": 10000
+    },
+    "pooled_minus_within": {
+     "lo": 0.07055546067550707,
+     "hi": 0.25484381944440915,
+     "finite": 10000
+    }
+   },
+   "all": {
+    "pooled_auc": {
+     "lo": 0.8088375730648066,
+     "hi": 0.861325855395113,
+     "finite": 10000
+    },
+    "question_only_pooled_auc": {
+     "lo": 0.7688027961138714,
+     "hi": 0.8420048746682212,
+     "finite": 10000
+    },
+    "trace_mean_pooled_auc": {
+     "lo": 0.8264585765443061,
+     "hi": 0.8851151486409472,
+     "finite": 10000
+    },
+    "positive_rate": {
+     "lo": 0.45466680280240496,
+     "hi": 0.5657025316455696,
+     "finite": 10000
+    },
+    "trace_mean_minus_probe_pooled_auc": {
+     "lo": 0.010544250349105212,
+     "hi": 0.032458019221708934,
+     "finite": 10000
+    },
+    "within_auc_pairs": {
+     "lo": 0.48805439648405075,
+     "hi": 0.6573511000512293,
+     "finite": 10000
+    },
+    "within_auc_traces": {
+     "lo": 0.5657259434241311,
+     "hi": 0.6777332048676563,
+     "finite": 10000
+    },
+    "pooled_minus_within": {
+     "lo": 0.17173540442905072,
+     "hi": 0.3537772282646151,
+     "finite": 10000
+    }
+   }
+  }
+ },
+ "not_recomputed": [
+  "rule relabel labels and agreement 0.886: need a second implementation of the boxed or 'answer is' rule with math-verify; only its count identities are checked",
+  "pad arm A6-1 to A6-3: run not finished"
+ ],
+ "seconds": 2.5
+}

@@ -1,0 +1,27 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-09T02:26:11+0530",
+ "files": {
+  "PROTOCOL.md": "b5241da0db47c2a7fecfa760106b8bf118a07d75b31258e0cb94a97f0484342a",
+  "environment/pyproject.toml": "203ac9d99f7c5ec9120e25312c606def4b19844aa8f6f73bf6a12b0101b3d435",
+  "environment/uv.lock": "4e98590ebfe4d21bf39739e92621098c1beba8ab267e776c16603faa814b00c2",
+  "scripts/analyze.py": "8afbaa8719f7912bf4f34a13807abbf1b39639ca72f616c6641b39165afbad69",
+  "scripts/common.py": "4abf75a9cecda64aac7f099fedc3c3277e7d8cf92cb2dccfbfdc6136f9841ae0",
+  "scripts/label_traces.py": "cb354e12d4a15a141c477eef6aa58142961ea2eb5af71e3b0114ae4045cf09ce",
+  "scripts/receipt.py": "705053464ececca7f9c92272bf1107fc2f27a172a8267fbfa8b804e8083aa46f",
+  "scripts/run_cohort.py": "0f8589fcc6b95444a3a32ac92e32055d1ba086b944c1155628fcd35c0e096889",
+  "scripts/score_traces.py": "6d3a27e1faa918a4a8e67141c1f7358cafff22c8cb9680bfa78747e5afc52881",
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/chunking.py": "83b53447011ba068dfbcae08ad7af4d7cedbe559b6393d1684246ef6eca97689",
+  "src/features.py": "55601b884fc4adb11020241a5f38d096fd40f2d376107f7cc60d3320e1aa9731",
+  "src/labeling.py": "4b104b647c0feace702a935fb6191b5a249a9b71b54d48ad2c8a2991f731260b",
+  "src/metrics.py": "71a9c2e7e5f1be88222f16e9cfc754622080a61cc5de4b527a998b81b8f94278",
+  "src/probe.py": "c6178ebafbf291cb045d605cfc6e6ca3d1289c2e388dfeb5c2125e181f9df098",
+  "tests/conftest.py": "435a23cb544d44c79dbe3654bf1f33b453289b5745f5e82c38c9c86d8b2b3747",
+  "tests/test_chunking.py": "c66d551401a3c6f96c8f452cc4dd0bbfbae00295b501a452012ab7754ca10142",
+  "tests/test_features_and_probe.py": "3d96d6c956dbbb1eb2fdf38c2cfe840f57f4fe3d4b3f77ff0cfa17d14457bf7a",
+  "tests/test_labeling.py": "ae27cd5fb88d662426e0130117a43eeff0ae0022b1ddbe07a24d08b31d81398f",
+  "tests/test_metrics.py": "ff4cd7b699895e34540c305b8f23183ff99886d520bfb27f43e5b8002207130b",
+  "tests/test_runner.py": "a10f75a7acf1361c694069f323e4450f256adf2506dbc7ebdef6afc7874974eb"
+ }
+}
