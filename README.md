@@ -17,3 +17,7 @@ The results, limitations and source licenses are in [FINDINGS.md](FINDINGS.md), 
 ## Verify the published files
 
 From the repository root, run `shasum -a 256 -c RELEASE_FILES.sha256` on macOS or `sha256sum -c RELEASE_FILES.sha256` on Linux. This inventory covers the public release bytes and excludes itself. It does not verify the unavailable historical checkpoint or rerun the study.
+
+## Strict JSON exports
+
+Some archived result files contain non-finite numeric values that strict JSON parsers reject. The [companion exports](interop/manifest.json) replace those values with `null` and record every original value and JSON Pointer. The original files and their evidence hashes remain unchanged. Verify the exports with `python3 tools/export_strict_json.py`.

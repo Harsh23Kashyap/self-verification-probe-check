@@ -1,0 +1,29 @@
+{
+  "policy": "Non-finite numeric values are represented as null. Original evidence remains unchanged.",
+  "files": [
+    {
+      "source": "results/pad-arm-1/analysis-all.json",
+      "source_sha256": "b39a0e56a95a16778fdef7917a522dfbe8952b96ef5a586ac833dfdf893f90de",
+      "export": "interop/results/pad-arm-1/analysis-all.json",
+      "export_sha256": "c95d77bf5207f35207e84d11eef3c05e98074fcba423708a412a792e0d1566c4",
+      "replacements": [
+        {
+          "pointer": "/label_audit/judge_vs_math_verify_agreement",
+          "original": "NaN"
+        }
+      ]
+    },
+    {
+      "source": "results/pad-arm-1/analysis-cohort.json",
+      "source_sha256": "031cc778ce40fe22e9a047e0a8def7bb6eb61e87a6b95ea586cb87f9cd442007",
+      "export": "interop/results/pad-arm-1/analysis-cohort.json",
+      "export_sha256": "c4e0f8fb18a1829ac1d128fd635dc88ff6b59888554fcfac514bdfd6c4ab3309",
+      "replacements": [
+        {
+          "pointer": "/label_audit/judge_vs_math_verify_agreement",
+          "original": "NaN"
+        }
+      ]
+    }
+  ]
+}
